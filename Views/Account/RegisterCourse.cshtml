@@ -1,0 +1,160 @@
+﻿@*  @using JapaneseLearningWeb.Models
+@{
+    ViewData["Title"] = "Đăng ký khóa học";
+    var courses = ViewBag.Courses as List<Course>;
+}
+
+<h2>Đăng ký khóa học</h2>
+
+@if (TempData["Message"] != null)
+{
+    <div class="alert alert-info">@TempData["Message"]</div>
+}
+
+@if (courses != null && courses.Any(c => !c.IsFree))
+{
+    <form asp-controller="Account" asp-action="Payment" method="post" id="paymentForm">
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Khóa học</th>
+                    <th>Mô tả</th>
+                    <th>Giá</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var course in courses.Where(c => !c.IsFree))
+                {
+                    <tr>
+                        <td>@course.Title</td>
+                        <td>@course.Description</td>
+                        <td>@($"{course.Price:N0}đ")</td>
+                        <td>
+                            <input type="checkbox" name="selectedCourseIds" value="@course.CourseId" class="course-checkbox" data-price="@course.Price" />
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <div class="mt-2">
+            <strong>Tổng tiền dự tính: </strong><span id="totalAmount">0</span> đ
+        </div>
+
+        <button type="submit" class="btn btn-primary mt-3">Tiếp tục thanh toán</button>
+    </form>
+}
+else
+{
+    <p>Không có khóa học nào khả dụng để đăng ký.</p>
+}
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var checkboxes = document.querySelectorAll(".course-checkbox");
+            var totalSpan = document.getElementById("totalAmount");
+
+            function updateTotal() {
+                var total = 0;
+                checkboxes.forEach(function (cb) {
+                    if (cb.checked) {
+                        total += parseInt(cb.dataset.price);
+                    }
+                });
+                totalSpan.textContent = total.toLocaleString();
+            }
+
+            checkboxes.forEach(function (cb) {
+                cb.addEventListener("change", updateTotal);
+            });
+
+            updateTotal();
+        });
+    </script>
+}
+  *@
+  @using JapaneseLearningWeb.Models
+
+@{
+    ViewData["Title"] = "Xác nhận thanh toán";
+    var courses = ViewBag.Courses as List<Course>;
+}
+
+<div class="container">
+    <h2 style="text-align: center; color: red;">@ViewData["Title"]</h2>
+
+    @if (TempData["Message"] != null)
+    {
+        <div class="alert alert-info">@TempData["Message"]</div>
+    }
+
+    @if (courses != null && courses.Any(c => !c.IsFree))
+    {
+        <form asp-controller="Account" asp-action="Payment" method="post" id="paymentForm" style="max-width: 600px; margin: auto; padding: 20px; background: #fff; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+            <div style="background: #ffebee; padding: 10px; border-radius: 5px; margin-bottom: 20px;">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Khóa học</th>
+                            <th>Mô tả</th>
+                            <th>Giá</th>
+                            <th>Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var course in courses.Where(c => !c.IsFree))
+                        {
+                            <tr>
+                                <td>@course.Title</td>
+                                <td>@course.Description</td>
+                                <td>@($"{course.Price:N0}đ")</td>
+                                <td>
+                                    <input type="checkbox" name="selectedCourseIds" value="@course.CourseId" class="course-checkbox" data-price="@course.Price" />
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            <div style="text-align: center; margin-bottom: 20px;">
+                <strong>Tổng tiền dự tính: </strong><span id="totalAmount">0</span> đ
+            </div>
+
+            <div style="text-align: center;">
+                <button type="submit" class="btn btn-danger" style="background-color: #dc3545; color: white; padding: 10px 20px; border: none; border-radius: 5px;">Tiếp tục thanh toán</button>
+            </div>
+        </form>
+    }
+    else
+    {
+        <p style="text-align: center;">Không có khóa học nào khả dụng để đăng ký.</p>
+    }
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var checkboxes = document.querySelectorAll(".course-checkbox");
+            var totalSpan = document.getElementById("totalAmount");
+
+            function updateTotal() {
+                var total = 0;
+                checkboxes.forEach(function (cb) {
+                    if (cb.checked) {
+                        total += parseInt(cb.dataset.price);
+                    }
+                });
+                totalSpan.textContent = total.toLocaleString();
+            }
+
+            checkboxes.forEach(function (cb) {
+                cb.addEventListener("change", updateTotal);
+            });
+
+            updateTotal();
+        });
+    </script>
+}

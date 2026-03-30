@@ -1,0 +1,306 @@
+﻿@model PagedListViewModel<JapaneseLearningWeb.Models.Category>
+
+@{
+    ViewData["Title"] = "Danh sách danh mục";
+    int currentPage = Model.PageNumber;
+    int pageSize = Model.PageSize;
+    int totalPages = Model.TotalPages;
+}
+
+<div class="container" role="main" aria-labelledby="categoryListTitle">
+    <div class="row justify-content-center">
+        <main class="col-md-10">
+            <!-- Card Header -->
+            <div class="card shadow-sm mb-4">
+                <div class="card-header d-flex justify-content-between align-items-center bg-teal text-white">
+                    <h5 class="mb-0">
+                        <i class="fas fa-folder-open me-2"></i>@ViewData["Title"]
+                    </h5>
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <a asp-action="Create" class="btn btn-light btn-sm shadow-sm rounded-pill" role="button" aria-label="Tạo danh mục mới">
+                            <i class="fas fa-plus-circle me-1"></i>Tạo danh mục mới
+                        </a>
+                    }
+                </div>
+            </div>
+
+            <!-- Search Form -->
+            <form asp-action="Search" method="get" class="mb-4" role="search" aria-label="Form tìm kiếm danh mục">
+                <div class="input-group shadow-sm rounded-pill overflow-hidden">
+                    <span class="input-group-text bg-white border-0">
+                        <i class="fas fa-search text-teal" aria-hidden="true"></i>
+                    </span>
+                    <input type="search" name="keyword" value="@Model.Keyword" class="form-control border-0" placeholder="Tìm kiếm theo tên hoặc mô tả..." aria-label="Nhập từ khóa tìm kiếm" />
+                    <button type="submit" class="btn btn-teal rounded-pill ms-1" aria-label="Nút tìm kiếm">Tìm kiếm</button>
+                    @if (!string.IsNullOrEmpty(Model.Keyword))
+                    {
+                        <a asp-action="Index" class="btn btn-outline-teal ms-2 rounded-pill" role="button" aria-label="Xóa bộ lọc tìm kiếm">Xóa bộ lọc</a>
+                    }
+                </div>
+            </form>
+
+            <div class="accordion" id="categoryAccordion" role="list" aria-label="Danh sách các danh mục">
+                @if (Model.Items != null && Model.Items.Any())
+                {
+                    @foreach (var item in Model.Items)
+                    {
+                        <div class="accordion-item shadow-sm border-0 mb-3 rounded-3" role="listitem">
+                            <h2 class="accordion-header" id="heading-@item.CategoryId">
+                                <button class="accordion-button collapsed bg-white text-teal fw-semibold fs-5" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-@item.CategoryId" aria-expanded="false" aria-controls="collapse-@item.CategoryId">
+                                    <i class="fas fa-folder me-3" aria-hidden="true"></i> @item.Name
+                                </button>
+                            </h2>
+                            <div id="collapse-@item.CategoryId" class="accordion-collapse collapse" aria-labelledby="heading-@item.CategoryId" data-bs-parent="#categoryAccordion">
+                                <div class="accordion-body bg-white d-flex flex-wrap gap-3">
+                                    <div class="mb-3 text-secondary fs-6 flex-grow-1">
+                                        <i class="fas fa-info-circle me-2 text-teal" aria-hidden="true"></i>
+                                        <strong>Mô tả:</strong> @(string.IsNullOrEmpty(item.Description) ? "Không có mô tả" : item.Description)
+                                    </div>
+                                    <a asp-action="Details" asp-route-id="@item.CategoryId" class="btn btn-outline-info btn-sm rounded-pill px-3 flex-shrink-0" role="button" aria-label="Xem chi tiết danh mục @item.Name">
+                                        <i class="fas fa-info-circle me-1"></i>Chi tiết
+                                    </a>
+                                    @if (User.IsInRole("Admin") || User.IsInRole("Employee"))
+                                    {
+                                        <a asp-action="Edit" asp-route-id="@item.CategoryId" class="btn btn-outline-warning btn-sm rounded-pill px-3 flex-shrink-0" role="button" aria-label="Chỉnh sửa danh mục @item.Name">
+                                            <i class="fas fa-edit me-1"></i>Chỉnh sửa
+                                        </a>
+                                    }
+                                    @if (User.IsInRole("Admin"))
+                                    {
+                                        <a asp-action="Delete" asp-route-id="@item.CategoryId" class="btn btn-outline-danger btn-sm rounded-pill px-3 flex-shrink-0" role="button" aria-label="Xóa danh mục @item.Name">
+                                            <i class="fas fa-trash-alt me-1"></i>Xóa
+                                        </a>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <div class="text-center py-5">
+                        <i class="fas fa-exclamation-circle fa-3x text-muted mb-3" aria-hidden="true"></i>
+                        <p class="text-muted fs-5">Không tìm thấy danh mục nào.</p>
+                    </div>
+                }
+            </div>
+
+            @if (totalPages > 1)
+            {
+                <nav aria-label="Phân trang danh mục" class="mt-5">
+                    <ul class="pagination justify-content-center">
+                        <li class="page-item @(currentPage == 1 ? "disabled" : "")">
+                            <a class="page-link bg-teal text-white border-0 rounded-pill px-3" asp-action="Index" asp-route-pageNumber="@(currentPage - 1)" asp-route-pageSize="@pageSize" asp-route-keyword="@Model.Keyword" aria-label="Trang trước">
+                                <i class="fas fa-chevron-left"></i> Trước
+                            </a>
+                        </li>
+
+                        @for (int i = 1; i <= totalPages; i++)
+                        {
+                            <li class="page-item @(i == currentPage ? "active" : "")">
+                                <a class="page-link @(i == currentPage ? "bg-teal text-white border-0" : "text-teal") rounded-pill px-3" asp-action="Index" asp-route-pageNumber="@i" asp-route-pageSize="@pageSize" asp-route-keyword="@Model.Keyword" aria-label="Trang @i">@i</a>
+                            </li>
+                        }
+
+                        <li class="page-item @(currentPage == totalPages ? "disabled" : "")">
+                            <a class="page-link bg-teal text-white border-0 rounded-pill px-3" asp-action="Index" asp-route-pageNumber="@(currentPage + 1)" asp-route-pageSize="@pageSize" asp-route-keyword="@Model.Keyword" aria-label="Trang tiếp theo">
+                                Tiếp <i class="fas fa-chevron-right"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            }
+
+            <div class="text-center mt-4 text-secondary" aria-live="polite">
+                <p><i class="fas fa-list me-2"></i>Tổng cộng: @Model.TotalItems danh mục</p>
+            </div>
+        </main>
+    </div>
+</div>
+
+<style>
+    :root {
+        --teal: #17b6b7;
+        --teal-hover: #0ba0a1;
+        --teal-bg: #e3f7fb;
+        --teal-light: #f6fcfd;
+    }
+
+    body {
+        font-family: 'Montserrat', sans-serif;
+        color: #17414b;
+        background-color: var(--teal-light);
+        padding: 20px 0;
+    }
+
+    .bg-teal {
+        background: var(--teal) !important;
+    }
+
+    .text-teal {
+        color: var(--teal) !important;
+    }
+
+    .btn-teal {
+        background: var(--teal) !important;
+        color: #fff !important;
+        border: none;
+        border-radius: 30px;
+        font-weight: 600;
+    }
+
+        .btn-teal:hover, .btn-teal:focus {
+            background: var(--teal-hover) !important;
+            color: #fff !important;
+        }
+
+    .btn-outline-teal {
+        color: var(--teal) !important;
+        border-color: var(--teal) !important;
+        background: #fff !important;
+        border-radius: 30px;
+        font-weight: 600;
+    }
+
+        .btn-outline-teal:hover, .btn-outline-teal:focus {
+            background: var(--teal) !important;
+            color: #fff !important;
+            border-color: var(--teal) !important;
+        }
+
+    .accordion-item {
+        border-radius: 12px;
+        overflow: hidden;
+        background: var(--teal-bg);
+        border: none;
+        transition: box-shadow 0.3s, transform 0.3s;
+    }
+
+        .accordion-item:hover {
+            box-shadow: 0 8px 24px rgba(23,182,183,0.17);
+            transform: translateY(-2px);
+        }
+
+    .accordion-button {
+        font-weight: 600;
+        font-size: 1.25rem;
+        padding: 1.25rem 1.5rem;
+        background: var(--teal-light);
+        color: var(--teal);
+        transition: background 0.3s, color 0.3s;
+        border: none;
+    }
+
+        .accordion-button:not(.collapsed) {
+            background: var(--teal-bg);
+            color: var(--teal-hover);
+            border: none;
+        }
+
+        .accordion-button:focus {
+            box-shadow: none;
+            border-color: transparent;
+        }
+
+    .accordion-body {
+        background: #fff;
+        padding: 1.5rem 1.5rem 2rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+    }
+
+        .accordion-body .mb-3 {
+            flex-grow: 1;
+            min-width: 200px;
+            color: #17414b;
+            font-size: 0.97rem;
+        }
+
+        .accordion-body .btn {
+            min-width: 110px;
+            margin-bottom: 8px;
+            font-weight: 600;
+            transition: background 0.3s, color 0.3s;
+            flex-shrink: 0;
+            border-radius: 50px;
+        }
+
+    .pagination .page-link {
+        margin: 0 6px;
+        border-radius: 50px;
+        font-weight: 600;
+        padding: 0.5rem 1rem;
+        color: var(--teal);
+        background: var(--teal-bg);
+        border: 1px solid var(--teal);
+        transition: background 0.3s;
+    }
+
+        .pagination .page-link:hover {
+            background: var(--teal) !important;
+            color: #fff !important;
+            border-color: var(--teal) !important;
+        }
+
+    .pagination .page-item.active .page-link {
+        background: var(--teal) !important;
+        color: #fff !important;
+        border-color: var(--teal) !important;
+    }
+
+    .pagination .page-item.disabled .page-link {
+        pointer-events: none;
+        opacity: 0.5;
+    }
+
+    .input-group {
+        border-radius: 50px;
+        overflow: hidden;
+        background: #fff;
+        box-shadow: 0 1px 5px rgb(0 0 0 / 0.08);
+    }
+
+    .input-group-text, .form-control {
+        background: #fff;
+        border: none !important;
+        color: #17414b;
+    }
+
+        .form-control::placeholder {
+            color: #a2b4b4;
+            font-style: italic;
+        }
+
+    .form-control {
+        padding: 0.6rem 1rem;
+        font-size: 1rem;
+    }
+    @@media (max-width: 768px) {
+        .accordion-button
+
+    {
+        font-size: 1rem;
+        padding: 1rem 1.25rem;
+    }
+
+    .btn-sm, .btn-outline-info.btn-sm, .btn-outline-warning.btn-sm, .btn-outline-danger.btn-sm {
+        font-size: 0.85rem;
+        padding: 0.4rem 1rem;
+    }
+
+    .accordion-body {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+        .accordion-body .btn {
+            width: 100%;
+            min-width: unset;
+            flex-shrink: unset;
+        }
+
+    }
+</style>

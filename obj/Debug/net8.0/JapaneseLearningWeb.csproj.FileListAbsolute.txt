@@ -1,0 +1,676 @@
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\appsettings.Development.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\appsettings.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\人.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\働.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\先.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\児.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\医.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\存.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\学.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\生.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\社 .json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\者.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.staticwebassets.runtime.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.staticwebassets.endpoints.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.exe
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.deps.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.runtimeconfig.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.pdb
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Azure.Core.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Azure.Identity.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\DevExpress.Data.v24.2.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Humanizer.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\OpenAI.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\RestSharp.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\SendGrid.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\StarkbankEcdsa.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.ClientModel.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.CodeDom.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Memory.Data.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.csproj.AssemblyReference.cache
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.AssemblyInfoInputs.cache
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.AssemblyInfo.cs
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.csproj.CoreCompileInputs.cache
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.MvcApplicationPartsAssemblyInfo.cache
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.RazorAssemblyInfo.cache
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.RazorAssemblyInfo.cs
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\scopedcss\bundle\JapaneseLearningWeb.styles.css
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\scopedcss\projectbundle\JapaneseLearningWeb.bundle.scp.css
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.build.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.development.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.JapaneseLearningWeb.Microsoft.AspNetCore.StaticWebAssets.props
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.JapaneseLearningWeb.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.build.JapaneseLearningWeb.props
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.JapaneseLearningWeb.props
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.JapaneseLearningWeb.props
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.pack.json
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\Japanese.E5A3A198.Up2Date
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\refint\JapaneseLearningWeb.dll
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.pdb
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.genruntimeconfig.cache
+D:\c#\đồ án\JapaneseLearningWeb (2)\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\ref\JapaneseLearningWeb.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\人.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\働.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\先.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\児.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\医.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\存.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\学.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\生.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\社 .json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\者.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.staticwebassets.endpoints.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\appsettings.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.staticwebassets.runtime.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.exe
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.deps.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.runtimeconfig.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.pdb
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\DevExpress.Data.v24.2.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Humanizer.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\OpenAI.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\RestSharp.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\SendGrid.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\StarkbankEcdsa.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.AssemblyInfoInputs.cache
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.AssemblyInfo.cs
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.RazorAssemblyInfo.cache
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.RazorAssemblyInfo.cs
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\scopedcss\bundle\JapaneseLearningWeb.styles.css
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\scopedcss\projectbundle\JapaneseLearningWeb.bundle.scp.css
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.JapaneseLearningWeb.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.JapaneseLearningWeb.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.build.JapaneseLearningWeb.props
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.JapaneseLearningWeb.props
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.JapaneseLearningWeb.props
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\Japanese.E5A3A198.Up2Date
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\refint\JapaneseLearningWeb.dll
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.pdb
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.genruntimeconfig.cache
+C:\Users\ADMIN\Documents\Zalo Received Files\JapaneseLearningWeb11\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\ref\JapaneseLearningWeb.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\appsettings.Development.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\appsettings.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\人.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\働.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\先.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\児.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\医.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\存.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\学.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\生.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\社 .json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\者.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.staticwebassets.runtime.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.staticwebassets.endpoints.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.exe
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.deps.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.runtimeconfig.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.pdb
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Azure.Core.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Azure.Identity.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\DevExpress.Data.v24.2.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Humanizer.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\OpenAI.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\RestSharp.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\SendGrid.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\StarkbankEcdsa.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.ClientModel.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.CodeDom.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Memory.Data.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.csproj.AssemblyReference.cache
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.AssemblyInfoInputs.cache
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.AssemblyInfo.cs
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.csproj.CoreCompileInputs.cache
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.MvcApplicationPartsAssemblyInfo.cache
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.RazorAssemblyInfo.cache
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.RazorAssemblyInfo.cs
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\scopedcss\bundle\JapaneseLearningWeb.styles.css
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\scopedcss\projectbundle\JapaneseLearningWeb.bundle.scp.css
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.build.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.development.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.JapaneseLearningWeb.Microsoft.AspNetCore.StaticWebAssets.props
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.JapaneseLearningWeb.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.build.JapaneseLearningWeb.props
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.JapaneseLearningWeb.props
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.JapaneseLearningWeb.props
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.pack.json
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\Japanese.E5A3A198.Up2Date
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\refint\JapaneseLearningWeb.dll
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.pdb
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.genruntimeconfig.cache
+D:\c#\đồ án\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\ref\JapaneseLearningWeb.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\appsettings.Development.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\人.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\働.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\先.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\児.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\医.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\存.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\学.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\生.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\社 .json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Data\Kanji\者.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.staticwebassets.endpoints.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\appsettings.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.staticwebassets.runtime.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.exe
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.deps.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.runtimeconfig.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\JapaneseLearningWeb.pdb
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Azure.Core.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Azure.Identity.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\DevExpress.Data.v24.2.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Humanizer.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\OpenAI.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\RestSharp.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\SendGrid.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\StarkbankEcdsa.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.ClientModel.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.CodeDom.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.csproj.AssemblyReference.cache
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.GeneratedMSBuildEditorConfig.editorconfig
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.AssemblyInfoInputs.cache
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.AssemblyInfo.cs
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.csproj.CoreCompileInputs.cache
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.MvcApplicationPartsAssemblyInfo.cache
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.RazorAssemblyInfo.cache
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.RazorAssemblyInfo.cs
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\scopedcss\bundle\JapaneseLearningWeb.styles.css
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\scopedcss\projectbundle\JapaneseLearningWeb.bundle.scp.css
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.build.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.development.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.JapaneseLearningWeb.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.JapaneseLearningWeb.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.build.JapaneseLearningWeb.props
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.JapaneseLearningWeb.props
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.JapaneseLearningWeb.props
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\Japanese.E5A3A198.Up2Date
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\refint\JapaneseLearningWeb.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.pdb
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\JapaneseLearningWeb.genruntimeconfig.cache
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\obj\Debug\net8.0\ref\JapaneseLearningWeb.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\DotNetEnv.dll
+D:\Download\JapaneseLearningWeb\JapaneseLearningWeb\JapaneseLearningWeb\bin\Debug\net8.0\Sprache.dll

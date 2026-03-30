@@ -1,0 +1,174 @@
+﻿@{
+    ViewData["Title"] = "Thêm Người dùng";
+}
+
+@section Styles {
+    <style>
+        /* Font chung */
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #5a1e1e;
+            background-color: #fff5f5;
+            padding: 20px;
+        }
+
+        /* Card Styling */
+        .card {
+            background: #fff;
+            border-radius: 22px;
+            box-shadow: 0 2px 16px rgba(23, 182, 183, 0.07);
+            overflow: hidden;
+        }
+
+        .card-header {
+            background-color: #17b6b7; /* Màu xanh ngọc cho header */
+            color: white;
+            font-weight: 600;
+            padding: 15px;
+            border-radius: 12px 12px 0 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .card-body {
+            padding: 36px 28px 32px 28px;
+        }
+
+        /* Tiêu đề to rõ, dễ đọc */
+        .page-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin: 0;
+            color: #ffffff; /* Chữ trắng trong header */
+        }
+
+        /* Label */
+        label.form-label {
+            font-weight: 600;
+            color: #7f1d1d;
+            margin-bottom: 6px;
+            display: inline-block;
+        }
+
+        /* Input to, dễ nhập */
+        .input-lg {
+            font-size: 1.2rem;
+            padding: 12px 15px;
+            border-radius: 8px;
+            border: 1.5px solid #17b6b7; /* Màu xanh ngọc */
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+            background-color: #fff0f0;
+            color: #5a1e1e;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .input-lg:focus {
+            border-color: #0ba0a1; /* Màu teal đậm hơn khi focus */
+            box-shadow: 0 0 8px rgba(23, 182, 183, 0.6);
+            outline: none;
+            background-color: #fff;
+        }
+
+        /* Nút to, bo tròn, bóng nhẹ */
+        .btn-lg {
+            font-size: 1.3rem;
+            padding: 12px 32px;
+            border-radius: 30px;
+            box-shadow: 0 4px 12px rgba(23, 182, 183, 0.4);
+            font-weight: 600;
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            border: none;
+            color: white;
+            display: inline-block;
+            user-select: none;
+        }
+
+        .btn-primary {
+            background-color: #17b6b7; /* Màu xanh ngọc cho nút Thêm */
+        }
+
+        .btn-primary:hover,
+        .btn-primary:focus {
+            background-color: #0ba0a1; /* Màu teal đậm hơn khi hover */
+            box-shadow: 0 6px 18px rgba(13, 202, 210, 0.7);
+            outline: none;
+            color: white;
+        }
+
+        /* Nút Quay lại */
+        .btn-back {
+            background-color: #ffffff; /* Nền trắng */
+            color: #17b6b7; /* Chữ xanh ngọc */
+            border: 2px solid #17b6b7; /* Viền xanh */
+            margin-right: 10px;
+        }
+
+        .btn-back:hover,
+        .btn-back:focus {
+            background-color: #f0f9f9; /* Nền nhạt khi hover */
+            color: #0ba0a1; /* Chữ teal đậm hơn */
+            box-shadow: 0 6px 18px rgba(13, 202, 210, 0.7);
+            outline: none;
+        }
+
+        /* Khoảng cách giữa các mục */
+        .mb-3 {
+            margin-bottom: 20px;
+        }
+
+        /* Responsive cho thiết bị nhỏ */
+        @@media (max-width: 576px) {
+            .page-title {
+                font-size: 2rem;
+            }
+            .input-lg {
+                font-size: 1.1rem;
+                padding: 10px 12px;
+            }
+            .btn-lg {
+                font-size: 1.1rem;
+                padding: 10px 25px;
+            }
+        }
+    </style>
+}
+
+<div class="main-content">
+    <div class="card">
+        <!-- Card Header -->
+        <div class="card-header">
+            <h2 class="mb-0 page-title">Thêm Người dùng</h2>
+        </div>
+        <div class="card-body">
+            <form method="post" asp-action="CreateUser" aria-label="Form thêm người dùng mới">
+                <div class="mb-3">
+                    <label for="username" class="form-label">Tên đăng nhập</label>
+                    <input type="text" class="form-control input-lg" id="username" name="username" required aria-required="true" aria-describedby="usernameHelp" />
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control input-lg" id="email" name="email" required aria-required="true" aria-describedby="emailHelp" />
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label">Mật khẩu</label>
+                    <input type="password" class="form-control input-lg" id="password" name="password" required aria-required="true" aria-describedby="passwordHelp" />
+                </div>
+                <div class="mb-3">
+                    <label for="role" class="form-label">Vai trò</label>
+                    <select name="role" id="role" class="form-control input-lg" aria-required="true" aria-describedby="roleHelp">
+                        <option value="Admin">Admin</option>
+                        <option value="Employee">Nhân Viên</option>
+                        <option value="User">Người Dùng</option>
+                    </select>
+                </div>
+                <div class="d-flex justify-content-end">
+                    <button type="submit" class="btn btn-primary btn-lg" aria-label="Nút thêm người dùng mới">Thêm người dùng</button>
+                    <a href="@Url.Action("UserManagement", "Admin")" class="btn btn-back btn-lg" aria-label="Nút quay lại">Quay lại</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

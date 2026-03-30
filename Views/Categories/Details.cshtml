@@ -1,0 +1,184 @@
+﻿@model JapaneseLearningWeb.Models.Category
+
+@{
+    ViewData["Title"] = "Chi tiết danh mục";
+}
+
+<style>
+    /* Khung trắng có bo góc và shadow */
+    .card-center {
+        background: #ffffff;
+        border-radius: 16px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        padding: 24px;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+    }
+
+        /* Card Header */
+        .card-center h1 {
+            color: #fff;
+            text-align: center;
+            margin-bottom: 1.5rem;
+            font-size: 2.8rem;
+            font-weight: 700;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+    /* Card Header Background */
+    .card-header {
+        background-color: #40E0D0; /* Turquoise */
+        color: white;
+        border-radius: 12px 12px 0 0;
+    }
+
+    /* Label */
+    .card-center dt {
+        font-weight: 600;
+        color: #40E0D0; /* Turquoise */
+        font-size: 1.25rem;
+        text-align: left;
+    }
+
+    /* Khoảng trống giữa các dòng dd */
+    .card-center dd {
+        margin-bottom: 1.2rem;
+        font-size: 1.15rem;
+        color: #5a1e1e; /* Màu đỏ nâu nhẹ để hài hòa */
+    }
+
+    /* Bo tròn, bóng nhẹ, hiệu ứng hover cho nút */
+    .btn-back, .btn-primary, .btn-danger, .btn-secondary {
+        border-radius: 12px;
+        font-size: 1.2rem;
+        padding: 10px 28px;
+        font-weight: 600;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        transition: background-color 0.3s ease, box-shadow 0.3s ease;
+        cursor: pointer;
+        user-select: none;
+        border: none;
+        display: inline-block;
+    }
+
+    .btn-primary {
+        background-color: #40E0D0; /* Turquoise */
+        color: white;
+    }
+
+        .btn-primary:hover, .btn-primary:focus {
+            background-color: #1C8B87; /* Darker turquoise */
+            box-shadow: 0 6px 18px rgba(28, 139, 135, 0.7);
+            outline: none;
+            color: white;
+        }
+
+    .btn-danger {
+        background-color: #d9534f;
+        color: white;
+    }
+
+        .btn-danger:hover, .btn-danger:focus {
+            background-color: #b52c3b;
+            box-shadow: 0 6px 18px rgba(181, 44, 59, 0.7);
+            outline: none;
+            color: white;
+        }
+
+    .btn-secondary {
+        background-color: #6c757d;
+        color: white;
+    }
+
+        .btn-secondary:hover, .btn-secondary:focus {
+            background-color: #565e64;
+            box-shadow: 0 6px 18px rgba(86, 94, 100, 0.7);
+            outline: none;
+            color: white;
+        }
+
+    /* Khoảng cách giữa các nút */
+    .card-center .btn + .btn {
+        margin-left: 12px;
+    }
+
+    /* Responsive cho điện thoại */
+    @@media (max-width: 576px) {
+        .card-center h1
+
+    {
+        font-size: 2rem;
+    }
+
+    .card-center dt {
+        font-size: 1.1rem;
+    }
+
+    .card-center dd {
+        font-size: 1rem;
+    }
+
+    .btn-back, .btn-primary, .btn-danger, .btn-secondary {
+        font-size: 1rem;
+        padding: 8px 20px;
+    }
+
+    }
+</style>
+
+<div class="container" role="main" aria-labelledby="categoryDetailTitle">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card-center" role="region" aria-label="Thông tin chi tiết danh mục">
+                <!-- Card Header -->
+                <div class="card-header">
+                    <h1 id="categoryDetailTitle">Chi tiết danh mục</h1>
+                </div>
+
+                <hr />
+
+                <!-- Card Body -->
+                <dl class="row">
+                    <dt class="col-sm-4">Tên danh mục</dt>
+                    <dd class="col-sm-8">@Model.Name</dd>
+
+                    <dt class="col-sm-4">Mô tả</dt>
+                    <dd class="col-sm-8">@Model.Description</dd>
+
+                    <dt class="col-sm-4">Ngày tạo</dt>
+                    <dd class="col-sm-8">@Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")</dd>
+                </dl>
+
+                <!-- Action Buttons -->
+                <div class="text-center mt-4">
+                    @if (User.IsInRole("Admin") || User.IsInRole("Nhân viên"))
+                    {
+                        <a asp-action="Edit"
+                           asp-route-id="@Model.CategoryId"
+                           class="btn btn-primary"
+                           role="button"
+                           aria-label="Chỉnh sửa danh mục">
+                            <i class="fas fa-edit me-1" aria-hidden="true"></i> Chỉnh sửa
+                        </a>
+                    }
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <a asp-action="Delete"
+                           asp-route-id="@Model.CategoryId"
+                           class="btn btn-danger"
+                           role="button"
+                           aria-label="Xóa danh mục">
+                            <i class="fas fa-trash-alt me-1" aria-hidden="true"></i> Xóa
+                        </a>
+                    }
+                    <a asp-action="Index"
+                       class="btn btn-secondary btn-back"
+                       role="button"
+                       aria-label="Quay lại danh sách danh mục">
+                        <i class="fas fa-arrow-left me-1" aria-hidden="true"></i> Quay lại danh sách
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

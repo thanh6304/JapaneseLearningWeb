@@ -1,0 +1,276 @@
+﻿@model List<UserRoleViewModel>
+
+@{
+    ViewData["Title"] = "Quản lý Người dùng";
+}
+
+@section Styles {
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #5a1e1e;
+            background-color: #fff5f5;
+            padding: 0;
+            position: relative;
+        }
+
+        .main-content {
+            background: #fff;
+            border-radius: 22px;
+            margin-top: 0;
+            margin-bottom: 0;
+            padding: 36px 28px 32px 28px;
+            min-height: calc(100vh - 110px);
+            box-shadow: 0 2px 16px rgba(23,182,183,0.07);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: var(--teal);
+            text-align: center;
+        }
+
+        /* Button style for "Thêm người dùng" in card header */
+        .btn-add-user {
+            font-size: 1rem;
+            padding: 8px 16px;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            user-select: none;
+            background-color: #ffffff; /* Nền trắng */
+            color: #17b6b7; /* Chữ xanh (teal) */
+            border: 2px solid #17b6b7; /* Viền xanh */
+            box-shadow: 0 2px 8px rgba(23, 182, 183, 0.3);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px; /* Khoảng cách giữa icon và chữ */
+            min-width: 120px;
+        }
+
+            .btn-add-user:hover,
+            .btn-add-user:focus {
+                background-color: #f0f9f9; /* Nền nhạt khi hover */
+                color: #0ba0a1; /* Chữ xanh đậm hơn khi hover */
+                box-shadow: 0 4px 12px rgba(23, 182, 183, 0.4);
+                outline: none;
+                transform: translateY(-1px); /* Hiệu ứng nâng nhẹ khi hover */
+            }
+
+            .btn-add-user:active {
+                transform: translateY(1px); /* Hiệu ứng nhấn xuống khi click */
+                box-shadow: 0 1px 4px rgba(23, 182, 183, 0.2);
+            }
+
+        /* Table and button styles */
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #fff0f0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(220, 53, 69, 0.15);
+            margin-bottom: 0;
+        }
+
+            .table th {
+                background-color: #17b6b7; /* Tiêu đề bảng màu teal */
+                color: white;
+                font-weight: 700;
+                padding: 12px 15px;
+                border-bottom: 1px solid #17b6b7;
+                text-align: left;
+            }
+
+            .table td {
+                padding: 12px 15px;
+                border-bottom: 1px solid #17b6b7;
+                text-align: left;
+                color: #5a1e1e;
+                font-weight: 600;
+                vertical-align: middle;
+            }
+
+        .btn-update {
+            background-color: #17b6b7; /* Nút Cập nhật màu teal */
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            box-shadow: 0 2px 6px rgba(23, 182, 183, 0.3);
+            transition: all 0.3s ease;
+        }
+
+            .btn-update:hover,
+            .btn-update:focus {
+                background-color: #0ba0a1;
+                box-shadow: 0 4px 8px rgba(23, 182, 183, 0.4);
+                transform: translateY(-1px);
+            }
+
+            .btn-update:active {
+                transform: translateY(1px);
+                box-shadow: 0 1px 4px rgba(23, 182, 183, 0.2);
+            }
+
+        .btn-delete {
+            background-color: #a71d2a; /* Nút Xóa màu đỏ */
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            box-shadow: 0 2px 6px rgba(167, 29, 42, 0.3);
+            transition: all 0.3s ease;
+        }
+
+            .btn-delete:hover,
+            .btn-delete:focus {
+                background-color: #8a1722;
+                box-shadow: 0 4px 8px rgba(167, 29, 42, 0.4);
+                transform: translateY(-1px);
+            }
+
+            .btn-delete:active {
+                transform: translateY(1px);
+                box-shadow: 0 1px 4px rgba(167, 29, 42, 0.2);
+            }
+
+        .btn-edit {
+            background-color: #e0a800; /* Nút Sửa màu vàng */
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            box-shadow: 0 2px 6px rgba(224, 168, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+
+            .btn-edit:hover,
+            .btn-edit:focus {
+                background-color: #c68f00;
+                box-shadow: 0 4px 8px rgba(224, 168, 0, 0.4);
+                transform: translateY(-1px);
+            }
+
+            .btn-edit:active {
+                transform: translateY(1px);
+                box-shadow: 0 1px 4px rgba(224, 168, 0, 0.2);
+            }
+
+        .form-select.input-lg {
+            font-size: 1rem;
+            padding: 6px 10px;
+            border-radius: 6px;
+            border: 1.5px solid #17b6b7;
+            color: #5a1e1e;
+            background-color: #fff0f0;
+        }
+
+            .form-select.input-lg:focus {
+                border-color: #b52c3b;
+                box-shadow: 0 0 6px rgba(213, 57, 70, 0.6);
+                outline: none;
+                background-color: #fff;
+            }
+
+        /* Custom Green Color */
+        :root {
+            --teal: #17b6b7;
+            --teal-hover: #0ba0a1;
+        }
+
+        /* Card Header Styling */
+        .card-header {
+            background-color: #17b6b7;
+            color: white;
+            font-weight: 600;
+            padding: 15px;
+            border-radius: 12px 12px 0 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+            .card-header .page-title {
+                font-size: 2rem;
+                margin: 0;
+                color: #ffffff; /* Chữ trắng trong header */
+            }
+    </style>
+}
+
+<div class="main-content">
+    <div class="card shadow-sm rounded-4 mb-4">
+        <!-- Card Header with Green and "Thêm người dùng" button -->
+        <div class="card-header d-flex align-items-center justify-content-between">
+            <h2 class="mb-0 page-title">Quản lý Người dùng</h2>
+            <a href="/Admin/CreateUser" class="btn-add-user">
+                <i class="fas fa-plus"></i> Thêm người dùng
+            </a>
+        </div>
+
+        <div class="card-body">
+            <table class="table user-table">
+                <thead>
+                    <tr>
+                        <th>Tên đăng nhập</th>
+                        <th>Email</th>
+                        <th>Role hiện tại</th>
+                        <th>Thay đổi Role</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var user in Model)
+                    {
+                        bool isAdmin = user.Roles.Contains("Admin");
+                        bool isEmployee = user.Roles.Contains("Employee");
+                        bool isUser = user.Roles.Contains("User");
+
+                        <tr>
+                            <td>@user.UserName</td>
+                            <td>@user.Email</td>
+                            <td>@string.Join(", ", user.Roles)</td>
+                            <td>
+                                <form method="post" asp-action="UpdateUserRole" class="role-update-form">
+                                    <input type="hidden" name="userId" value="@user.UserId" />
+                                    <select name="role" class="form-select input-lg" style="width: 150px; display: inline-block;">
+                                        <option value="Admin" selected="@(isAdmin ? "selected" : null)">Admin</option>
+                                        <option value="Employee" selected="@(isEmployee ? "selected" : null)">Nhân Viên</option>
+                                        <option value="User" selected="@(isUser ? "selected" : null)">Người Dùng</option>
+                                    </select>
+                                    <button type="submit" class="btn-update">Cập nhật</button>
+                                </form>
+                            </td>
+                            <td>
+                                <div class="action-btns" style="display: flex; gap: 8px;">
+                                    <form method="post" asp-action="DeleteUser" onsubmit="return confirm('Bạn có chắc chắn muốn xóa?')" style="display:inline;">
+                                        <input type="hidden" name="userId" value="@user.UserId" />
+                                        <button type="submit" class="btn-delete">Xóa</button>
+                                    </form>
+                                    <a href="@Url.Action("EditUser", "Admin", new { userId = user.UserId })" class="btn-edit">Sửa</a>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <!-- Thêm Font Awesome cho biểu tượng cộng -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+}

@@ -1,0 +1,181 @@
+﻿@* @using JapaneseLearningWeb.Models
+@model List<Course>
+
+@{
+    ViewData["Title"] = "Khóa học của tôi";
+    var freeCourses = Model.Where(c => c.IsFree).ToList();
+    var paidCourses = Model.Where(c => !c.IsFree).ToList();
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">Khóa học của tôi</h2>
+
+    <h4>Khóa học miễn phí</h4>
+    @if (freeCourses.Any())
+    {
+        <ul class="list-group mb-4">
+            @foreach (var course in freeCourses)
+            {
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    @course.Title
+                    <span class="badge bg-success">Miễn phí</span>
+                </li>
+            }
+        </ul>
+    }
+    else
+    {
+        <p>Không có khóa học miễn phí nào.</p>
+    }
+
+    <h4>Khóa học đã mua</h4>
+    @if (paidCourses.Any())
+    {
+        <ul class="list-group mb-4">
+            @foreach (var course in paidCourses)
+            {
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    @course.Title
+                    <span class="badge bg-primary">@($"{course.Price:N0} VND")</span>
+                </li>
+            }
+        </ul>
+    }
+    else
+    {
+        <p>Bạn chưa mua khóa học nào.</p>
+    }
+
+    <div class="mt-4">
+        <a asp-controller="Account" asp-action="RegisterCourse" class="btn btn-primary">
+            Mua thêm khóa học
+        </a>
+    </div>
+</div>
+ *@
+ @using JapaneseLearningWeb.Models
+@model List<Course>
+
+@{
+    ViewData["Title"] = "Khóa học của tôi";
+    var freeCourses = Model.Where(c => c.IsFree).ToList();
+    var paidCourses = Model.Where(c => !c.IsFree).ToList();
+}
+
+<div class="container mt-5">
+    <!-- Title -->
+    <h2 class="text-center mb-4 text-danger">@ViewData["Title"]</h2>
+
+    <!-- Free Courses Section -->
+    <div class="mb-4">
+        <h4 class="text-primary">Khóa học miễn phí</h4>
+        @if (freeCourses.Any())
+        {
+            <ul class="list-group">
+                @foreach (var course in freeCourses)
+                {
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <span>@course.Title</span>
+                        <span class="badge bg-success">Miễn phí</span>
+                    </li>
+                }
+            </ul>
+        }
+        else
+        {
+            <p class="text-muted">Không có khóa học miễn phí nào.</p>
+        }
+    </div>
+
+    <!-- Paid Courses Section -->
+    <div class="mb-4">
+        <h4 class="text-primary">Khóa học đã mua</h4>
+        @if (paidCourses.Any())
+        {
+            <ul class="list-group">
+                @foreach (var course in paidCourses)
+                {
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        <span>@course.Title</span>
+                        <span class="badge bg-primary">@($"{course.Price:N0} VND")</span>
+                    </li>
+                }
+            </ul>
+        }
+        else
+        {
+            <p class="text-muted">Bạn chưa mua khóa học nào.</p>
+        }
+    </div>
+
+    <!-- Button to Buy More Courses -->
+    <div class="text-center">
+        <a asp-controller="Account" asp-action="RegisterCourse" class="btn btn-danger btn-lg">
+            Mua thêm khóa học
+        </a>
+    </div>
+</div>
+
+@section Styles {
+    <style>
+        /* Căn chỉnh tiêu đề */
+        h2.text-center {
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+
+        h4.text-primary {
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: #007bff;
+        }
+
+        /* Căn chỉnh danh sách khóa học */
+        .list-group-item {
+            font-size: 1.2rem;
+            border: none;
+            padding: 1rem;
+            background-color: #f8f9fa;
+        }
+
+            .list-group-item span {
+                font-weight: 500;
+            }
+
+        .badge {
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        /* Căn giữa các nút */
+        .btn-lg {
+            font-size: 1.25rem;
+            padding: 12px 36px;
+            border-radius: 30px;
+            font-weight: 600;
+        }
+
+        /* Responsive Styling */
+        @@media (max-width: 576px) {
+            h2 .text-center
+
+        {
+            font-size: 2rem;
+        }
+
+        h4.text-primary {
+            font-size: 1.5rem;
+        }
+
+        .list-group-item {
+            font-size: 1rem;
+        }
+
+        .btn-lg {
+            font-size: 1rem;
+            padding: 10px 28px;
+        }
+
+        }
+    </style>
+}

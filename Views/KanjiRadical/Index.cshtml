@@ -1,0 +1,219 @@
+﻿@model JapaneseLearningWeb.Models.PagedListViewModel<JapaneseLearningWeb.Models.KanjiRadical>
+
+@{
+    ViewData["Title"] = "Danh sách Bộ thủ";
+    int currentPage = Model.PageNumber;
+    int pageSize = Model.PageSize;
+    int totalPages = (int)Math.Ceiling((double)Model.TotalItems / pageSize);
+}
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <main class="col-md-10">
+            <!-- Card Header -->
+            <div class="card shadow-sm mb-4 radical-list-card">
+                <div class="card-header d-flex justify-content-between align-items-center radical-header">
+                    <h5 class="mb-0">
+                        <i class="fas fa-book-open me-2"></i>Danh sách Bộ thủ
+                    </h5>
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <a asp-action="Create" class="btn btn-light btn-sm shadow-sm">
+                            <i class="fas fa-plus-circle me-1"></i> Tạo Bộ thủ mới
+                        </a>
+                    }
+                </div>
+            </div>
+
+            <!-- Search Form -->
+            <form asp-action="Index" method="get" class="mb-4">
+                <div class="input-group shadow-sm rounded overflow-hidden search-bar-radical">
+                    <span class="input-group-text bg-white border-0">
+                        <i class="fas fa-search text-info"></i>
+                    </span>
+                    <input type="text" name="keyword" value="@Model.Keyword" class="form-control border-0" placeholder="Tìm kiếm bộ thủ hoặc ý nghĩa..." />
+                    <button type="submit" class="btn btn-info text-white">Tìm kiếm</button>
+                    @if (!string.IsNullOrEmpty(Model.Keyword))
+                    {
+                        <a asp-action="Index" class="btn btn-outline-info ms-2">Xóa bộ lọc</a>
+                    }
+                </div>
+            </form>
+
+            <!-- Radical Cards -->
+            <div class="row g-4">
+                @if (Model.Items != null && Model.Items.Any())
+                {
+                    @foreach (var item in Model.Items)
+                    {
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100 shadow-sm border-0 rounded-3 radical-item-card">
+                                <div class="card-body">
+                                    <h3 class="card-title text-center text-danger" style="font-size: 2.5rem;">@item.RadicalKanji</h3>
+                                    <div class="mb-3">
+                                        <i class="fas fa-book-open me-2 text-info"></i>
+                                        <strong>Ý nghĩa (Hanja):</strong> @(string.IsNullOrEmpty(item.RadicalHanjaMeaning) ? "Không có" : item.RadicalHanjaMeaning)
+                                    </div>
+                                    <div class="text-center">
+                                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-outline-info btn-sm me-2" style="border-radius: 25px;">
+                                            <i class="fas fa-info-circle me-1"></i>Chi tiết
+                                        </a>
+                                        @if (User.IsInRole("Admin") || User.IsInRole("Employee"))
+                                        {
+                                            <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-outline-warning btn-sm me-2" style="border-radius: 25px;">
+                                                <i class="fas fa-edit me-1"></i>Sửa
+                                            </a>
+                                            <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-outline-danger btn-sm" style="border-radius: 25px;">
+                                                <i class="fas fa-trash-alt me-1"></i>Xóa
+                                            </a>
+                                        }
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <div class="col-12 text-center py-5">
+                        <i class="fas fa-exclamation-circle fa-3x text-muted mb-3"></i>
+                        <p class="text-muted">Không tìm thấy bộ thủ nào.</p>
+                    </div>
+                }
+            </div>
+
+            <!-- Pagination -->
+            @if (totalPages > 1)
+            {
+                <nav aria-label="Page navigation" class="mt-5">
+                    <ul class="pagination justify-content-center">
+                        <li class="page-item @(currentPage == 1 ? "disabled" : "")">
+                            <a class="page-link bg-info text-white border-0" asp-action="Index" asp-route-pageNumber="@(currentPage - 1)" asp-route-pageSize="@pageSize" asp-route-keyword="@Model.Keyword">
+                                <i class="fas fa-chevron-left"></i> Trước
+                            </a>
+                        </li>
+
+                        @for (int i = 1; i <= totalPages; i++)
+                        {
+                            <li class="page-item @(i == currentPage ? "active" : "")">
+                                <a class="page-link @(i == currentPage ? "bg-info text-white border-0" : "text-info")" asp-action="Index" asp-route-pageNumber="@i" asp-route-pageSize="@pageSize" asp-route-keyword="@Model.Keyword">@i</a>
+                            </li>
+                        }
+
+                        <li class="page-item @(currentPage == totalPages ? "disabled" : "")">
+                            <a class="page-link bg-info text-white border-0" asp-action="Index" asp-route-pageNumber="@(currentPage + 1)" asp-route-pageSize="@pageSize" asp-route-keyword="@Model.Keyword">
+                                Tiếp <i class="fas fa-chevron-right"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            }
+
+            <!-- Display Total Items -->
+            <div class="text-center mt-4">
+                <p class="text-muted"><i class="fas fa-list me-2"></i>Tổng cộng: @Model.TotalItems bộ thủ</p>
+            </div>
+        </main>
+    </div>
+</div>
+
+<style>
+    body {
+        background: #f7fcfd !important;
+    }
+
+    .radical-list-card {
+        background: #fff;
+        border-radius: 15px;
+    }
+
+    .radical-header {
+        background: #17b6b7 !important;
+        color: #fff !important;
+        border-radius: 15px 15px 0 0;
+        font-weight: 700;
+        font-size: 1.15rem;
+        letter-spacing: 0.5px;
+    }
+
+    .search-bar-radical {
+        background: #eafafc;
+    }
+
+    .radical-item-card {
+        background: #fcfdff;
+        border-radius: 14px;
+        min-height: 220px;
+        margin-bottom: 8px;
+    }
+
+    .card-title {
+        font-size: 2rem;
+    }
+
+    .btn-outline-info, .btn-outline-warning, .btn-outline-danger {
+        min-width: 80px;
+        font-weight: 600;
+        border-width: 2px;
+    }
+
+    .btn-outline-info {
+        border-color: #17b6b7 !important;
+        color: #17b6b7;
+        background: #fff;
+    }
+
+    .btn-outline-warning {
+        border-color: #e0a800 !important;
+        color: #b89c0a;
+        background: #fff;
+    }
+
+    .btn-outline-danger {
+        border-color: #dc3545 !important;
+        color: #dc3545;
+        background: #fff;
+    }
+
+    .btn-outline-info:hover, .btn-outline-info:focus {
+        background: #17b6b7;
+        color: #fff;
+        border-color: #17b6b7 !important;
+    }
+
+    .btn-outline-warning:hover, .btn-outline-warning:focus {
+        background: #e0a800;
+        color: #fff;
+        border-color: #e0a800 !important;
+    }
+
+    .btn-outline-danger:hover, .btn-outline-danger:focus {
+        background: #dc3545;
+        color: #fff;
+        border-color: #dc3545 !important;
+    }
+
+    .pagination .page-link {
+        margin: 0 4px;
+        border-radius: 8px;
+        font-weight: 500;
+    }
+
+    .pagination .active .page-link {
+        background: #17b6b7 !important;
+        color: #fff !important;
+        border: none;
+    }
+    @@media (max-width: 768px) {
+        .card-title
+
+    {
+        font-size: 1.4rem;
+    }
+
+    .radical-item-card {
+        min-height: 180px;
+    }
+
+    }
+</style>

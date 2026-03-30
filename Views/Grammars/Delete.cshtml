@@ -1,0 +1,161 @@
+﻿@model JapaneseLearningWeb.Models.Grammar
+
+@{
+    ViewData["Title"] = "Xóa ngữ pháp";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<style>
+    :root {
+        --teal: #17b6b7; /* Màu xanh ngọc */
+        --teal-hover: #0ba0a1;
+        --teal-light: #e0f7f7;
+    }
+
+    body {
+        font-family: 'Montserrat', sans-serif;
+        background-color: #fff5f5;
+        color: #5a1e1e;
+        padding: 20px 0;
+    }
+
+    .container {
+        max-width: 700px;
+        background-color: #fff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 25px rgba(220, 53, 69, 0.15);
+    }
+
+    .card-header {
+        background-color: var(--teal);
+        color: white !important;
+        font-weight: 700;
+        font-size: 1.3rem;
+        border-top-left-radius: 12px;
+        border-top-right-radius: 12px;
+    }
+
+    .alert-warning {
+        background-color: var(--teal-light);
+        color: #5a1e1e;
+        font-weight: 600;
+        border-radius: 10px;
+    }
+
+    .form-label {
+        font-weight: 600;
+        color: #7f1d1d;
+    }
+
+    .form-control,
+    .form-select,
+    textarea.form-control {
+        border-radius: 8px;
+        border: 1.5px solid var(--teal);
+        background-color: #fff0f0;
+        color: #5a1e1e;
+        font-size: 1.1rem;
+        padding: 12px 15px;
+        transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .form-control:focus,
+        .form-select:focus,
+        textarea.form-control:focus {
+            border-color: #b52c3b;
+            box-shadow: 0 0 8px rgba(213, 57, 70, 0.6);
+            outline: none;
+            background-color: #fff;
+            color: #5a1e1e;
+        }
+
+    .btn-danger {
+        background-color: var(--teal);
+        color: white !important;
+        border-radius: 30px;
+        font-weight: 700;
+        font-size: 1.25rem;
+        padding: 12px 30px;
+        box-shadow: 0 4px 12px rgba(220, 53, 69, 0.4);
+        transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .btn-danger:hover,
+        .btn-danger:focus {
+            background-color: var(--teal-hover);
+            box-shadow: 0 6px 18px rgba(181, 44, 59, 0.7);
+            outline: none;
+            color: white !important;
+        }
+
+    .btn-secondary {
+        border-radius: 30px;
+        font-weight: 700;
+        font-size: 1.25rem;
+        padding: 12px 30px;
+        color: white;
+        background-color: #6c757d;
+        border: none;
+        box-shadow: 0 4px 12px rgba(108, 117, 125, 0.4);
+        transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .btn-secondary:hover,
+        .btn-secondary:focus {
+            background-color: #565e64;
+            box-shadow: 0 6px 18px rgba(86, 94, 100, 0.7);
+            outline: none;
+            color: white;
+        }
+</style>
+
+<div class="container mt-5">
+    <div class="card shadow-sm">
+        <!-- Card Header -->
+        <div class="card-header d-flex align-items-center gap-2">
+            <i class="fas fa-trash-alt"></i>
+            <h3 class="card-title mb-0">Xóa ngữ pháp</h3>
+        </div>
+        <!-- Card Body -->
+        @* <div class="card-body">
+            <h2 class="mb-4" style="color: #b52c3b; font-weight: 700;">Xác nhận xóa ngữ pháp</h2> *@
+
+            <div class="alert alert-warning" style="border-radius: 10px; font-weight: 600;">
+                Bạn có chắc chắn muốn xóa ngữ pháp này không? Hành động này không thể hoàn tác.
+            </div>
+
+            <dl class="row" style="color: #5a1e1e; font-size: 1.1rem; margin-top: 20px;">
+                <dt class="col-sm-3 fw-semibold" style="color: #b52c3b;">Bài học</dt>
+                <dd class="col-sm-9">@Model.Lesson?.Title</dd>
+
+                <dt class="col-sm-3 fw-semibold" style="color: #b52c3b;">Quy tắc</dt>
+                <dd class="col-sm-9">@Model.Rule</dd>
+
+                <dt class="col-sm-3 fw-semibold" style="color: #b52c3b;">Ví dụ</dt>
+                <dd class="col-sm-9">@Model.Example</dd>
+
+                <dt class="col-sm-3 fw-semibold" style="color: #b52c3b;">Cấp độ</dt>
+                <dd class="col-sm-9">@Model.Level</dd>
+
+                <dt class="col-sm-3 fw-semibold" style="color: #b52c3b;">Ghi chú</dt>
+                <dd class="col-sm-9">@Model.Notes</dd>
+            </dl>
+
+            <form asp-action="Delete" method="post" class="mt-4">
+                <input type="hidden" asp-for="GrammarId" />
+                <div class="d-flex">
+                    <button type="submit" class="btn btn-danger me-2 flex-fill" style="font-weight: 700; font-size: 1.2rem; border-radius: 30px; box-shadow: 0 4px 12px rgba(220, 53, 69, 0.4);">
+                        Xóa
+                    </button>
+                    <a asp-action="Index" class="btn btn-secondary flex-fill" style="font-weight: 700; font-size: 1.2rem; border-radius: 30px;">
+                        Hủy
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>

@@ -1,0 +1,787 @@
+﻿@* <!DOCTYPE html> *@
+@* <html lang="vi"> *@
+@* <head> *@
+@*     <meta charset="utf-8" /> *@
+@*     <meta name="viewport" content="width=device-width, initial-scale=1.0" /> *@
+@*     <title>@ViewData["Title"] - Học Tiếng Nhật</title> *@
+@*     <!-- Bootstrap CSS --> *@
+@*     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" /> *@
+@*     <!-- Font Awesome --> *@
+@*     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" /> *@
+@*     <!-- Google Fonts --> *@
+@*     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet"> *@
+@*     <style> *@
+@*         html, body { *@
+@*             height: 100%; *@
+@*             min-height: 100%; *@
+@*         } *@
+
+@*         body { *@
+@*             min-height: 100vh; *@
+@*             display: flex; *@
+@*             flex-direction: column; *@
+@*             font-family: 'Roboto', sans-serif; *@
+@*             background: linear-gradient(120deg, #f8f9fa 0%, #ffe3e3 100%); *@
+@*             margin: 0; *@
+@*         } *@
+
+@*         /* MAIN CONTAINER FLEX LAYOUT */ *@
+@*         .main-container { *@
+@*             flex: 1 0 auto; *@
+@*             display: flex; *@
+@*             flex-direction: column; *@
+@*             min-height: 0; *@
+@*             padding-bottom: 0 !important; *@
+@*         } *@
+
+@*         .row.main-layout-row { *@
+@*             flex: 1 0 auto; *@
+@*             min-height: 0; *@
+@*             display: flex; *@
+@*             align-items: stretch; /* Đảm bảo 2 cột luôn cùng cao */ *@
+@*         } *@
+
+@*         .sidebar-custom { *@
+@*             background: #fff; *@
+@*             border-radius: 18px 0 0 18px; *@
+@*             box-shadow: 0 2px 16px rgba(23,182,183,0.07); *@
+@*             padding: 24px 18px; *@
+@*             margin: 0; *@
+@*             display: flex; *@
+@*             flex-direction: column; *@
+
+@*             /* Để flexbox tự động chiều cao, không set height */ *@
+@*         } *@
+
+@*         main { *@
+@*             flex: 1 1 0; *@
+@*             background: #fff; *@
+@*             border-radius: 0 22px 22px 0; *@
+@*             box-shadow: 0 2px 16px rgba(23,182,183,0.07); *@
+@*             margin: 0 !important; *@
+@*             padding: 38px 34px 32px 34px; *@
+@*             display: flex; *@
+@*             flex-direction: column; *@
+@*             /* Không ép height, flex sẽ giãn tự động */ *@
+@*         } *@
+
+@*         /* NAVBAR */ *@
+@*         .navbar-custom { *@
+@*             background: #fff; *@
+@*             border-bottom: 2px solid #17b6b7; *@
+@*             box-shadow: none; *@
+@*             padding-top: 8px; *@
+@*             padding-bottom: 8px; *@
+@*         } *@
+
+@*             .navbar-custom .navbar-brand { *@
+@*                 font-family: 'Montserrat', sans-serif; *@
+@*                 font-size: 2rem; *@
+@*                 font-weight: 700; *@
+@*                 color: #17b6b7 !important; *@
+@*                 letter-spacing: 1px; *@
+@*                 display: flex; *@
+@*                 align-items: center; *@
+@*             } *@
+
+@*             .navbar-custom .navbar-nav .nav-link { *@
+@*                 color: #444; *@
+@*                 font-weight: 500; *@
+@*                 font-size: 1.13rem; *@
+@*                 padding: 8px 20px !important; *@
+@*                 border-radius: 10px; *@
+@*                 margin: 0 2px; *@
+@*                 transition: background .2s, color .2s; *@
+@*                 display: flex; *@
+@*                 align-items: center; *@
+@*             } *@
+
+@*                 .navbar-custom .navbar-nav .nav-link:hover, *@
+@*                 .navbar-custom .navbar-nav .nav-link.active { *@
+@*                     background: #e3f7fb; *@
+@*                     color: #17b6b7 !important; *@
+@*                     font-weight: 700; *@
+@*                 } *@
+
+@*             .navbar-custom .navbar-toggler { *@
+@*                 border-radius: 8px; *@
+@*                 border: 1px solid #17b6b7; *@
+@*             } *@
+
+@*         .sidebar-title { *@
+@*             color: #17b6b7; *@
+@*             font-size: 1.16rem; *@
+@*             font-family: 'Montserrat', sans-serif; *@
+@*             font-weight: 700; *@
+@*             margin-bottom: 14px; *@
+@*             margin-top: 10px; *@
+@*         } *@
+
+@*         .sidebar-custom .nav-link { *@
+@*             color: #444; *@
+@*             font-size: 1.07rem; *@
+@*             border-radius: 8px; *@
+@*             margin-bottom: 7px; *@
+@*             padding: 7px 10px; *@
+@*             transition: background .18s; *@
+@*             display: flex; *@
+@*             align-items: center; *@
+@*         } *@
+
+@*             .sidebar-custom .nav-link:hover, *@
+@*             .sidebar-custom .nav-link.active { *@
+@*                 background: #e3f7fb; *@
+@*                 color: #17b6b7; *@
+@*                 font-weight: 700; *@
+@*             } *@
+
+@*             .sidebar-custom .nav-link i { *@
+@*                 width: 23px; *@
+@*             } *@
+
+@*         /* FOOTER: Luôn nằm sau nội dung, không bám sát đáy nếu nội dung ngắn */ *@
+@*         footer.custom-footer { *@
+@*             flex-shrink: 0; *@
+@*             margin-top: 0 !important; *@
+@*             background-color: #f8f9fa; *@
+@*             border-top: 1px solid #ddd; *@
+@*             text-align: center; *@
+@*             font-size: 1rem; *@
+@*             color: #666; *@
+@*             padding: 20px 0; *@
+@*             border-radius: 0 0 18px 18px; *@
+@*             box-shadow: 0 -1px 8px rgba(23,182,183,0.06); *@
+@*         } *@
+
+@*         @@media (max-width: 991px) { *@
+@*             .sidebar-custom { *@
+@*                 border-radius: 14px 14px 0 0; *@
+@*                 padding: 16px 7px; *@
+@*             } *@
+
+@*             main { *@
+@*                 border-radius: 0 0 14px 14px; *@
+@*                 padding: 18px 7px 14px 7px; *@
+@*             } *@
+@*         } *@
+
+@*         @@media (max-width: 600px) { *@
+@*             .sidebar-custom { *@
+@*                 padding: 6px 2px; *@
+@*                 border-radius: 8px 8px 0 0; *@
+@*             } *@
+
+@*             main { *@
+@*                 padding: 8px 2px; *@
+@*                 border-radius: 0 0 8px 8px; *@
+@*             } *@
+@*         } *@
+@*     </style> *@
+@*     @RenderSection("Styles", required: false) *@
+@* </head> *@
+@* <body> *@
+@*     <!-- Navbar --> *@
+@*     <nav class="navbar navbar-expand-lg navbar-light navbar-custom"> *@
+@*         <div class="container-fluid"> *@
+@*             <!-- Logo/trang chủ bên trái --> *@
+@*             <a class="navbar-brand" href="/"> *@
+@*                 <i class="fas fa-language me-2"></i> Học Tiếng Nhật *@
+@*             </a> *@
+@*             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"> *@
+@*                 <span class="navbar-toggler-icon"></span> *@
+@*             </button> *@
+@*             <!-- Các nút luôn bên phải nhờ ms-auto --> *@
+@*             <div class="collapse navbar-collapse" id="mainNavbar"> *@
+@*                 <ul class="navbar-nav ms-auto"> *@
+@*                     @if (!User.Identity.IsAuthenticated) *@
+@*                     { *@
+@*                         <li class="nav-item"> *@
+@*                             <a class="nav-link" href="/Home/Login"> *@
+@*                                 <i class="fas fa-sign-in-alt"></i> Đăng nhập *@
+@*                             </a> *@
+@*                         </li> *@
+@*                         <li class="nav-item"> *@
+@*                             <a class="nav-link" href="/Home/Register"> *@
+@*                                 <i class="fas fa-user-plus"></i> Đăng ký *@
+@*                             </a> *@
+@*                         </li> *@
+@*                     } *@
+@*                     else *@
+@*                     { *@
+@*                         <li class="nav-item"> *@
+@*                             <a class="nav-link" href="/Account/Profile"> *@
+@*                                 <i class="fas fa-id-badge"></i> Hồ sơ *@
+@*                             </a> *@
+@*                         </li> *@
+@*                         @if (User.IsInRole("Admin")) *@
+@*                         { *@
+@*                             <li class="nav-item"> *@
+@*                                 <a class="nav-link" href="/Admin/UserManagement"> *@
+@*                                     <i class="fas fa-users-cog"></i> Quản lý người dùng *@
+@*                                 </a> *@
+@*                             </li> *@
+@*                         } *@
+@*                         <li class="nav-item"> *@
+@*                             <a class="nav-link" href="/Account/MyCourses"> *@
+@*                                 <i class="fas fa-book"></i> Khóa học *@
+@*                             </a> *@
+@*                         </li> *@
+@*                         <li class="nav-item"> *@
+@*                             <form method="post" action="/Home/Logout" class="d-inline" id="logoutForm"> *@
+@*                                 <button type="submit" class="nav-link btn btn-link p-0" style="color:#444;"> *@
+@*                                     <i class="fas fa-sign-out-alt"></i> Đăng xuất *@
+@*                                 </button> *@
+@*                             </form> *@
+@*                         </li> *@
+@*                     } *@
+@*                 </ul> *@
+@*             </div> *@
+@*         </div> *@
+@*     </nav> *@
+@*     <!-- Layout --> *@
+@*     <div class="main-container"> *@
+@*         <div class="row main-layout-row"> *@
+@*             <!-- Sidebar bên trái --> *@
+@*             <nav class="col-md-3 col-lg-2 sidebar-custom"> *@
+@*                 <div class="sidebar-title"><i class="fas fa-book-open"></i> Học tập</div> *@
+@*                 <a class="nav-link" href="/Vocabularies/Index"><i class="fas fa-font"></i> Từ vựng</a> *@
+@*                 <a class="nav-link" href="/Grammars/Index"><i class="fas fa-spell-check"></i> Ngữ pháp</a> *@
+@*                 <a class="nav-link" href="/Kanjis/Index"><i class="fas fa-pen-nib"></i> Kanji</a> *@
+@*                 <a class="nav-link" href="/KanjiRadical/Index"><i class="fas fa-layer-group"></i> Bộ</a> *@
+@*                 <a class="nav-link" href="/Lessons/Index"><i class="fas fa-book"></i> Bài học</a> *@
+@*                 <a class="nav-link" href="/Courses/Index"><i class="fas fa-graduation-cap"></i> Khóa học</a> *@
+@*                 <a class="nav-link" href="/Categories/Index"><i class="fas fa-list-ul"></i> Danh mục</a> *@
+@*                 <hr /> *@
+@*                 <div class="sidebar-title"><i class="fas fa-edit"></i> Kiểm tra</div> *@
+@*                 <a class="nav-link" href="/KanjiCompose/Index"><i class="fas fa-file-alt"></i> Bài kiểm tra Kanji</a> *@
+@*                 <a class="nav-link" href="/Quizzes/Index"><i class="fas fa-question"></i> Bài kiểm tra</a> *@
+@*             </nav> *@
+@*             <!-- Main Content bên phải --> *@
+@*             <main class="col-md-9 col-lg-10"> *@
+@*                 @RenderBody() *@
+@*             </main> *@
+@*         </div> *@
+@*     </div> *@
+@*     <!-- Footer --> *@
+@*     <footer class="custom-footer"> *@
+@*         &copy; @DateTime.Now.Year - JapaneseLearningWeb *@
+@*     </footer> *@
+@*     <!-- Script Bootstrap & FontAwesome --> *@
+@*     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script> *@
+@*     <script src="~/lib/jquery/dist/jquery.min.js"></script> *@
+@*     <script src="~/js/site.js" asp-append-version="true"></script> *@
+@*     @RenderSection("Scripts", required: false) *@
+@*     <script> *@
+@*         document.addEventListener("DOMContentLoaded", function () { *@
+@*             const userId = '@User.FindFirst("sub")?.Value' || '@User.FindFirst("http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier")?.Value'; *@
+@*             if (userId) { *@
+@*                 localStorage.setItem("userId", userId); *@
+@*             } *@
+@*         }); *@
+@*         document.addEventListener("DOMContentLoaded", function () { *@
+@*             const logoutForm = document.getElementById("logoutForm"); *@
+@*             if (logoutForm) { *@
+@*                 logoutForm.addEventListener("submit", function (e) { *@
+@*                     // Xóa userId trong localStorage trước khi submit *@
+@*                     localStorage.removeItem("userId"); *@
+@*                 }); *@
+@*             } *@
+@*         }); *@
+@*     </script> *@
+@* </body> *@
+@* </html> *@
+
+@* _Layout.cshtml – FULL, đã tích hợp Chatbot AI (gọi đúng /api/ai/translate), Anti‑Forgery meta, guard init, URL tuyệt đối) *@
+@using Microsoft.AspNetCore.Antiforgery
+@inject IAntiforgery Xsrf
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Học Tiếng Nhật</title>
+
+    <!-- Anti‑Forgery token cho JS qua meta -->
+    <meta name="request-verification-token" content="@Xsrf.GetAndStoreTokens(Context).RequestToken" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        html, body {
+            height: 100%;
+            min-height: 100%;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(120deg, #f8f9fa 0%, #ffe3e3 100%);
+            margin: 0;
+        }
+        /* MAIN CONTAINER FLEX LAYOUT */
+        .main-container {
+            flex: 1 0 auto;
+            display: flex;
+            flex-direction: column;
+            min-height: 0;
+            padding-bottom: 0 !important;
+        }
+
+        .row.main-layout-row {
+            flex: 1 0 auto;
+            min-height: 0;
+            display: flex;
+            align-items: stretch;
+        }
+
+        .sidebar-custom {
+            background: #fff;
+            border-radius: 18px 0 0 18px;
+            box-shadow: 0 2px 16px rgba(23,182,183,0.07);
+            padding: 24px 18px;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        main {
+            flex: 1 1 0;
+            background: #fff;
+            border-radius: 0 22px 22px 0;
+            box-shadow: 0 2px 16px rgba(23,182,183,0.07);
+            margin: 0 !important;
+            padding: 38px 34px 32px 34px;
+            display: flex;
+            flex-direction: column;
+        }
+        /* NAVBAR */
+        .navbar-custom {
+            background: #fff;
+            border-bottom: 2px solid #17b6b7;
+            box-shadow: none;
+            padding-top: 8px;
+            padding-bottom: 8px;
+        }
+
+            .navbar-custom .navbar-brand {
+                font-family: 'Montserrat', sans-serif;
+                font-size: 2rem;
+                font-weight: 700;
+                color: #17b6b7 !important;
+                letter-spacing: 1px;
+                display: flex;
+                align-items: center;
+            }
+
+            .navbar-custom .navbar-nav .nav-link {
+                color: #444;
+                font-weight: 500;
+                font-size: 1.13rem;
+                padding: 8px 20px !important;
+                border-radius: 10px;
+                margin: 0 2px;
+                transition: background .2s, color .2s;
+                display: flex;
+                align-items: center;
+            }
+
+                .navbar-custom .navbar-nav .nav-link:hover,
+                .navbar-custom .navbar-nav .nav-link.active {
+                    background: #e3f7fb;
+                    color: #17b6b7 !important;
+                    font-weight: 700;
+                }
+
+            .navbar-custom .navbar-toggler {
+                border-radius: 8px;
+                border: 1px solid #17b6b7;
+            }
+
+        .sidebar-title {
+            color: #17b6b7;
+            font-size: 1.16rem;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            margin-bottom: 14px;
+            margin-top: 10px;
+        }
+
+        .sidebar-custom .nav-link {
+            color: #444;
+            font-size: 1.07rem;
+            border-radius: 8px;
+            margin-bottom: 7px;
+            padding: 7px 10px;
+            transition: background .18s;
+            display: flex;
+            align-items: center;
+        }
+
+            .sidebar-custom .nav-link:hover, .sidebar-custom .nav-link.active {
+                background: #e3f7fb;
+                color: #17b6b7;
+                font-weight: 700;
+            }
+
+            .sidebar-custom .nav-link i {
+                width: 23px;
+            }
+        /* FOOTER */
+        footer.custom-footer {
+            flex-shrink: 0;
+            margin-top: 0 !important;
+            background-color: #f8f9fa;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            font-size: 1rem;
+            color: #666;
+            padding: 20px 0;
+            border-radius: 0 0 18px 18px;
+            box-shadow: 0 -1px 8px rgba(23,182,183,0.06);
+        }
+        @@media (max-width: 991px) {
+            .sidebar-custom
+
+        {
+            border-radius: 14px 14px 0 0;
+            padding: 16px 7px;
+        }
+
+        main {
+            border-radius: 0 0 14px 14px;
+            padding: 18px 7px 14px 7px;
+        }
+
+        }
+        @@media (max-width: 600px) {
+            .sidebar-custom
+
+        {
+            padding: 6px 2px;
+            border-radius: 8px 8px 0 0;
+        }
+
+        main {
+            padding: 8px 2px;
+            border-radius: 0 0 8px 8px;
+        }
+
+        }
+
+        /* ===== AI Chatbot ===== */
+        .ai-chat-fab {
+            position: fixed;
+            right: 24px;
+            bottom: 24px;
+            z-index: 1049;
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 22px rgba(23,182,183,.25);
+        }
+
+        .ai-chat-widget {
+            position: fixed;
+            right: 24px;
+            bottom: 90px;
+            z-index: 1050;
+            width: min(420px, 92vw);
+            height: 520px;
+            display: none;
+            background: #fff;
+            border: 1px solid rgba(0,0,0,.08);
+            border-radius: 14px;
+            overflow: hidden;
+        }
+
+        .ai-chat-header {
+            height: 52px;
+            background: #e3f7fb;
+            color: #0d6efd;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 10px 8px 14px;
+            border-bottom: 1px solid rgba(0,0,0,.06);
+        }
+
+        .ai-chat-body {
+            height: calc(100% - 52px - 82px);
+            overflow-y: auto;
+            padding: 14px 12px;
+            background: #fafafa;
+        }
+
+        .ai-chat-input {
+            border-top: 1px solid rgba(0,0,0,.06);
+            padding: 10px;
+            background: #fff;
+        }
+
+        .ai-msg {
+            display: flex;
+            margin-bottom: 10px;
+        }
+
+        .ai-msg-bot {
+            justify-content: flex-start;
+        }
+
+        .ai-msg-user {
+            justify-content: flex-end;
+        }
+
+        .ai-bubble {
+            max-width: 85%;
+            padding: 10px 12px;
+            border-radius: 12px;
+            line-height: 1.45;
+            white-space: pre-wrap;
+            word-break: break-word;
+            background: #fff;
+            border: 1px solid rgba(0,0,0,.06);
+        }
+
+        .ai-msg-bot .ai-bubble {
+            background: #ffffff;
+        }
+
+        .ai-msg-user .ai-bubble {
+            background: #e3f7fb;
+            border-color: rgba(23,182,183,.25);
+        }
+
+        .ai-typing {
+            display: inline-block;
+            min-width: 26px
+        }
+
+            .ai-typing > span {
+                display: inline-block;
+                width: 6px;
+                height: 6px;
+                margin: 0 1px;
+                border-radius: 50%;
+                background: #aaa;
+                animation: dot 1.2s infinite;
+            }
+
+                .ai-typing > span:nth-child(2) {
+                    animation-delay: .2s
+                }
+
+                .ai-typing > span:nth-child(3) {
+                    animation-delay: .4s
+                }
+        @@keyframes dot {
+            0%,60%,100%
+
+        {
+            transform: translateY(0)
+        }
+
+        30% {
+            transform: translateY(-4px)
+        }
+
+        }
+        @@media (max-width: 575px) {
+            .ai-chat-widget
+
+        {
+            right: 10px;
+            bottom: 80px;
+            width: 96vw;
+            height: 70vh;
+        }
+
+        .ai-chat-fab {
+            right: 10px;
+            bottom: 10px;
+        }
+
+        }
+    </style>
+
+    @RenderSection("Styles", required: false)
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light navbar-custom">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/"><i class="fas fa-language me-2"></i> Học Tiếng Nhật</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto">
+                    @if (!User.Identity.IsAuthenticated)
+                    {
+                        <li class="nav-item"><a class="nav-link" href="/Home/Login"><i class="fas fa-sign-in-alt"></i> Đăng nhập</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Home/Register"><i class="fas fa-user-plus"></i> Đăng ký</a></li>
+                    }
+                    else
+                    {
+                        <li class="nav-item"><a class="nav-link" href="/Account/Profile"><i class="fas fa-id-badge"></i> Hồ sơ</a></li>
+                        @if (User.IsInRole("Admin"))
+                        {
+                            <li class="nav-item"><a class="nav-link" href="/Admin/UserManagement"><i class="fas fa-users-cog"></i> Quản lý người dùng</a></li>
+                        }
+                        <li class="nav-item"><a class="nav-link" href="/Account/MyCourses"><i class="fas fa-book"></i> Khóa học</a></li>
+                        <li class="nav-item">
+                            <form method="post" action="/Home/Logout" class="d-inline" id="logoutForm">
+                                <button type="submit" class="nav-link btn btn-link p-0" style="color:#444;"><i class="fas fa-sign-out-alt"></i> Đăng xuất</button>
+                            </form>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Layout -->
+    <div class="main-container">
+        <div class="row main-layout-row">
+            <!-- Sidebar bên trái -->
+            <nav class="col-md-3 col-lg-2 sidebar-custom">
+                <div class="sidebar-title"><i class="fas fa-book-open"></i> Học tập</div>
+                <a class="nav-link" href="/Vocabularies/Index"><i class="fas fa-font"></i> Từ vựng</a>
+                <a class="nav-link" href="/Grammars/Index"><i class="fas fa-spell-check"></i> Ngữ pháp</a>
+                <a class="nav-link" href="/Kanjis/Index"><i class="fas fa-pen-nib"></i> Kanji</a>
+                <a class="nav-link" href="/KanjiRadical/Index"><i class="fas fa-layer-group"></i> Bộ</a>
+                <a class="nav-link" href="/Lessons/Index"><i class="fas fa-book"></i> Bài học</a>
+                <a class="nav-link" href="/Courses/Index"><i class="fas fa-graduation-cap"></i> Khóa học</a>
+                <a class="nav-link" href="/Categories/Index"><i class="fas fa-list-ul"></i> Danh mục</a>
+                <hr />
+                <div class="sidebar-title"><i class="fas fa-edit"></i> Kiểm tra</div>
+                <a class="nav-link" href="/KanjiCompose/Index"><i class="fas fa-file-alt"></i> Bài kiểm tra Kanji</a>
+                <a class="nav-link" href="/Quizzes/Index"><i class="fas fa-question"></i> Bài kiểm tra</a>
+            </nav>
+            <!-- Main Content bên phải -->
+            <main class="col-md-9 col-lg-10">
+                @RenderBody()
+            </main>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="custom-footer">&copy; @DateTime.Now.Year - JapaneseLearningWeb</footer>
+
+    <!-- ===== AI Chatbot Widget (HTML) ===== -->
+    <div id="aiChatWidget" class="ai-chat-widget shadow" aria-live="polite">
+        <div class="ai-chat-header">
+            <div class="d-flex align-items-center gap-2"><i class="fa-solid fa-robot"></i><strong>Trợ lý AI</strong></div>
+            <div class="d-flex align-items-center gap-2">
+                <button class="btn btn-sm btn-light" id="aiChatClearBtn" title="Xoá hội thoại"><i class="fa-solid fa-broom"></i></button>
+                <button class="btn btn-sm btn-light" id="aiChatMinBtn" title="Thu nhỏ"><i class="fa-solid fa-chevron-down"></i></button>
+            </div>
+        </div>
+        <div class="ai-chat-body" id="aiChatBody">
+            <div class="ai-msg ai-msg-bot"><div class="ai-bubble">Xin chào! Hỏi mình về N5 (từ vựng, ngữ pháp, kanji) hoặc dịch nhanh nhé. 🧠✨</div></div>
+        </div>
+        <div class="ai-chat-input">
+            <div class="input-group">
+                <input type="text" class="form-control" id="aiChatInput" placeholder="Nhập câu hỏi... (Enter để gửi)" autocomplete="off" />
+                <button class="btn btn-primary" id="aiChatSendBtn"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+            <small id="aiChatHint" class="text-muted">Ví dụ: “Giải thích ～ている”, “Tạo 3 câu với これ/それ/あれ”, “Dịch: 今日は暑いです。”</small>
+        </div>
+    </div>
+    <button id="aiChatFab" class="ai-chat-fab btn btn-primary" aria-label="Mở chat AI"><i class="fa-solid fa-robot"></i></button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @RenderSection("Scripts", required: false)
+
+    <!-- ===== AI Chatbot Script (Endpoint: /api/ai/translate) ===== -->
+    <script>
+        (function(){
+          if (window.__AI_CHAT_INITED__) return; // tránh init 2 lần
+          window.__AI_CHAT_INITED__ = true;
+
+          const AI_ENDPOINT = '@Url.Content("~/api/ai/translate")';
+
+          const $fab = document.getElementById('aiChatFab');
+          const $widget = document.getElementById('aiChatWidget');
+          const $body = document.getElementById('aiChatBody');
+          const $input = document.getElementById('aiChatInput');
+          const $send = document.getElementById('aiChatSendBtn');
+          const $min = document.getElementById('aiChatMinBtn');
+          const $clear = document.getElementById('aiChatClearBtn');
+
+          const userId = (localStorage.getItem('userId') || 'guest');
+          const THREAD_KEY = 'ai_thread_' + userId;
+
+          function getAntiXsrf(){
+            return document.querySelector('meta[name="request-verification-token"]')?.content
+              || document.querySelector("input[name='__RequestVerificationToken']")?.value
+              || null;
+          }
+          function showWidget(open=true){ $widget.style.display = open ? 'block' : 'none'; }
+          function scrollToBottom(){ $body.scrollTop = $body.scrollHeight; }
+          function escapeHtml(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+          function markdownToHtml(md){ let h = escapeHtml(md).replace(/\n/g,'<br>'); h = h.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>'); h = h.replace(/`(.+?)`/g,'<code>$1</code>'); return h; }
+          function bubble(html, who){ const row = document.createElement('div'); row.className = `ai-msg ${who==='user'?'ai-msg-user':'ai-msg-bot'}`; const b = document.createElement('div'); b.className='ai-bubble'; b.innerHTML=html; row.appendChild(b); $body.appendChild(row); scrollToBottom(); }
+          function typing(on=true){ if(on){ const row=document.createElement('div'); row.className='ai-msg ai-msg-bot'; row.id='aiTypingRow'; row.innerHTML='<div class="ai-bubble"><span class="ai-typing"><span></span><span></span><span></span></span></div>'; $body.appendChild(row); scrollToBottom(); } else { const t=document.getElementById('aiTypingRow'); if(t) t.remove(); } }
+          function loadThread(){ try{ const raw=sessionStorage.getItem(THREAD_KEY); return raw?JSON.parse(raw):[]; }catch{ return []; } }
+          function saveThread(list){ try{ sessionStorage.setItem(THREAD_KEY, JSON.stringify(list.slice(-30))); }catch{} }
+          function renderThread(){ $body.innerHTML=''; const th=loadThread(); th.forEach(m=> bubble(m.role==='user'?escapeHtml(m.content):markdownToHtml(m.content), m.role==='user'?'user':'bot')); }
+
+          async function askAi(text){
+            const thread = loadThread();
+            thread.push({ role:'user', content:text });
+            saveThread(thread);
+            bubble(escapeHtml(text), 'user');
+            typing(true);
+            try{
+              const res = await fetch(AI_ENDPOINT, {
+                method: 'POST',
+                headers: {
+                  'Content-Type':'application/json',
+                  ...(getAntiXsrf()? { 'RequestVerificationToken': getAntiXsrf() } : {})
+                },
+                body: JSON.stringify({ input: text }) // dùng /api/ai/translate
+              });
+              const isJson = (res.headers.get('content-type')||'').includes('application/json');
+              const data = isJson ? await res.json() : { translation: await res.text() };
+              typing(false);
+              const reply = data?.translation || '(Không có phản hồi)';
+              bubble(markdownToHtml(reply), 'bot');
+              thread.push({ role:'assistant', content: reply });
+              saveThread(thread);
+            }catch(e){ typing(false); bubble('⚠️ Lỗi khi gọi AI. Kiểm tra Network/Console.', 'bot'); }
+          }
+
+          $fab.addEventListener('click', () => { const isOpen = $widget.style.display === 'block'; if(!isOpen){ renderThread(); } showWidget(!isOpen); });
+          $min.addEventListener('click', () => showWidget(false));
+          $send.addEventListener('click', () => { const t=$input.value.trim(); if(!t) return; $input.value=''; askAi(t); });
+          $input.addEventListener('keydown', (e) => { if(e.key==='Enter' && !e.shiftKey){ e.preventDefault(); $send.click(); } });
+          $clear.addEventListener('click', () => { sessionStorage.removeItem(THREAD_KEY); $body.innerHTML=''; bubble('Đã xoá hội thoại. Bắt đầu câu hỏi mới nhé!', 'bot'); });
+
+          // Lưu userId vào localStorage (từ claim) + xoá khi logout
+          document.addEventListener('DOMContentLoaded', function(){
+            const uid = '@User.FindFirst("sub")?.Value' || '@User.FindFirst("http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier")?.Value';
+            if (uid) localStorage.setItem('userId', uid);
+            const logoutForm = document.getElementById('logoutForm');
+            if (logoutForm) logoutForm.addEventListener('submit', () => localStorage.removeItem('userId'));
+          });
+
+          // Mở tự động khi có ?ai=1
+          (function(){ const usp = new URLSearchParams(location.search); if(usp.get('ai')==='1'){ renderThread(); showWidget(true); } })();
+        })();
+    </script>
+</body>
+</html>

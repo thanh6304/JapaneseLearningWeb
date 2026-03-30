@@ -1,0 +1,165 @@
+﻿@model JapaneseLearningWeb.Models.Category
+
+@{
+    ViewData["Title"] = "Tạo mới danh mục";
+}
+
+<div class="container d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+    <div class="col-md-6">
+        <!-- Card -->
+        <div class="card shadow-lg border-0 rounded-4">
+            <!-- Card Header -->
+            <div class="card-header" style="background-color: #40E0D0; color: white; border-radius: 12px 12px 0 0;">
+                <h2 class="mb-0 text-center">Tạo mới danh mục</h2>
+            </div>
+            <div class="card-body" style="background-color: #f7f7f7; padding: 30px;">
+                <form asp-action="Create" aria-label="Form tạo mới danh mục">
+                    <div asp-validation-summary="ModelOnly" class="text-danger text-center mb-3"></div>
+
+                    <!-- Tên danh mục -->
+                    <div class="form-group mb-3">
+                        <label asp-for="Name" class="control-label" style="font-weight: 600; color: #40E0D0;">Tên danh mục</label>
+                        <input asp-for="Name" class="form-control input-lg" aria-required="true" aria-describedby="nameHelp" />
+                        <span asp-validation-for="Name" class="text-danger"></span>
+                    </div>
+
+                    <!-- Mô tả -->
+                    <div class="form-group mb-3">
+                        <label asp-for="Description" class="control-label" style="font-weight: 600; color: #40E0D0;">Mô tả</label>
+                        <textarea asp-for="Description" class="form-control input-lg" rows="4" aria-describedby="descHelp"></textarea>
+                        <span asp-validation-for="Description" class="text-danger"></span>
+                    </div>
+
+                    <!-- Nút tạo -->
+                    <div class="form-group mt-4 text-center">
+                        <button type="submit" class="btn btn-turquoise btn-lg" aria-label="Nút tạo danh mục">Tạo</button>
+                        <a asp-action="Index" class="btn btn-outline-turquoise btn-lg ms-2" role="button" aria-label="Quay lại danh sách danh mục">Quay lại danh sách</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Styles {
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #5a1e1e;
+            background-color: #f5f8f8;
+            padding: 20px 0;
+        }
+
+        /* Card Header */
+        .card-header {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: #fff;
+            text-align: center;
+        }
+
+        /* Page Title */
+        .page-title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: #40E0D0;
+            text-align: center;
+        }
+
+        /* Form Fields */
+        .input-lg {
+            font-size: 1.25rem;
+            padding: 12px 15px;
+            border-radius: 8px;
+            border: 1.5px solid #40E0D0;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+            resize: vertical;
+            background-color: #eaf7f7;
+            color: #5a1e1e;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+            .input-lg:focus {
+                border-color: #1C8B87;
+                box-shadow: 0 0 8px rgba(28, 139, 135, 0.6);
+                outline: none;
+                background-color: #fff;
+            }
+
+        /* Label */
+        label.control-label {
+            font-weight: 600;
+            color: #40E0D0;
+            margin-bottom: 6px;
+            display: inline-block;
+        }
+
+        /* Button */
+        .btn-lg {
+            font-size: 1.3rem;
+            padding: 12px 36px;
+            border-radius: 30px;
+            font-weight: 600;
+            box-shadow: 0 4px 12px rgba(64, 224, 208, 0.4);
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            border: none;
+            color: white;
+            display: inline-block;
+            user-select: none;
+        }
+
+        .btn-turquoise {
+            background-color: #40E0D0; /* Turquoise */
+        }
+
+            .btn-turquoise:hover,
+            .btn-turquoise:focus {
+                background-color: #1C8B87; /* Darker turquoise */
+                box-shadow: 0 6px 18px rgba(28, 139, 135, 0.7);
+                outline: none;
+                color: white;
+            }
+
+        .btn-outline-turquoise {
+            color: #40E0D0;
+            border-color: #40E0D0;
+        }
+
+            .btn-outline-turquoise:hover,
+            .btn-outline-turquoise:focus {
+                background-color: #40E0D0;
+                color: white;
+                border-color: #40E0D0;
+            }
+
+        hr {
+            border-color: #40E0D0;
+            margin-bottom: 30px;
+        }
+
+        /* Responsive for small screens */
+        @@media (max-width: 576px) {
+            .page-title
+
+        {
+            font-size: 2rem;
+        }
+
+        .input-lg {
+            font-size: 1.1rem;
+            padding: 10px 12px;
+        }
+
+        .btn-lg {
+            font-size: 1.1rem;
+            padding: 10px 28px;
+        }
+
+        }
+    </style>
+}
+

@@ -1,0 +1,144 @@
+﻿@model JapaneseLearningWeb.Models.Grammar
+
+@{
+    ViewData["Title"] = "Tạo mới ngữ pháp";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<style>
+    :root {
+        --teal: #17b6b7; /* Màu xanh ngọc */
+        --teal-hover: #0ba0a1;
+        --teal-light: #e0f7f7;
+    }
+
+    .container {
+        background-color: #fff5f5;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 25px rgba(220, 53, 69, 0.15);
+        max-width: 700px;
+    }
+
+    .card-header {
+        background-color: var(--teal);
+        color: white;
+        padding: 15px;
+        font-weight: bold;
+        font-size: 1.25rem;
+        border-radius: 12px 12px 0 0;
+    }
+
+        .card-header i {
+            margin-right: 10px;
+        }
+
+    .form-control:focus {
+        border-color: var(--teal);
+        box-shadow: 0 0 6px rgba(23, 182, 183, 0.3);
+    }
+
+    .form-select:focus {
+        border-color: var(--teal);
+        box-shadow: 0 0 6px rgba(23, 182, 183, 0.3);
+    }
+
+    .btn-danger {
+        background-color: var(--teal) !important;
+        border-color: var(--teal) !important;
+    }
+
+        .btn-danger:hover {
+            background-color: var(--teal-hover) !important;
+            border-color: var(--teal-hover) !important;
+        }
+
+    .btn-secondary {
+        background-color: #6c757d;
+        color: white;
+        font-weight: 700;
+        border-radius: 30px;
+    }
+
+        .btn-secondary:hover {
+            background-color: #5a6268;
+        }
+
+    .form-label {
+        color: #7f1d1d;
+    }
+
+    .alert-danger {
+        background-color: #ffe3e3;
+        color: #dc3545;
+        border-color: #dc3545;
+    }
+</style>
+
+<div class="container mt-5">
+    <div class="card shadow-sm rounded-4">
+        <div class="card-header d-flex align-items-center">
+            <i class="fas fa-plus-circle fa-lg"></i>
+            <h3 class="card-title mb-0">Tạo mới ngữ pháp</h3>
+        </div>
+
+        <div class="card-body">
+            @if (TempData["Error"] != null)
+            {
+                <div class="alert alert-danger">@TempData["Error"]</div>
+            }
+
+            <form asp-action="Create" method="post" novalidate>
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                <div class="mb-3">
+                    <label asp-for="LessonId" class="form-label fw-semibold">Bài học</label>
+                    <select asp-for="LessonId" class="form-select" asp-items="ViewBag.Lessons" required>
+                        <option value="">-- Chọn bài học --</option>
+                    </select>
+                    <span asp-validation-for="LessonId" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Rule" class="form-label fw-semibold">Quy tắc</label>
+                    <input asp-for="Rule" class="form-control" placeholder="Nhập quy tắc ngữ pháp..." required />
+                    <span asp-validation-for="Rule" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Example" class="form-label fw-semibold">Ví dụ</label>
+                    <input asp-for="Example" class="form-control" placeholder="Nhập ví dụ minh họa..." required />
+                    <span asp-validation-for="Example" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Level" class="form-label fw-semibold">Cấp độ</label>
+                    <input asp-for="Level" class="form-control" placeholder="Nhập cấp độ (N5, N4, ...)" required />
+                    <span asp-validation-for="Level" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Notes" class="form-label fw-semibold">Ghi chú</label>
+                    <textarea asp-for="Notes" class="form-control" rows="3" placeholder="Nhập ghi chú nếu có..." required></textarea>
+                    <span asp-validation-for="Notes" class="text-danger"></span>
+                </div>
+
+                <div class="d-flex justify-content-end gap-3">
+                    <button type="submit" class="btn btn-danger flex-fill">
+                        Tạo
+                    </button>
+                    <a asp-action="Index" class="btn btn-secondary flex-fill">
+                        Quay lại
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+}

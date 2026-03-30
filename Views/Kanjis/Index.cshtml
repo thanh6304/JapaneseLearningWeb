@@ -1,0 +1,258 @@
+﻿@model JapaneseLearningWeb.Models.PagedListViewModel<JapaneseLearningWeb.Models.Kanji>
+
+@{
+    ViewData["Title"] = "Danh sách Kanji";
+    int currentPage = Model.PageNumber;
+    int pageSize = Model.PageSize;
+    int totalPages = (int)Math.Ceiling((double)Model.TotalItems / pageSize); 
+    var courses = ViewBag.Courses as List<Course>;
+    int? selectedCourseId = ViewBag.SelectedCourseId as int?;
+}
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <main class="col-md-10">
+            <!-- Card wrapper -->
+            <div class="card shadow-sm mb-4 kanji-list-card">
+
+                <!-- Card header -->
+                <div class="card-header d-flex justify-content-between align-items-center kanji-header">
+                    <h5 class="mb-0">
+                        <i class="fas fa-book-open me-2"></i>Danh sách Kanji
+                    </h5>
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <a asp-action="Create" class="btn btn-light btn-sm shadow-sm">
+                            <i class="fas fa-plus-circle me-1"></i> Tạo Kanji mới
+                        </a>
+                    }
+                </div>
+
+                <!-- Card body -->
+                <div class="card-body kanji-body">
+
+                    <!-- Filter & Search Form -->
+                    <form asp-action="Index" method="get" class="row g-2 mb-4">
+                        <div class="col-md-4">
+                            <select name="courseId" class="form-select shadow-sm" onchange="this.form.submit()">
+                            <option value="">-- Chọn khóa học --</option>
+                            @foreach (var course in courses)
+                            {
+                                <option value="@course.CourseId" selected="@(selectedCourseId == course.CourseId ? "selected" : null)">
+                                    @course.Title @(course.IsFree ? "(Miễn phí)" : "")
+                                </option>
+                            }
+                        </select>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="input-group shadow-sm search-bar-kanji">
+                                <span class="input-group-text bg-white border-0">
+                                    <i class="fas fa-search text-info"></i>
+                                </span>
+                                <input type="text" name="keyword" value="@Model.Keyword" class="form-control border-0" placeholder="Tìm kiếm Kanji hoặc nghĩa..." />
+                            </div>
+                        </div>
+                        <div class="col-md-2 d-grid">
+                            <button type="submit" class="btn btn-info text-white shadow-sm">Tìm kiếm</button>
+                        </div>
+                    </form>
+
+                    @if (!string.IsNullOrEmpty(Model.Keyword))
+                    {
+                        <div class="mb-3">
+                            <a asp-action="Index" asp-route-courseId="@ViewBag.SelectedCourseId" class="btn btn-outline-info btn-sm">Xóa bộ lọc</a>
+                        </div>
+                    }
+
+                    <!-- Kanji Cards -->
+                    <div class="row g-4">
+                        @if (Model.Items.Any())
+                        {
+                            @foreach (var kanji in Model.Items)
+                            {
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="card h-100 border-0 shadow-sm rounded-3 kanji-item-card">
+                                        <div class="card-body">
+                                            <h3 class="card-title text-center mb-3">
+                                                <span class="text-danger fw-bold" style="font-size: 2.5rem;">@kanji.Character</span>
+                                            </h3>
+                                            <div class="mb-2"><i class="fas fa-volume-up me-2 text-info"></i><strong>Âm On:</strong> @kanji.OnYomi</div>
+                                            <div class="mb-2"><i class="fas fa-volume-down me-2 text-info"></i><strong>Âm Kun:</strong> @kanji.KunYomi</div>
+                                            <div class="mb-2"><i class="fas fa-book-open me-2 text-info"></i><strong>Nghĩa:</strong> @kanji.Meaning</div>
+                                            <div class="mb-3"><i class="fas fa-chalkboard-teacher me-2 text-info"></i><strong>Bài học:</strong> @(kanji.Lesson?.Title ?? "Chưa có bài học")</div>
+                                            <div class="d-flex justify-content-center gap-2">
+                                                <a asp-action="Details" asp-route-id="@kanji.Id" class="btn btn-outline-info btn-sm">
+                                                    <i class="fas fa-info-circle me-1"></i>Chi tiết
+                                                </a>
+                                                @if (User.IsInRole("Admin") || User.IsInRole("Employee"))
+                                                {
+                                                    <a asp-action="Edit" asp-route-id="@kanji.Id" class="btn btn-outline-warning btn-sm">
+                                                        <i class="fas fa-edit me-1"></i>Sửa
+                                                    </a>
+                                                    <a asp-action="Delete" asp-route-id="@kanji.Id" class="btn btn-outline-danger btn-sm">
+                                                        <i class="fas fa-trash-alt me-1"></i>Xóa
+                                                    </a>
+                                                }
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        }
+                        else
+                        {
+                            <div class="col-12 text-center py-5">
+                                <i class="fas fa-exclamation-circle fa-3x text-muted mb-3"></i>
+                                <p class="text-muted">Không tìm thấy Kanji nào.</p>
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                @if (totalPages > 1)
+                {
+                    <nav aria-label="Page navigation" class="mt-4 mb-3">
+                        <ul class="pagination justify-content-center">
+                            <li class="page-item @(currentPage == 1 ? "disabled" : "")">
+                                <a class="page-link bg-info text-white border-0"
+                                   asp-action="Index"
+                                   asp-route-pageNumber="@(currentPage - 1)"
+                                   asp-route-pageSize="@pageSize"
+                                   asp-route-keyword="@Model.Keyword"
+                                   asp-route-courseId="@ViewBag.SelectedCourseId">
+                                    <i class="fas fa-chevron-left"></i> Trước
+                                </a>
+                            </li>
+                            @for (int i = 1; i <= totalPages; i++)
+                            {
+                                <li class="page-item @(i == currentPage ? "active" : "")">
+                                    <a class="page-link @(i == currentPage ? "bg-info text-white border-0" : "text-info")"
+                                       asp-action="Index"
+                                       asp-route-pageNumber="@i"
+                                       asp-route-pageSize="@pageSize"
+                                       asp-route-keyword="@Model.Keyword"
+                                       asp-route-courseId="@ViewBag.SelectedCourseId">@i</a>
+                                </li>
+                            }
+                            <li class="page-item @(currentPage == totalPages ? "disabled" : "")">
+                                <a class="page-link bg-info text-white border-0"
+                                   asp-action="Index"
+                                   asp-route-pageNumber="@(currentPage + 1)"
+                                   asp-route-pageSize="@pageSize"
+                                   asp-route-keyword="@Model.Keyword"
+                                   asp-route-courseId="@ViewBag.SelectedCourseId">
+                                    Sau <i class="fas fa-chevron-right"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                }
+            </div>
+        </main>
+    </div>
+</div>
+
+<style>
+    body {
+        background: #f7fcfd !important;
+    }
+
+    .kanji-list-card {
+        background: #fff;
+        border-radius: 15px;
+    }
+
+    .kanji-header {
+        background: #17b6b7 !important;
+        color: #fff !important;
+        border-radius: 15px 15px 0 0;
+        font-weight: 700;
+        font-size: 1.15rem;
+        letter-spacing: 0.5px;
+    }
+
+    .kanji-body {
+        background: #f7fcfd !important;
+        border-radius: 0 0 15px 15px;
+    }
+
+    .search-bar-kanji {
+        background: #eafafc;
+    }
+
+    .kanji-item-card {
+        background: #fcfdff;
+        border-radius: 14px;
+        min-height: 345px;
+        margin-bottom: 8px;
+    }
+
+    .card-title {
+        font-size: 2rem;
+    }
+
+    .btn-outline-info, .btn-outline-warning, .btn-outline-danger {
+        min-width: 80px;
+        font-weight: 600;
+        border-width: 2px;
+    }
+
+    .btn-outline-info {
+        border-color: #17b6b7 !important;
+        color: #17b6b7;
+        background: #fff;
+    }
+
+    .btn-outline-warning {
+        border-color: #e0a800 !important;
+        color: #b89c0a;
+        background: #fff;
+    }
+
+    .btn-outline-danger {
+        border-color: #dc3545 !important;
+        color: #dc3545;
+        background: #fff;
+    }
+
+    .btn-outline-info:hover, .btn-outline-info:focus {
+        background: #17b6b7;
+        color: #fff;
+        border-color: #17b6b7 !important;
+    }
+
+    .btn-outline-warning:hover, .btn-outline-warning:focus {
+        background: #e0a800;
+        color: #fff;
+        border-color: #e0a800 !important;
+    }
+
+    .btn-outline-danger:hover, .btn-outline-danger:focus {
+        background: #dc3545;
+        color: #fff;
+        border-color: #dc3545 !important;
+    }
+
+    .pagination .page-link {
+        margin: 0 4px;
+        border-radius: 8px;
+        font-weight: 500;
+    }
+
+    .pagination .active .page-link {
+        background: #17b6b7 !important;
+        color: #fff !important;
+        border: none;
+    }
+
+    @@media (max-width: 768px) {
+        .card-title {
+            font-size: 1.4rem;
+        }
+
+        .kanji-item-card {
+            min-height: 320px;
+        }
+    }
+</style>

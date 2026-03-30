@@ -1,0 +1,283 @@
+﻿@model PagedListViewModel<JapaneseLearningWeb.Models.Lesson>
+
+@{
+    ViewData["Title"] = "Danh sách bài học";
+    int currentPage = Model.PageNumber;
+    int pageSize = Model.PageSize;
+    int totalPages = Model.TotalPages;
+    var courses = ViewBag.Courses as List<JapaneseLearningWeb.Models.Course>;
+    int? selectedCourseId = ViewBag.SelectedCourseId as int?;
+}
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <main class="col-md-10">
+            <div class="card shadow-sm mb-4 lesson-list-card">
+                <div class="card-header d-flex justify-content-between align-items-center lesson-header">
+                    <h5 class="mb-0">
+                        <i class="fas fa-chalkboard-teacher me-2"></i>@ViewData["Title"]
+                    </h5>
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <a asp-action="Create" class="btn btn-light btn-sm shadow-sm">
+                            <i class="fas fa-plus-circle me-1"></i> Tạo bài học mới
+                        </a>
+                    }
+                </div>
+            </div>
+
+            <!-- Course Selection -->
+            <form method="get" asp-action="Index" class="mb-4">
+                <div class="row g-2 align-items-center">
+                    <div class="col-md-6">
+                        <select name="courseId" class="form-select shadow-sm" onchange="this.form.submit()">
+                            <option value="">-- Chọn khóa học --</option>
+                            @foreach (var course in courses)
+                            {
+                                <option value="@course.CourseId" selected="@(selectedCourseId == course.CourseId ? "selected" : null)">
+                                    @course.Title @(course.IsFree ? "(Miễn phí)" : "")
+                                </option>
+                            }
+                        </select>
+                    </div>
+                </div>
+            </form>
+
+            @if (selectedCourseId != null)
+            {
+                <!-- Search Form -->
+                <form asp-action="Index" method="get" class="mb-4">
+                    <input type="hidden" name="courseId" value="@selectedCourseId" />
+                    <div class="input-group shadow-sm rounded-3 overflow-hidden search-bar-lesson">
+                        <span class="input-group-text bg-white border-0">
+                            <i class="fas fa-search text-info"></i>
+                        </span>
+                        <input type="text" name="keyword" value="@Model.Keyword" class="form-control border-0" placeholder="Tìm kiếm theo tiêu đề hoặc nội dung..." />
+                        <button type="submit" class="btn btn-info text-white rounded-0">Tìm kiếm</button>
+                        @if (!string.IsNullOrEmpty(Model.Keyword))
+                        {
+                            <a asp-action="Index" asp-route-courseId="@selectedCourseId" class="btn btn-outline-info ms-2 rounded-pill px-3">Xóa bộ lọc</a>
+                        }
+                    </div>
+                </form>
+
+                <!-- Lesson Cards -->
+                <div class="row g-4">
+                    @if (Model.Items != null && Model.Items.Any())
+                    {
+                        @foreach (var lesson in Model.Items)
+                        {
+                            <div class="col-md-6 col-lg-4">
+                                <div class="card h-100 shadow-sm border-0 rounded-4 lesson-item-card">
+                                    <div class="card-body d-flex flex-column">
+                                        <h5 class="card-title text-center text-info fw-semibold">@lesson.Title</h5>
+                                        <div class="mb-2 d-flex align-items-center gap-2">
+                                            <i class="fas fa-graduation-cap text-primary"></i>
+                                            <strong>Khóa học:</strong> @(lesson.Course?.Title ?? "Không có khóa học")
+                                            @if (lesson.Course?.IsFree == true)
+                                            {
+                                                <span class="badge bg-success ms-2">Miễn phí</span>
+                                            }
+                                        </div>
+                                        <div class="mb-3 d-flex align-items-center gap-2">
+                                            <i class="fas fa-sort-numeric-up text-primary"></i>
+                                            <strong>Thứ tự:</strong> @lesson.OrderInCourse
+                                        </div>
+                                        <div class="mt-auto text-center">
+                                            <a asp-action="Details" asp-route-id="@lesson.LessonId" class="btn btn-outline-info btn-sm me-2 rounded-pill px-3">
+                                                <i class="fas fa-info-circle me-1"></i>Chi tiết
+                                            </a>
+                                            @if (User.IsInRole("Admin") || User.IsInRole("Employee"))
+                                            {
+                                                <a asp-action="Edit" asp-route-id="@lesson.LessonId" class="btn btn-outline-warning btn-sm me-2 rounded-pill px-3">
+                                                    <i class="fas fa-edit me-1"></i>Sửa
+                                                </a>
+                                            }
+                                            @if (User.IsInRole("Admin"))
+                                            {
+                                                <a asp-action="Delete" asp-route-id="@lesson.LessonId" class="btn btn-outline-danger btn-sm rounded-pill px-3">
+                                                    <i class="fas fa-trash-alt me-1"></i>Xóa
+                                                </a>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <div class="col-12 text-center py-5">
+                            <i class="fas fa-exclamation-circle fa-3x text-muted mb-3"></i>
+                            <p class="text-muted">Không tìm thấy bài học nào.</p>
+                        </div>
+                    }
+                </div>
+
+                <!-- Pagination -->
+                @if (totalPages > 1)
+                {
+                    <nav aria-label="Page navigation" class="mt-5">
+                        <ul class="pagination justify-content-center">
+                            <li class="page-item @(currentPage == 1 ? "disabled" : "")">
+                                <a class="page-link bg-info text-white border-0 rounded-3"
+                                   asp-action="Index"
+                                   asp-route-courseId="@selectedCourseId"
+                                   asp-route-pageNumber="@(currentPage - 1)"
+                                   asp-route-pageSize="@pageSize"
+                                   asp-route-keyword="@Model.Keyword">
+                                    <i class="fas fa-chevron-left"></i> Trước
+                                </a>
+                            </li>
+                            @for (int i = 1; i <= totalPages; i++)
+                            {
+                                <li class="page-item @(i == currentPage ? "active" : "")">
+                                    <a class="page-link @(i == currentPage ? "bg-info text-white border-0" : "text-info") rounded-3"
+                                       asp-action="Index"
+                                       asp-route-courseId="@selectedCourseId"
+                                       asp-route-pageNumber="@i"
+                                       asp-route-pageSize="@pageSize"
+                                       asp-route-keyword="@Model.Keyword">@i</a>
+                                </li>
+                            }
+                            <li class="page-item @(currentPage == totalPages ? "disabled" : "")">
+                                <a class="page-link bg-info text-white border-0 rounded-3"
+                                   asp-action="Index"
+                                   asp-route-courseId="@selectedCourseId"
+                                   asp-route-pageNumber="@(currentPage + 1)"
+                                   asp-route-pageSize="@pageSize"
+                                   asp-route-keyword="@Model.Keyword">
+                                    Tiếp <i class="fas fa-chevron-right"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                }
+
+                <div class="text-center mt-4 mb-5">
+                    <p class="text-muted"><i class="fas fa-list me-2"></i>Tổng cộng: @Model.TotalItems bài học</p>
+                </div>
+            }
+        </main>
+    </div>
+</div>
+
+<!-- CSS giữ nguyên -->
+
+
+<style>
+    body {
+        background: #f7fcfd !important;
+    }
+
+    .lesson-list-card {
+        background: #fff;
+        border-radius: 16px;
+    }
+
+    .lesson-header {
+        background: #17b6b7 !important;
+        color: #fff !important;
+        border-radius: 16px 16px 0 0;
+        font-weight: 700;
+        font-size: 1.15rem;
+        letter-spacing: 0.5px;
+    }
+
+    .search-bar-lesson {
+        background: #eafafc;
+    }
+
+    .lesson-item-card {
+        background: #fcfdff;
+        border-radius: 14px;
+        min-height: 230px;
+        margin-bottom: 8px;
+    }
+
+    .card-title {
+        font-size: 1.25rem;
+        color: #17b6b7 !important;
+    }
+
+    .btn-outline-info, .btn-outline-warning, .btn-outline-danger {
+        min-width: 80px;
+        font-weight: 600;
+        border-width: 2px;
+    }
+
+    .btn-outline-info {
+        border-color: #17b6b7 !important;
+        color: #17b6b7;
+        background: #fff;
+    }
+
+    .btn-outline-warning {
+        border-color: #e0a800 !important;
+        color: #b89c0a;
+        background: #fff;
+    }
+
+    .btn-outline-danger {
+        border-color: #dc3545 !important;
+        color: #dc3545;
+        background: #fff;
+    }
+
+    .btn-outline-info:hover, .btn-outline-info:focus {
+        background: #17b6b7;
+        color: #fff;
+        border-color: #17b6b7 !important;
+    }
+
+    .btn-outline-warning:hover, .btn-outline-warning:focus {
+        background: #e0a800;
+        color: #fff;
+        border-color: #e0a800 !important;
+    }
+
+    .btn-outline-danger:hover, .btn-outline-danger:focus {
+        background: #dc3545;
+        color: #fff;
+        border-color: #dc3545 !important;
+    }
+
+    .pagination .page-link {
+        margin: 0 6px;
+        border-radius: 10px;
+        font-weight: 600;
+        padding: 6px 14px;
+    }
+
+    .pagination .active .page-link {
+        background: #17b6b7 !important;
+        color: #fff !important;
+        border: none;
+    }
+
+    .input-group {
+        border-radius: 14px;
+        overflow: hidden;
+    }
+
+    .input-group-text, .form-control {
+        background-color: #fff;
+    }
+    @@media (max-width: 768px) {
+        .card-title
+
+    {
+        font-size: 1rem;
+    }
+
+    .btn-sm {
+        font-size: 0.85rem;
+        padding: 0.45rem 0.85rem;
+    }
+
+    .lesson-item-card {
+        min-height: 170px;
+    }
+
+    }
+</style>

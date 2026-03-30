@@ -1,0 +1,99 @@
+﻿@model UserProfileViewModel
+
+<div class="container">
+    <div class="row justify-content-center">
+        <main class="col-md-8">
+            <div class="card shadow-sm rounded-4 mb-4">
+                <!-- Card Header with Green -->
+                <div class="card-header bg-teal text-white text-center">
+                    <h2 class="mb-0">Hồ sơ cá nhân</h2>
+                </div>
+                <div class="card-body">
+                    <div class="mb-3">
+                        <strong>Tên đăng nhập:</strong>
+                        <p class="text-muted">@Model.UserName</p>
+                    </div>
+                    <div class="mb-3">
+                        <strong>Email:</strong>
+                        <p class="text-muted">@Model.Email</p>
+                    </div>
+                    <div class="mb-3">
+                        <strong>Chức vụ:</strong>
+                        <p class="text-muted">@string.Join(", ", Model.Roles)</p>
+                    </div>
+                    <div class="mb-3">
+                        <strong>Khóa học:</strong>
+                        @if (Model.EnrolledCourses.Any())
+                        {
+                            <ul class="list-group list-group-flush">
+                                @foreach (var course in Model.EnrolledCourses)
+                                {
+                                    <li class="list-group-item">@course</li>
+                                }
+                            </ul>
+                        }
+                        else
+                        {
+                            <p class="text-muted">Chưa đăng ký khóa học nào.</p>
+                        }
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</div>
+
+@section Styles {
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f8f9fa;
+            padding: 20px 0;
+        }
+
+        .page-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--teal); /* Green Color */
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            border-radius: 12px;
+            background-color: #fff;
+        }
+
+        /* Card Header with Teal Color */
+        .card-header {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: white;
+            background-color: var(--teal); /* Green Color */
+        }
+
+        .card-body {
+            font-size: 1.125rem;
+            color: #333;
+        }
+
+        .text-muted {
+            color: #6c757d;
+        }
+
+        .list-group-item {
+            background-color: #f9f9f9;
+            border: none;
+        }
+
+            .list-group-item:hover {
+                background-color: #f1f1f1;
+            }
+
+        /* Custom Green Color */
+        :root {
+            --teal: #17b6b7; /* Teal Green */
+            --teal-hover: #0ba0a1;
+        }
+    </style>
+}

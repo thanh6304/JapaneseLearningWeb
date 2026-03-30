@@ -1,0 +1,97 @@
+﻿@model JapaneseLearningWeb.Models.Vocabulary
+
+@{
+    ViewData["Title"] = "Chi tiết từ vựng";
+}
+
+<style>
+    :root {
+        --teal: #17b6b7;
+        --teal-hover: #0ba0a1;
+    }
+
+    .vocab-card {
+        border: none;
+        border-radius: 16px;
+        box-shadow: 0 8px 24px rgba(23, 182, 183, 0.15);
+        background: #fff;
+        padding: 24px;
+    }
+
+    .vocab-card-header {
+        background-color: var(--teal);
+        color: white;
+        padding: 15px;
+        border-radius: 16px 16px 0 0;
+        font-size: 1.25rem;
+        font-weight: bold;
+    }
+
+        .vocab-card-header i {
+            margin-right: 10px;
+        }
+
+    .info-icon {
+        color: var(--teal);
+        margin-right: 8px;
+    }
+
+    dt {
+        font-weight: 500;
+        color: #6c757d;
+    }
+
+    dd {
+        margin-bottom: 16px;
+        font-size: 1.1rem;
+        color: #343a40;
+    }
+
+    .btn-back {
+        background-color: var(--teal);
+        color: white;
+        border-radius: 12px;
+        padding: 8px 20px;
+        transition: background-color 0.3s ease;
+    }
+
+        .btn-back:hover {
+            background-color: var(--teal-hover);
+            text-decoration: none;
+            color: white;
+        }
+</style>
+
+<div class="container mt-5" style="max-width: 700px;">
+    <!-- Vocab Card -->
+    <div class="vocab-card">
+        <!-- Card Header -->
+        <div class="vocab-card-header">
+            <i class="fas fa-book-open"></i>Chi tiết từ vựng
+        </div>
+
+        <!-- Card Body -->
+        <div>
+            <dl class="row">
+                <dt class="col-sm-4"><i class="fas fa-language info-icon"></i>Kanji</dt>
+                <dd class="col-sm-8">@Model.Kanji</dd>
+
+                <dt class="col-sm-4"><i class="fas fa-pencil-alt info-icon"></i>Hiragana</dt>
+                <dd class="col-sm-8">@Model.Hiragana</dd>
+
+                <dt class="col-sm-4"><i class="fas fa-font info-icon"></i>Romaji</dt>
+                <dd class="col-sm-8">@Model.Romaji</dd>
+
+                <dt class="col-sm-4"><i class="fas fa-comment-dots info-icon"></i>Nghĩa</dt>
+                <dd class="col-sm-8">@Model.Meaning</dd>
+            </dl>
+        </div>
+    </div>
+
+    <!-- Back Button -->
+    <div class="text-end mt-4">
+        <a asp-action="Index" class="btn btn-back">
+            <i class="fas fa-arrow-left me-2"></i>Quay lại
+        </a>
+    </div>
+</div>

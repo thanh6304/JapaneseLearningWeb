@@ -1,0 +1,122 @@
+﻿@model JapaneseLearningWeb.Models.Kanji
+
+@{
+    ViewData["Title"] = "Xóa Kanji";
+}
+
+
+
+<div class="card shadow-sm rounded-3 border-0">
+    <div class="card-header bg-teal text-white rounded-top">
+        <h3 class="card-title mb-0">Xác nhận xóa Kanji: <strong>@Model.Character</strong></h3>
+    </div>
+    <div class="card-body">
+        <p class="text-teal fw-semibold fs-5">
+            <i class="fas fa-exclamation-triangle me-2"></i>
+            Cảnh báo: Hành động này sẽ xóa Kanji và các mối liên kết với từ vựng. Bạn có chắc chắn muốn tiếp tục?
+        </p>
+
+        <dl class="row mb-4">
+            <dt class="col-sm-3 fw-semibold text-teal">Ký tự</dt>
+            <dd class="col-sm-9">@Model.Character</dd>
+
+            <dt class="col-sm-3 fw-semibold text-teal">Âm On</dt>
+            <dd class="col-sm-9">@(!string.IsNullOrEmpty(Model.OnYomi) ? Model.OnYomi : "Không có")</dd>
+
+            <dt class="col-sm-3 fw-semibold text-teal">Âm Kun</dt>
+            <dd class="col-sm-9">@(!string.IsNullOrEmpty(Model.KunYomi) ? Model.KunYomi : "Không có")</dd>
+
+            <dt class="col-sm-3 fw-semibold text-teal">Nghĩa</dt>
+            <dd class="col-sm-9">@Model.Meaning</dd>
+
+            <dt class="col-sm-3 fw-semibold text-teal">Bài học</dt>
+            <dd class="col-sm-9">@Model.Lesson?.Title ?? "Chưa có bài học"</dd>
+        </dl>
+
+        <h4 class="text-teal mb-3">Từ vựng liên quan</h4>
+        @if (Model.VocabularyKanjis != null && Model.VocabularyKanjis.Any())
+        {
+            <div class="table-responsive mb-3">
+                <table class="table table-bordered table-striped align-middle">
+                    <thead class="table-teal text-white fw-semibold">
+                        <tr>
+                            <th>Kanji</th>
+                            <th>Hiragana</th>
+                            <th>Romaji</th>
+                            <th>Nghĩa</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var vk in Model.VocabularyKanjis)
+                        {
+                            var vocabulary = vk.Vocabulary;
+                            <tr>
+                                <td>@vocabulary.Kanji</td>
+                                <td>@vocabulary.Hiragana</td>
+                                <td>@vocabulary.Romaji</td>
+                                <td>@vocabulary.Meaning</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-warning fw-semibold">
+                <i class="fas fa-exclamation-circle me-1"></i>
+                Xóa Kanji này sẽ xóa các liên kết với những từ vựng trên.
+            </p>
+        }
+        else
+        {
+            <p class="fst-italic text-muted">Không có từ vựng nào liên quan.</p>
+        }
+
+        <form asp-action="DeleteConfirmed" method="post" class="d-flex gap-3 mt-4">
+            <input type="hidden" asp-for="Id" />
+            <button type="submit" class="btn btn-teal btn-lg rounded-pill px-4 fw-semibold">
+                <i class="fas fa-trash-alt me-2"></i> Xóa
+            </button>
+            <a asp-action="Index" class="btn btn-secondary btn-lg rounded-pill px-4">
+                <i class="fas fa-times me-2"></i> Hủy
+            </a>
+        </form>
+    </div>
+</div>
+
+<style>
+    :root {
+        --teal: #17b6b7; /* Màu xanh ngọc */
+        --teal-hover: #0ba0a1;
+    }
+
+    /* Thay đổi màu sắc cho phần card và các nút */
+    .card-header {
+        background-color: var(--teal) !important;
+    }
+
+    .text-teal {
+        color: var(--teal) !important;
+    }
+
+    .table-teal {
+        background-color: var(--teal);
+    }
+
+    .btn-teal {
+        background-color: var(--teal);
+        color: white !important;
+        border-radius: 30px;
+        font-weight: 700;
+        font-size: 1.25rem;
+        padding: 12px 30px;
+        box-shadow: 0 4px 12px rgba(23, 182, 183, 0.4);
+        transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .btn-teal:hover,
+        .btn-teal:focus {
+            background-color: var(--teal-hover) !important;
+            box-shadow: 0 6px 18px rgba(0, 132, 133, 0.7);
+            outline: none;
+            color: white !important;
+        }
+</style>

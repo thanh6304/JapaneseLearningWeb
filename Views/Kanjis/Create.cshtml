@@ -1,0 +1,247 @@
+﻿@model JapaneseLearningWeb.Models.Kanji
+
+@{
+    ViewData["Title"] = "Tạo mới Kanji";
+    var radicals = ViewBag.Radicals as List<SelectListItem>;
+}
+
+<!-- Card Header với màu xanh ngọc, chữ trắng và icon thêm -->
+<div class="card-header bg-teal text-white d-flex align-items-center">
+    <i class="fas fa-plus-circle fa-lg me-2"></i>
+    <h1 class="card-title mb-0">Tạo mới Kanji</h1>
+</div>
+
+<!-- Form Tạo Kanji -->
+<form asp-action="Create" method="post" class="kanji-form" style="max-width: 800px; margin: 0 auto 40px;">
+    <div class="row">
+        <!-- Phần bên trái: Các trường thông tin Kanji -->
+        <div class="col-md-8">
+            <div class="form-group mb-3">
+                <label class="form-label fw-semibold text-teal">Kanji</label>
+                <input asp-for="Character" class="form-control" />
+                <span asp-validation-for="Character" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label class="form-label fw-semibold text-teal">OnYomi</label>
+                <input asp-for="OnYomi" class="form-control" />
+            </div>
+
+            <div class="form-group mb-3">
+                <label class="form-label fw-semibold text-teal">KunYomi</label>
+                <input asp-for="KunYomi" class="form-control" />
+            </div>
+
+            <div class="form-group mb-3">
+                <label class="form-label fw-semibold text-teal">Nghĩa</label>
+                <input asp-for="Meaning" class="form-control" />
+            </div>
+
+            <div class="form-group mb-3">
+                <label class="form-label fw-semibold text-teal">Bài học</label>
+                <select asp-for="LessonId" class="form-select" asp-items="ViewBag.Lessons">
+                    <option value="">-- Chọn bài học --</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Phần bên phải: Chọn bộ thủ -->
+        <div class="col-md-4">
+            <div class="form-group mb-3">
+                <label class="form-label fw-semibold text-teal">Chọn các Bộ thủ</label>
+                <input type="text" id="radicalSearch" class="form-control mb-2" placeholder="Tìm bộ thủ..." />
+
+                <div class="table-responsive radicals-table-wrapper">
+                    <table class="table table-bordered table-hover table-sm" id="radicalsTable">
+                        <thead class="table-teal text-white">
+                            <tr>
+                                <th>Bộ</th>
+                                <th>Ý nghĩa</th>
+                                <th>Chọn</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var radical in radicals)
+                            {
+                                var parts = radical.Text.Split(" - ");
+                                <tr data-search="@radical.Text.ToLower()">
+                                    <td class="fw-bold fs-5">@parts[0]</td>
+                                    <td>@(parts.Length > 1 ? parts[1] : "")</td>
+                                    <td>
+                                        <button type="button" class="btn btn-sm btn-outline-teal add-radical" data-id="@radical.Value" data-text="@radical.Text">
+                                            <i class="fas fa-plus"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+
+                <label class="form-label fw-semibold text-teal mt-4">Đã chọn</label>
+                <ul id="selectedRadicals" class="list-group mb-3"></ul>
+
+                <input type="hidden" name="SelectedRadicalIds" id="SelectedRadicalIds" />
+            </div>
+        </div>
+    </div>
+
+    <div class="d-flex justify-content-between mt-4">
+        <button type="submit" class="btn btn-teal btn-lg rounded-pill px-5 fw-semibold">
+            <i class="fas fa-save me-2"></i> Tạo
+        </button>
+        <a asp-action="Index" class="btn btn-secondary btn-lg rounded-pill px-5 fw-semibold">
+            <i class="fas fa-arrow-left me-2"></i> Quay lại
+        </a>
+    </div>
+</form>
+
+@section Scripts {
+    <script>
+        const selected = new Map();
+
+        $(document).ready(function () {
+            // Lọc bộ thủ theo từ khóa
+            $('#radicalSearch').on('input', function () {
+                const keyword = $(this).val().toLowerCase();
+                $('#radicalsTable tbody tr').each(function () {
+                    const text = $(this).data('search');
+                    $(this).toggle(text.includes(keyword));
+                });
+            });
+
+            // Thêm bộ thủ khi bấm nút +
+            $('.add-radical').click(function () {
+                const id = $(this).data('id');
+                const text = $(this).data('text');
+
+                if (!selected.has(id)) {
+                    selected.set(id, text);
+                    updateSelectedList();
+                }
+            });
+
+            // Xóa bộ thủ khi bấm nút x
+            $('#selectedRadicals').on('click', '.remove-radical', function () {
+                const id = $(this).data('id');
+                selected.delete(id);
+                updateSelectedList();
+            });
+
+            // Cập nhật danh sách đã chọn và giá trị input ẩn
+            function updateSelectedList() {
+                const list = $('#selectedRadicals');
+                const hidden = $('#SelectedRadicalIds');
+                list.empty();
+
+                const ids = [];
+                selected.forEach((text, id) => {
+                    list.append(`
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            ${text}
+                            <button type="button" class="btn btn-sm btn-danger remove-radical" data-id="${id}">
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </li>`);
+                    ids.push(id);
+                });
+
+                hidden.val(ids.join(','));
+            }
+        });
+    </script>
+}
+
+<style>
+    :root {
+        --teal: #17b6b7; /* Màu xanh ngọc */
+        --teal-hover: #0ba0a1;
+        --teal-light: #e0f7f7;
+    }
+
+    .kanji-form {
+        background: #fff0f0;
+        padding: 25px 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(220, 53, 69, 0.15);
+    }
+
+    .form-label {
+        color: var(--teal);
+        font-weight: 600;
+    }
+
+    .form-control, .form-select, textarea.form-control {
+        border-radius: 8px;
+        border: 1.5px solid var(--teal);
+        background-color: #fff0f0;
+        color: #5a1e1e;
+        font-size: 1.1rem;
+        padding: 12px 15px;
+        transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .form-control:focus, .form-select:focus, textarea.form-control:focus {
+            border-color: #b52c3b;
+            box-shadow: 0 0 8px rgba(213, 57, 70, 0.6);
+            outline: none;
+            background-color: #fff;
+            color: #5a1e1e;
+        }
+
+    .table-teal {
+        background-color: var(--teal);
+    }
+
+    .radicals-table-wrapper {
+        max-height: 300px;
+        overflow-y: auto;
+        border-radius: 12px;
+        border: 1px solid var(--teal);
+    }
+
+    #radicalSearch {
+        border-radius: 15px;
+        border: 1.5px solid var(--teal);
+    }
+
+    #selectedRadicals .list-group-item {
+        border-radius: 12px;
+        background-color: #ffe5e5;
+        color: #a30000;
+        font-weight: 600;
+    }
+
+    #selectedRadicals .btn-danger {
+        border-radius: 50%;
+        width: 30px;
+        height: 30px;
+        padding: 0;
+        font-size: 1rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .btn-outline-teal {
+        border-color: var(--teal);
+        color: var(--teal);
+    }
+
+        .btn-outline-teal:hover {
+            background-color: var(--teal);
+            color: white;
+        }
+
+    .btn-teal {
+        background: var(--teal);
+        color: white;
+        border: none;
+        border-radius: 30px;
+        font-weight: 600;
+    }
+
+        .btn-teal:hover {
+            background: var(--teal-hover);
+        }
+</style>

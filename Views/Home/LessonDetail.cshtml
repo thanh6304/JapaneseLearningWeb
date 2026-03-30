@@ -1,0 +1,1018 @@
+﻿
+@*  @model List<JapaneseLearningWeb.Models.Lesson> *@
+
+@* @{ *@
+@*     ViewData["Title"] = "Chi tiết Khóa Học - N5"; *@
+@* } *@
+
+@* <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" /> *@
+@* <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /> *@
+
+@* <style> *@
+@*     /* Style cơ bản */ *@
+@*     .row.g-0 { *@
+@*         height: 100vh; *@
+@*         display: flex; *@
+@*     } *@
+
+@*     .sidebar { *@
+@*         height: 100%; *@
+@*         overflow-y: auto; *@
+@*         border-left: 1px solid #dee2e6; /* Đổi từ border-right sang border-left */ *@
+@*         border-right: none; /* Xóa border phải nếu có */ *@
+@*         padding: 20px; *@
+@*         background-color: #fff0f0; *@
+@*     } *@
+
+@*     .lesson-nav h5 { *@
+@*         font-weight: bold; *@
+@*         color: #dc3545; *@
+@*         margin-bottom: 20px; *@
+@*     } *@
+
+@*     .accordion-button { *@
+@*         font-weight: 600; *@
+@*         color: #dc3545; *@
+@*     } *@
+
+@*         .accordion-button:not(.collapsed) { *@
+@*             background-color: #f8d7da; *@
+@*             color: #721c24; *@
+@*         } *@
+
+@*     .list-group-item { *@
+@*         font-size: 15px; *@
+@*         padding: 10px 15px; *@
+@*         cursor: pointer; *@
+@*         user-select: none; *@
+@*     } *@
+
+@*         .list-group-item:hover { *@
+@*             background-color: #f8f9fa; *@
+@*         } *@
+
+@*     .main-content { *@
+@*         height: 100%; *@
+@*         overflow-y: auto; *@
+@*         padding: 20px; *@
+@*         background-color: #fff; *@
+@*         border-radius: 0 8px 8px 0; *@
+@*         box-shadow: 2px 0 6px rgba(0,0,0,0.05); *@
+@*     } *@
+
+@*     .main-content-placeholder { *@
+@*         color: #666; *@
+@*         font-size: 1.2rem; *@
+@*         text-align: center; *@
+@*         padding-top: 20%; *@
+@*     } *@
+
+@*     .video-container { *@
+@*         margin-bottom: 20px; *@
+@*     } *@
+
+@*         .video-container iframe { *@
+@*             width: 100%; *@
+@*             height: 315px; *@
+@*         } *@
+
+@*     .add-video-btn { *@
+@*         font-size: 12px; *@
+@*         padding: 2px 5px; *@
+@*         margin-left: 5px; *@
+@*     } *@
+
+@*     #translateBtn { *@
+@*         position: absolute; *@
+@*         display: none; *@
+@*         z-index: 10001; *@
+@*     } *@
+@* </style> *@
+
+@* <div class="container-fluid"> *@
+@*     <div class="row g-0"> *@
+@*         <!-- Main Content - bên trái --> *@
+@*         <div class="col-md-9 main-content" id="lessonContent"> *@
+@*             <div class="main-content-placeholder"> *@
+@*                 <h3>Vui lòng chọn một bài học từ danh sách bên phải</h3> *@
+@*                 <p>Khóa học Tiếng Nhật N5 sẽ giúp bạn nắm vững các kiến thức cơ bản để chuẩn bị cho kỳ thi JLPT N5.</p> *@
+@*             </div> *@
+@*         </div> *@
+@*         <!-- Sidebar - bên phải --> *@
+@*         <div class="col-md-3 sidebar"> *@
+@*             <h4 class="text-danger">Danh sách bài học</h4> *@
+@*             <div class="accordion" id="lessonAccordion"> *@
+@*                 @foreach (var lesson in Model) *@
+@*                 { *@
+@*                     <div class="accordion-item mb-2"> *@
+@*                         <h2 class="accordion-header" id="heading-@lesson.LessonId"> *@
+@*                             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" *@
+@*                                     data-bs-target="#collapse-@lesson.LessonId" aria-expanded="false" *@
+@*                                     aria-controls="collapse-@lesson.LessonId"> *@
+@*                                 📖 Bài @(lesson.OrderInCourse) - @lesson.Title *@
+@*                             </button> *@
+@*                         </h2> *@
+@*                         <div id="collapse-@lesson.LessonId" class="accordion-collapse collapse" *@
+@*                              aria-labelledby="heading-@lesson.LessonId" *@
+@*                              data-bs-parent="#lessonAccordion"> *@
+@*                             <div class="accordion-body p-2"> *@
+@*                                 <div class="list-group"> *@
+@*                                     @if (User.IsInRole("Admin") || User.IsInRole("Employee")) *@
+@*                                     { *@
+@*                                         <div class="d-flex align-items-center"> *@
+@*                                             <a href="#" class="list-group-item list-group-item-action lesson-content-link flex-grow-1" *@
+@*                                                data-lesson-id="@lesson.LessonId" data-content-type="vocab">📚 Từ vựng</a> *@
+@*                                             <button class="btn btn-sm btn-outline-primary add-video-btn" data-bs-toggle="modal" *@
+@*                                                     data-bs-target="#addVideoModal" data-lesson-id="@lesson.LessonId" *@
+@*                                                     data-content-type="vocab"> *@
+@*                                                 Thêm video *@
+@*                                             </button> *@
+@*                                         </div> *@
+@*                                         <div class="d-flex align-items-center"> *@
+@*                                             <a href="#" class="list-group-item list-group-item-action lesson-content-link flex-grow-1" *@
+@*                                                data-lesson-id="@lesson.LessonId" data-content-type="grammar">📖 Ngữ pháp</a> *@
+@*                                             <button class="btn btn-sm btn-outline-primary add-video-btn" data-bs-toggle="modal" *@
+@*                                                     data-bs-target="#addVideoModal" data-lesson-id="@lesson.LessonId" *@
+@*                                                     data-content-type="grammar"> *@
+@*                                                 Thêm video *@
+@*                                             </button> *@
+@*                                         </div> *@
+@*                                     } *@
+@*                                     else *@
+@*                                     { *@
+@*                                         <a href="#" class="list-group-item list-group-item-action lesson-content-link" *@
+@*                                            data-lesson-id="@lesson.LessonId" data-content-type="vocab">📚 Từ vựng</a> *@
+@*                                         <a href="#" class="list-group-item list-group-item-action lesson-content-link" *@
+@*                                            data-lesson-id="@lesson.LessonId" data-content-type="grammar">📖 Ngữ pháp</a> *@
+@*                                     } *@
+@*                                     <a href="#" class="list-group-item list-group-item-action lesson-content-link" *@
+@*                                        data-lesson-id="@lesson.LessonId" data-content-type="kanji">🈶 Kanji</a> *@
+@*                                 </div> *@
+@*                             </div> *@
+@*                         </div> *@
+@*                     </div> *@
+@*                 } *@
+@*             </div> *@
+@*         </div> *@
+@*     </div> *@
+@* </div> *@
+
+@* <!-- Modal thêm video YouTube --> *@
+@* <div class="modal fade" id="addVideoModal" tabindex="-1" aria-labelledby="addVideoModalLabel" aria-hidden="true"> *@
+@*     <div class="modal-dialog"> *@
+@*         <div class="modal-content"> *@
+@*             <div class="modal-header"> *@
+@*                 <h5 class="modal-title" id="addVideoModalLabel">Thêm video YouTube</h5> *@
+@*                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button> *@
+@*             </div> *@
+@*             <div class="modal-body"> *@
+@*                 <div class="mb-3"> *@
+@*                     <label for="youtubeLink" class="form-label">Link YouTube (https://www.youtube.com/embed/VIDEO_ID hoặc https://youtu.be/VIDEO_ID)</label> *@
+@*                     <input type="text" class="form-control" id="youtubeLink" placeholder="Nhập link YouTube" /> *@
+@*                 </div> *@
+@*             </div> *@
+@*             <div class="modal-footer"> *@
+@*                 <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button> *@
+@*                 <button type="button" class="btn btn-primary" id="saveVideoLink">Lưu</button> *@
+@*             </div> *@
+@*         </div> *@
+@*     </div> *@
+@* </div> *@
+
+@* <!-- Nút dịch AI hiện khi bôi đen --> *@
+@* <button id="translateBtn" class="btn btn-primary btn-sm">Dịch AI</button> *@
+
+@* <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> *@
+@* <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script> *@
+
+@* <script> *@
+@*     $(function () { *@
+@*         let currentLessonId = null; *@
+@*         let currentContentType = null; *@
+
+@*         function loadLesson(lessonId, contentType) { *@
+@*             $.ajax({ *@
+@*                 url: '/Lessons/GetLessonContent', *@
+@*                 type: 'GET', *@
+@*                 data: { id: lessonId, type: contentType }, *@
+@*                 success: function (data) { *@
+@*                     // Hiển thị video YouTube nếu có *@
+@*                     $.ajax({ *@
+@*                         url: '/Lessons/GetYouTubeLink', *@
+@*                         type: 'GET', *@
+@*                         data: { lessonId: lessonId, contentType: contentType }, *@
+@*                         success: function (res) { *@
+@*                             let videoHtml = ''; *@
+@*                             if (res.youtubeLink) { *@
+@*                                 videoHtml = `<div class="video-container"><iframe src="${res.youtubeLink}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`; *@
+@*                             } *@
+@*                             $('#lessonContent').html(videoHtml + data); *@
+
+@*                             // Nếu nội dung là Kanji thì thêm vùng viết Kanji *@
+@*                             if (contentType === 'kanji' && $('#kanjiDrawCanvas').length === 0) { *@
+@*                                 const drawHtml = ` *@
+@*                                     <hr /> *@
+@*                                     <h4>Viết Kanji của bạn</h4> *@
+@*                                     <canvas id="kanjiDrawCanvas" width="300" height="300" style="border:1px solid #ccc; touch-action: none;"></canvas> *@
+@*                                     <br/> *@
+@*                                     <button id="clearDrawBtn" class="btn btn-sm btn-secondary mt-2">Xoá</button> *@
+@*                                     <button id="checkKanjiBtn" class="btn btn-sm btn-primary mt-2 ms-2">Kiểm tra chữ</button> *@
+@*                                     <p id="drawResult" class="mt-2"></p> *@
+@*                                 `; *@
+@*                                 $('#lessonContent').append(drawHtml); *@
+@*                                 initKanjiDraw(); *@
+@*                             } *@
+@*                         }, *@
+@*                         error: function () { *@
+@*                             $('#lessonContent').html(data); *@
+@*                         } *@
+@*                     }); *@
+@*                 }, *@
+@*                 error: function () { *@
+@*                     $('#lessonContent').html('<div class="text-center text-danger">Đã có lỗi xảy ra.</div>'); *@
+@*                 } *@
+@*             }); *@
+@*         } *@
+
+@*         $(document).on('click', '.lesson-content-link', function (e) { *@
+@*             e.preventDefault(); *@
+@*             currentLessonId = $(this).data('lesson-id'); *@
+@*             currentContentType = $(this).data('content-type'); *@
+@*             loadLesson(currentLessonId, currentContentType); *@
+@*         }); *@
+
+@*         // Modal thêm video *@
+@*         $(document).on('click', '.add-video-btn', function () { *@
+@*             currentLessonId = $(this).data('lesson-id'); *@
+@*             currentContentType = $(this).data('content-type'); *@
+@*             $.ajax({ *@
+@*                 url: '/Lessons/GetYouTubeLink', *@
+@*                 type: 'GET', *@
+@*                 data: { lessonId: currentLessonId, contentType: currentContentType }, *@
+@*                 success: function (res) { *@
+@*                     $('#youtubeLink').val(res.youtubeLink || ''); *@
+@*                     $('#addVideoModal').modal('show'); *@
+@*                 }, *@
+@*                 error: function () { *@
+@*                     $('#youtubeLink').val(''); *@
+@*                     $('#addVideoModal').modal('show'); *@
+@*                 } *@
+@*             }); *@
+@*         }); *@
+
+@*         $('#saveVideoLink').on('click', function () { *@
+@*             const link = $('#youtubeLink').val().trim(); *@
+@*             if (link && currentLessonId && currentContentType) { *@
+@*                 $.ajax({ *@
+@*                     url: '/Lessons/UpdateYouTubeLink', *@
+@*                     type: 'POST', *@
+@*                     data: { *@
+@*                         lessonId: currentLessonId, *@
+@*                         contentType: currentContentType, *@
+@*                         youtubeLink: link *@
+@*                     }, *@
+@*                     success: function (res) { *@
+@*                         $('#addVideoModal').modal('hide'); *@
+@*                         loadLesson(currentLessonId, currentContentType); *@
+@*                         alert(res.message); *@
+@*                     }, *@
+@*                     error: function (xhr) { *@
+@*                         alert('Lỗi khi lưu link: ' + xhr.responseText); *@
+@*                     } *@
+@*                 }); *@
+@*             } else { *@
+@*                 alert('Vui lòng nhập link YouTube hợp lệ.'); *@
+@*             } *@
+@*         }); *@
+
+@*         // Vùng viết Kanji *@
+@*         function initKanjiDraw() { *@
+@*             const canvas = document.getElementById('kanjiDrawCanvas'); *@
+@*             if (!canvas) return; *@
+@*             const ctx = canvas.getContext('2d'); *@
+@*             let strokes = []; *@
+@*             let currentStroke = []; *@
+@*             let isDrawing = false; *@
+
+@*             canvas.addEventListener('pointerdown', e => { *@
+@*                 isDrawing = true; *@
+@*                 currentStroke = []; *@
+@*                 addPoint(e); *@
+@*             }); *@
+
+@*             canvas.addEventListener('pointermove', e => { *@
+@*                 if (!isDrawing) return; *@
+@*                 addPoint(e); *@
+@*                 redraw(); *@
+@*             }); *@
+
+@*             canvas.addEventListener('pointerup', e => { *@
+@*                 if (!isDrawing) return; *@
+@*                 isDrawing = false; *@
+@*                 strokes.push(currentStroke); *@
+@*             }); *@
+
+@*             canvas.addEventListener('pointercancel', e => { *@
+@*                 if (isDrawing) { *@
+@*                     isDrawing = false; *@
+@*                     strokes.push(currentStroke); *@
+@*                 } *@
+@*             }); *@
+
+@*             function addPoint(e) { *@
+@*                 const rect = canvas.getBoundingClientRect(); *@
+@*                 currentStroke.push({ x: e.clientX - rect.left, y: e.clientY - rect.top }); *@
+@*             } *@
+
+@*             function redraw() { *@
+@*                 ctx.clearRect(0, 0, canvas.width, canvas.height); *@
+@*                 ctx.lineWidth = 3; *@
+@*                 ctx.lineCap = 'round'; *@
+@*                 ctx.strokeStyle = 'black'; *@
+
+@*                 for (const stroke of strokes) { *@
+@*                     drawStroke(stroke); *@
+@*                 } *@
+@*                 drawStroke(currentStroke); *@
+@*             } *@
+
+@*             function drawStroke(stroke) { *@
+@*                 if (stroke.length === 0) return; *@
+@*                 ctx.beginPath(); *@
+@*                 ctx.moveTo(stroke[0].x, stroke[0].y); *@
+@*                 for (let i = 1; i < stroke.length; i++) { *@
+@*                     ctx.lineTo(stroke[i].x, stroke[i].y); *@
+@*                 } *@
+@*                 ctx.stroke(); *@
+@*             } *@
+
+@*             $('#clearDrawBtn').off('click').on('click', () => { *@
+@*                 strokes = []; *@
+@*                 currentStroke = []; *@
+@*                 redraw(); *@
+@*                 $('#drawResult').text(''); *@
+@*             }); *@
+
+@*             $('#checkKanjiBtn').off('click').on('click', async () => { *@
+@*                 if (strokes.length === 0) { *@
+@*                     alert('Vui lòng viết Kanji trước khi kiểm tra!'); *@
+@*                     return; *@
+@*                 } *@
+@*                 try { *@
+@*                     const res = await fetch('/KanjiStroke/CheckKanji', { *@
+@*                         method: 'POST', *@
+@*                         headers: { 'Content-Type': 'application/json' }, *@
+@*                         body: JSON.stringify({ strokes }) *@
+@*                     }); *@
+@*                     const result = await res.json(); *@
+@*                     $('#drawResult').text(result.message || 'Không có kết quả.'); *@
+@*                 } catch { *@
+@*                     $('#drawResult').text('Lỗi khi kiểm tra chữ.'); *@
+@*                 } *@
+@*             }); *@
+@*         } *@
+
+@*         // Dịch AI khi bôi đen *@
+@*         const translateBtn = $('#translateBtn'); *@
+@*         let selectedText = ''; *@
+@*         let selectionRect = null; *@
+
+@*         $(document).on('mouseup', function (e) { *@
+@*             const selection = window.getSelection(); *@
+@*             selectedText = selection.toString().trim(); *@
+@*             if (selectedText.length > 0) { *@
+@*                 selectionRect = selection.getRangeAt(0).getBoundingClientRect(); *@
+@*                 // Hiển thị nút dịch gần vùng chọn *@
+@*                 translateBtn.css({ *@
+@*                     top: window.scrollY + selectionRect.bottom + 5 + 'px', *@
+@*                     left: window.scrollX + selectionRect.left + 'px', *@
+@*                     display: 'inline-block' *@
+@*                 }); *@
+@*             } else { *@
+@*                 translateBtn.hide(); *@
+@*             } *@
+@*         }); *@
+
+@*         translateBtn.on('click', async function () { *@
+@*             if (!selectedText) return; *@
+@*             translateBtn.text('Đang dịch...'); *@
+
+@*             // Tạo hoặc lấy hộp hiển thị kết quả *@
+@*             if ($('#translationResultBox').length === 0) { *@
+@*                 $('body').append('<div id="translationResultBox" style="position:absolute; z-index:10000; max-width:300px; background:#fff; border:1px solid #ccc; padding:10px; border-radius:5px; box-shadow: 0 2px 8px rgba(0,0,0,0.2);"></div>'); *@
+@*             } *@
+@*             const box = $('#translationResultBox'); *@
+@*             // Hiển thị hộp kết quả gần nút dịch *@
+@*             const btnPos = translateBtn.position(); *@
+@*             box.css({ *@
+@*                 top: btnPos.top + translateBtn.outerHeight() + 5 + 'px', *@
+@*                 left: btnPos.left + 'px', *@
+@*                 display: 'block' *@
+@*             }); *@
+@*             box.html('<em>Đang dịch...</em>'); *@
+
+@*             try { *@
+@*                 const res = await fetch('/api/ai/translate', { *@
+@*                     method: 'POST', *@
+@*                     headers: { 'Content-Type': 'application/json' }, *@
+@*                     body: JSON.stringify({ *@
+@*                         input: `Giải thích nghĩa của từ hoặc cụm từ: "${selectedText}"` *@
+@*                     }) *@
+@*                 }); *@
+@*                 if (!res.ok) throw new Error('Lỗi API: ' + res.status); *@
+@*                 const data = await res.json(); *@
+@*                 box.html(`<strong>Kết quả dịch:</strong><br>${data.translation.replace(/\n/g, '<br>')}`); *@
+@*             } catch (e) { *@
+@*                 box.html('<span style="color:red;">Lỗi khi gọi API dịch AI</span>'); *@
+@*             } *@
+@*             translateBtn.text('Dịch AI'); *@
+@*             window.getSelection().removeAllRanges(); *@
+@*         }); *@
+
+@*         // Click ngoài ẩn nút dịch và hộp kết quả *@
+@*         $(document).on('mousedown', function (e) { *@
+@*             if (!translateBtn.is(e.target) && translateBtn.has(e.target).length === 0 && $('#translationResultBox').has(e.target).length === 0) { *@
+@*                 translateBtn.hide(); *@
+@*                 $('#translationResultBox').hide(); *@
+@*                 window.getSelection().removeAllRanges(); *@
+@*             } *@
+@*         }); *@
+@*     }); *@
+@* </script> *@
+@* @await Html.PartialAsync("_AsrWidget") *@
+@model List<JapaneseLearningWeb.Models.Lesson>
+
+@{
+    ViewData["Title"] = "Chi tiết Khóa Học";
+    bool isStaff = User.IsInRole("Admin") || User.IsInRole("Employee");
+}
+
+@inject Microsoft.AspNetCore.Antiforgery.IAntiforgery Anti
+<meta name="request-verification-token" content="@Anti.GetAndStoreTokens(Context).RequestToken" />
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+<style>
+    .row.g-0 {
+        height: 100vh;
+        display: flex;
+    }
+
+    .sidebar {
+        height: 100%;
+        overflow-y: auto;
+        border-left: 1px solid #dee2e6;
+        padding: 20px;
+        background: #fff0f0;
+    }
+
+    .accordion-button {
+        font-weight: 600;
+        color: #dc3545;
+    }
+
+        .accordion-button:not(.collapsed) {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+    .list-group-item {
+        font-size: 15px;
+        padding: 10px 15px;
+        cursor: pointer;
+        user-select: none;
+    }
+
+        .list-group-item:hover {
+            background: #f8f9fa;
+        }
+
+    .main-content {
+        height: 100%;
+        overflow-y: auto;
+        padding: 20px;
+        background: #fff;
+        border-radius: 0 8px 8px 0;
+        box-shadow: 2px 0 6px rgba(0,0,0,.05);
+    }
+
+    .main-content-placeholder {
+        color: #666;
+        font-size: 1.2rem;
+        text-align: center;
+        padding-top: 20%;
+    }
+
+    .video-container {
+        margin-bottom: 20px;
+    }
+
+        .video-container iframe {
+            width: 100%;
+            height: 315px;
+        }
+
+    .add-video-btn {
+        font-size: 12px;
+        padding: 2px 5px;
+        margin-left: 5px;
+    }
+
+    #translateBtn {
+        position: absolute;
+        display: none;
+        z-index: 10001;
+    }
+
+    .option-line {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 6px;
+    }
+</style>
+
+<div class="container-fluid">
+    <div class="row g-0">
+        <!-- Main -->
+        <div class="col-md-9 main-content" id="lessonContent">
+            <div class="main-content-placeholder">
+                <h3>Chọn một bài học bên phải để bắt đầu</h3>
+                <p>Tiến độ tăng khi bạn: xem hết video, luyện phát âm đạt, và làm quiz ≥ 80.</p>
+            </div>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="col-md-3 sidebar">
+            <h4 class="text-danger">Danh sách bài học</h4>
+            <div class="accordion" id="lessonAccordion">
+                @foreach (var lesson in Model)
+                {
+                    <div class="accordion-item mb-2">
+                        <h2 class="accordion-header" id="heading-@lesson.LessonId">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse-@lesson.LessonId" aria-expanded="false"
+                                    aria-controls="collapse-@lesson.LessonId">
+                                📖 Bài @(lesson.OrderInCourse) - @lesson.Title
+                            </button>
+                        </h2>
+                        <div id="collapse-@lesson.LessonId" class="accordion-collapse collapse"
+                             aria-labelledby="heading-@lesson.LessonId" data-bs-parent="#lessonAccordion">
+                            <div class="accordion-body p-2">
+
+                                <div class="list-group">
+                                    <div class="d-flex align-items-center">
+                                        <a href="#" class="list-group-item list-group-item-action lesson-content-link flex-grow-1"
+                                           data-lesson-id="@lesson.LessonId" data-content-type="vocab">📚 Từ vựng</a>
+                                        @if (isStaff)
+                                        {
+                                            <button class="btn btn-sm btn-outline-primary add-video-btn" data-bs-toggle="modal"
+                                                    data-bs-target="#addVideoModal" data-lesson-id="@lesson.LessonId"
+                                                    data-content-type="vocab">
+                                                Thêm video
+                                            </button>
+                                        }
+                                    </div>
+
+                                    <div class="d-flex align-items-center">
+                                        <a href="#" class="list-group-item list-group-item-action lesson-content-link flex-grow-1"
+                                           data-lesson-id="@lesson.LessonId" data-content-type="grammar">📖 Ngữ pháp</a>
+                                        @if (isStaff)
+                                        {
+                                            <button class="btn btn-sm btn-outline-primary add-video-btn" data-bs-toggle="modal"
+                                                    data-bs-target="#addVideoModal" data-lesson-id="@lesson.LessonId"
+                                                    data-content-type="grammar">
+                                                Thêm video
+                                            </button>
+                                        }
+                                    </div>
+
+                                    <a href="#" class="list-group-item list-group-item-action lesson-content-link"
+                                       data-lesson-id="@lesson.LessonId" data-content-type="kanji">🈶 Kanji</a>
+
+                                    <a href="#" class="list-group-item list-group-item-action lesson-quiz-link"
+                                       data-lesson-id="@lesson.LessonId">📝 Kiểm tra (Quiz)</a>
+
+                                    @if (isStaff)
+                                    {
+                                        <a href="#" class="list-group-item list-group-item-action lesson-admin-quiz"
+                                           data-lesson-id="@lesson.LessonId">🛠️ Quản lý Quiz (Admin)</a>
+                                    }
+                                </div>
+
+                                <div class="mt-3">
+                                    <div class="d-flex justify-content-between mb-1">
+                                        <small class="text-muted">Tiến độ</small>
+                                        <small class="text-muted" id="progress-text-@lesson.LessonId">0%</small>
+                                    </div>
+                                    <div class="progress" style="height:8px;">
+                                        <div id="progress-bar-@lesson.LessonId" class="progress-bar bg-danger" style="width:0%"></div>
+                                    </div>
+                                    <small class="text-muted d-block mt-1" id="progress-desc-@lesson.LessonId"></small>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal thêm video -->
+<div class="modal fade" id="addVideoModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header"><h5 class="modal-title">Thêm video YouTube</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+            <div class="modal-body">
+                <label class="form-label">Link YouTube (embed hoặc youtu.be)</label>
+                <input type="text" class="form-control" id="youtubeLink" placeholder="https://youtu.be/...">
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                <button class="btn btn-primary" id="saveVideoLink">Lưu</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Quiz học viên -->
+<div class="modal fade" id="quizModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header"><h5 class="modal-title">Kiểm tra bài học</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+            <div class="modal-body" id="quizBody"><em>Đang tải câu hỏi...</em></div>
+            <div class="modal-footer">
+                <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Đóng</button>
+                <button class="btn btn-primary" id="submitQuizBtn">Nộp bài</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Admin quản lý quiz -->
+@if (isStaff)
+{
+    <div class="modal fade" id="adminQuizModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header"><h5 class="modal-title">Quản lý Quiz (Admin)</h5><button class="btn-close" data-bs-dismiss="modal"></button></div>
+                <div class="modal-body">
+                    <div id="adminQuizList" class="mb-4"><em>Đang tải...</em></div>
+                    <hr />
+                    <h6>Thêm câu hỏi mới</h6>
+                    <div class="mb-2">
+                        <label class="form-label">Nội dung câu hỏi</label>
+                        <input type="text" id="qText" class="form-control" placeholder="Nhập câu hỏi...">
+                    </div>
+                    <div id="choicesBox" class="mb-2">
+                        <div class="option-line">
+                            <input type="radio" name="correct" value="0" checked>
+                            <input type="text" class="form-control" placeholder="Lựa chọn 1">
+                        </div>
+                        <div class="option-line">
+                            <input type="radio" name="correct" value="1">
+                            <input type="text" class="form-control" placeholder="Lựa chọn 2">
+                        </div>
+                        <div class="option-line">
+                            <input type="radio" name="correct" value="2">
+                            <input type="text" class="form-control" placeholder="Lựa chọn 3">
+                        </div>
+                        <div class="option-line">
+                            <input type="radio" name="correct" value="3">
+                            <input type="text" class="form-control" placeholder="Lựa chọn 4">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Đóng</button>
+                    <button class="btn btn-primary" id="adminAddQuestionBtn">Thêm câu hỏi</button>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+<!-- Nút dịch AI -->
+<button id="translateBtn" class="btn btn-primary btn-sm">Dịch AI</button>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://www.youtube.com/iframe_api"></script>
+
+<script>
+    (function(){
+      const token = document.querySelector('meta[name="request-verification-token"]')?.content || '';
+      let currentLessonId = null;
+      let currentContentType = null;
+      let ytPlayers = {}; // key: iframeId -> YT.Player
+
+      // ===== utils =====
+      function ensureEnableJsApi(url){
+        if(!url) return '';
+        return url.includes('enablejsapi=1') ? url : (url + (url.includes('?')?'&':'?') + 'enablejsapi=1');
+      }
+      function escapeHtml(s){ return String(s).replace(/[&<>"']/g, m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])); }
+
+      // ===== content loader =====
+      function loadLesson(lessonId, contentType) {
+        $.get('/Lessons/GetLessonContent', { id: lessonId, type: contentType })
+         .done(function (html) {
+           $.get('/Lessons/GetYouTubeLink', { lessonId, contentType })
+            .done(function (res) {
+              let videoHtml = '';
+              if (res.youtubeLink) {
+                const safe = ensureEnableJsApi(res.youtubeLink);
+                const iframeId = `yt_${lessonId}_${contentType}`;
+                videoHtml = `<div class="video-container">
+                  <iframe id="${iframeId}" src="${safe}" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>`;
+                setTimeout(()=>attachYT(iframeId, lessonId, contentType), 150);
+              }
+              $('#lessonContent').html(videoHtml + html);
+
+              // kanji draw area (nếu cần)
+              if (contentType === 'kanji' && $('#kanjiDrawCanvas').length === 0) {
+                const drawHtml = `
+                  <hr/><h4>Viết Kanji của bạn</h4>
+                  <canvas id="kanjiDrawCanvas" width="300" height="300" style="border:1px solid #ccc; touch-action:none;"></canvas><br/>
+                  <button id="clearDrawBtn" class="btn btn-sm btn-secondary mt-2">Xoá</button>
+                  <button id="checkKanjiBtn" class="btn btn-sm btn-primary mt-2 ms-2">Kiểm tra chữ</button>
+                  <p id="drawResult" class="mt-2"></p>`;
+                $('#lessonContent').append(drawHtml);
+                initKanjiDraw();
+              }
+            })
+            .fail(()=> $('#lessonContent').html(html));
+         })
+         .fail(()=> $('#lessonContent').html('<div class="text-danger text-center">Đã có lỗi xảy ra.</div>'));
+      }
+
+      function attachYT(iframeId, lessonId, contentType){
+        try{
+          ytPlayers[iframeId]?.destroy?.();
+          ytPlayers[iframeId] = new YT.Player(iframeId, {
+            events: {
+              onStateChange: function(e){
+                if (e.data === YT.PlayerState.ENDED) {
+                  const eventType = (contentType === 'vocab') ? 'video_vocab_done'
+                                   : (contentType === 'grammar') ? 'video_grammar_done' : null;
+                  if (eventType) markEvent(lessonId, eventType);
+                }
+              }
+            }
+          });
+        }catch{}
+      }
+
+      // click các tab nội dung
+      $(document).on('click', '.lesson-content-link', function(e){
+        e.preventDefault();
+        currentLessonId = $(this).data('lesson-id');
+        currentContentType = $(this).data('content-type');
+        loadLesson(currentLessonId, currentContentType);
+      });
+
+      // mở accordion thì refresh progress
+      $(document).on('show.bs.collapse', function (e) {
+        const id = $(e.target).attr('id');
+        const lessonId = parseInt(id?.split('-')[1] || 0);
+        if (lessonId) refreshProgress(lessonId);
+      });
+
+      // ===== video modal (Admin) =====
+      $(document).on('click', '.add-video-btn', function(){
+        currentLessonId = $(this).data('lesson-id');
+        currentContentType = $(this).data('content-type');
+        $.get('/Lessons/GetYouTubeLink', { lessonId: currentLessonId, contentType: currentContentType }, function(res){
+          $('#youtubeLink').val(res.youtubeLink || '');
+          $('#addVideoModal').modal('show');
+        });
+      });
+
+      $('#saveVideoLink').on('click', function(){
+        const link = $('#youtubeLink').val().trim();
+        if (!link || !currentLessonId || !currentContentType) { alert('Thiếu dữ liệu.'); return; }
+        $.ajax({
+          url:'/Lessons/UpdateYouTubeLink',
+          method:'POST',
+          headers:{ 'RequestVerificationToken': token },
+          data:{ lessonId: currentLessonId, contentType: currentContentType, youtubeLink: link }
+        })
+        .done(res => { $('#addVideoModal').modal('hide'); loadLesson(currentLessonId, currentContentType); alert(res.message); })
+        .fail(xhr => alert('Lỗi khi lưu link: ' + xhr.responseText));
+      });
+
+      // ===== Progress =====
+      async function markEvent(lessonId, eventType){
+        try{
+          await fetch('/Lessons/MarkEvent', {
+            method:'POST',
+            headers:{ 'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8', 'RequestVerificationToken': token },
+            body: new URLSearchParams({ lessonId, eventType })
+          });
+          refreshProgress(lessonId);
+        }catch{}
+      }
+
+      async function refreshProgress(lessonId){
+        try{
+          const res = await fetch(`/Lessons/GetProgress?lessonId=${lessonId}`, { headers: { 'RequestVerificationToken': token }});
+          const data = await res.json();
+          const bar = document.getElementById(`progress-bar-${lessonId}`);
+          const txt = document.getElementById(`progress-text-${lessonId}`);
+          const desc = document.getElementById(`progress-desc-${lessonId}`);
+          if (bar && txt){
+            bar.style.width = data.percent + '%';
+            txt.textContent = data.percent + '%';
+            if (data.percent === 100) { bar.classList.remove('bg-danger'); bar.classList.add('bg-success'); }
+          }
+          if (desc) desc.textContent = `Đã hoàn thành ${data.done}/${data.required} mục (Video/ASR/Quiz).`;
+        }catch{}
+      }
+
+      // ===== Quiz (student) =====
+      let quizCurrentLessonId = null;
+      let quizAnswers = {};
+
+      $(document).on('click', '.lesson-quiz-link', async function(e){
+        e.preventDefault();
+        quizCurrentLessonId = $(this).data('lesson-id');
+        $('#quizModal').modal('show');
+        $('#quizBody').html('<em>Đang tải câu hỏi...</em>');
+        try{
+          const res = await fetch(`/Lessons/GetQuiz?lessonId=${quizCurrentLessonId}`);
+          const data = await res.json();
+          const questions = data.questions || [];
+          quizAnswers = {};
+          if(questions.length===0){ $('#quizBody').html('<div class="alert alert-info">Chưa có câu hỏi cho bài này.</div>'); return; }
+          let html='';
+          questions.forEach((q,i)=>{
+            html += `<div class="mb-3"><div class="fw-semibold">Câu ${i+1}. ${escapeHtml(q.text)}</div>`;
+            q.choices.forEach(ch=>{
+              const name = `q_${q.id}`;
+              html += `<div class="form-check">
+                <input class="form-check-input quiz-choice" type="radio" name="${name}" id="ch_${ch.id}" data-qid="${q.id}" value="${ch.id}">
+                <label class="form-check-label" for="ch_${ch.id}">${escapeHtml(ch.text)}</label>
+              </div>`;
+            });
+            html += `</div>`;
+          });
+          $('#quizBody').html(html);
+        }catch{
+          $('#quizBody').html('<div class="text-danger">Lỗi khi tải quiz.</div>');
+        }
+      });
+
+      $(document).on('change','.quiz-choice', function(){
+        const qid = parseInt(this.dataset.qid); const cid = parseInt(this.value);
+        quizAnswers[qid] = cid;
+      });
+
+      $('#submitQuizBtn').on('click', async function(){
+        if (!quizCurrentLessonId) return;
+        const answers = Object.entries(quizAnswers).map(([qid,cid])=>({questionId:parseInt(qid), choiceId:parseInt(cid)}));
+        if (answers.length === 0){ alert('Vui lòng chọn đáp án trước khi nộp.'); return; }
+
+        try{
+          const res = await fetch('/Lessons/SubmitQuiz', {
+            method:'POST',
+            headers:{ 'Content-Type':'application/json', 'RequestVerificationToken': token },
+            body: JSON.stringify({ lessonId: quizCurrentLessonId, answers })
+          });
+
+          if (!res.ok) {
+            const text = await res.text();
+            alert('Nộp bài thất bại: ' + text);
+            return;
+          }
+
+          const data = await res.json();
+          $('#quizBody').append(
+            `<div class="alert alert-success mt-3">
+              Kết quả: ${data.correct}/${data.total} — Điểm: <strong>${data.score}</strong>
+            </div>`
+          );
+          refreshProgress(quizCurrentLessonId);
+        }catch(err){
+          alert('Lỗi khi nộp bài: ' + (err?.message || 'Không xác định'));
+        }
+      });
+
+      // ===== Admin Quiz =====
+      let adminQuizLessonId = null;
+
+      $(document).on('click', '.lesson-admin-quiz', function(e){
+        e.preventDefault();
+        adminQuizLessonId = $(this).data('lesson-id');
+        $('#adminQuizModal').modal('show');
+        loadAdminQuiz(adminQuizLessonId);
+      });
+
+      function loadAdminQuiz(lessonId){
+        $('#adminQuizList').html('<em>Đang tải...</em>');
+        $.get('/Lessons/AdminGetQuiz', { lessonId }, function(res){
+          if (!res || !res.questions || res.questions.length===0){
+            $('#adminQuizList').html('<div class="alert alert-info">Chưa có câu hỏi.</div>');
+            return;
+          }
+          let html = '<ol>';
+          res.questions.forEach(q=>{
+            html += `<li class="mb-2"><div><strong>${escapeHtml(q.text)}</strong></div><ul>`;
+            q.options.forEach(o=>{
+              html += `<li>${o.isCorrect?'<b>✔</b> ':''}${escapeHtml(o.text)}</li>`;
+            });
+            html += `</ul><button class="btn btn-sm btn-outline-danger admin-del-q" data-qid="${q.id}">Xoá</button></li>`;
+          });
+          html += '</ol>';
+          $('#adminQuizList').html(html);
+        });
+      }
+
+      $(document).on('click', '.admin-del-q', function(){
+        const qid = $(this).data('qid');
+        $.ajax({ url:'/Lessons/AdminDeleteQuestion', method:'POST', headers:{ 'RequestVerificationToken': token }, data:{ questionId: qid } })
+          .done(()=> loadAdminQuiz(adminQuizLessonId));
+      });
+
+      $('#adminAddQuestionBtn').on('click', function(){
+        const text = $('#qText').val().trim();
+        const choices = [];
+        $('#choicesBox .option-line').each(function(){
+          const t = $(this).find('input[type="text"]').val().trim();
+          if (t) choices.push({ text: t });
+        });
+        const correctIndex = parseInt($('input[name="correct"]:checked').val() || '0');
+        if (!text || choices.length < 2){ alert('Nhập câu hỏi và ít nhất 2 lựa chọn.'); return; }
+
+        $.ajax({
+          url:'/Lessons/AdminAddQuestion',
+          method:'POST',
+          headers:{ 'Content-Type':'application/json', 'RequestVerificationToken': token },
+          data: JSON.stringify({ lessonId: adminQuizLessonId, text, choices, correctChoiceIndex: correctIndex })
+        })
+        .done(function(){
+          $('#qText').val('');
+          $('#choicesBox .option-line input[type="text"]').val('');
+          $('input[name="correct"][value="0"]').prop('checked', true);
+          loadAdminQuiz(adminQuizLessonId);
+        })
+        .fail(function(xhr){ alert('Lỗi thêm câu hỏi: ' + xhr.responseText); });
+      });
+
+      // ===== Kanji draw (simple) =====
+      function initKanjiDraw(){
+        const canvas = document.getElementById('kanjiDrawCanvas'); if(!canvas) return;
+        const ctx = canvas.getContext('2d'); let strokes=[], cur=[], isDrawing=false;
+        canvas.addEventListener('pointerdown', e=>{isDrawing=true;cur=[];addPoint(e);});
+        canvas.addEventListener('pointermove', e=>{if(!isDrawing) return; addPoint(e); redraw();});
+        canvas.addEventListener('pointerup',   e=>{if(!isDrawing) return; isDrawing=false; strokes.push(cur);});
+        function addPoint(e){const r=canvas.getBoundingClientRect(); cur.push({x:e.clientX-r.left,y:e.clientY-r.top});}
+        function redraw(){ctx.clearRect(0,0,canvas.width,canvas.height); ctx.lineWidth=3; ctx.lineCap='round'; ctx.strokeStyle='#000';
+          strokes.forEach(s=>drawStroke(s)); drawStroke(cur);}
+        function drawStroke(s){if(!s.length) return; ctx.beginPath(); ctx.moveTo(s[0].x,s[0].y); for(let i=1;i<s.length;i++) ctx.lineTo(s[i].x,s[i].y); ctx.stroke();}
+        $('#clearDrawBtn').off('click').on('click', ()=>{strokes=[];cur=[];redraw();$('#drawResult').text('');});
+        $('#checkKanjiBtn').off('click').on('click', async ()=>{
+          if(!strokes.length){alert('Hãy viết Kanji trước!');return;}
+          try{
+            const res=await fetch('/KanjiStroke/CheckKanji',{method:'POST',headers:{'Content-Type':'application/json','RequestVerificationToken':token},body:JSON.stringify({strokes})});
+            const result=await res.json(); $('#drawResult').text(result.message||'Không có kết quả.');
+          }catch{ $('#drawResult').text('Lỗi khi kiểm tra chữ.');}
+        });
+      }
+
+      // ===== Dịch AI (giữ nguyên cách hiển thị) =====
+      const translateBtn = $('#translateBtn'); let selectedText = '';
+      $(document).on('mouseup', function () {
+        const sel = window.getSelection(); selectedText = sel.toString().trim();
+        if (selectedText.length > 0) {
+          const rect = sel.getRangeAt(0).getBoundingClientRect();
+          translateBtn.css({ top: window.scrollY + rect.bottom + 5, left: window.scrollX + rect.left, display:'inline-block' });
+        } else translateBtn.hide();
+      });
+      translateBtn.on('click', async function () {
+        if (!selectedText) return; translateBtn.text('Đang dịch...');
+        if (!$('#translationResultBox').length)
+          $('body').append('<div id="translationResultBox" style="position:absolute;z-index:10000;max-width:300px;background:#fff;border:1px solid #ccc;padding:10px;border-radius:5px;box-shadow:0 2px 8px rgba(0,0,0,0.2);"></div>');
+        const box = $('#translationResultBox'); const p = translateBtn.position();
+        box.css({ top: p.top + translateBtn.outerHeight() + 5, left: p.left, display:'block' }).html('<em>Đang dịch...</em>');
+        try{
+          const res = await fetch('/api/ai/translate',{ method:'POST', headers:{'Content-Type':'application/json','RequestVerificationToken':token}, body: JSON.stringify({ input:`Giải thích nghĩa của từ hoặc cụm từ: "${selectedText}"` }) });
+          if(!res.ok) throw 0;
+          const data = await res.json(); box.html(`<strong>Kết quả dịch:</strong><br>${data.translation.replace(/\n/g,'<br>')}`);
+        }catch{ box.html('<span style="color:red;">Lỗi khi gọi API</span>'); }
+        translateBtn.text('Dịch AI'); window.getSelection().removeAllRanges();
+      });
+
+      // ===== Nghe sự kiện ASR pass =====
+      window.addEventListener('asr:passed', function(e){
+        const lessonId = e.detail?.lessonId || currentLessonId;
+        if (lessonId) markEvent(lessonId, 'asr_passed');
+      });
+
+    })();
+</script>
+
+@await Html.PartialAsync("_AsrWidget")

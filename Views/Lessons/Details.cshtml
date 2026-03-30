@@ -1,0 +1,190 @@
+﻿@model JapaneseLearningWeb.Models.Lesson
+
+@{
+    ViewData["Title"] = "Chi tiết Bài Học";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="card shadow-sm border-0 rounded-4">
+                <div class="card-header" style="background-color: #40E0D0; color: white;" class="d-flex align-items-center gap-2">
+                    <i class="fas fa-file-alt fa-2x"></i>
+                    <h3 class="card-title mb-0">Chi tiết Bài Học</h3>
+                </div>
+                <div class="card-body">
+                    <!-- Thông tin cơ bản -->
+                    <div class="mb-4">
+                        <h5 class="text-info mb-3"><i class="fas fa-list me-2"></i>Thông tin chính</h5>
+                        <dl class="row">
+                            <dt class="col-sm-3 fw-semibold text-info">Lesson ID</dt>
+                            <dd class="col-sm-9">@Model.LessonId</dd>
+
+                            <dt class="col-sm-3 fw-semibold text-info">Tiêu đề</dt>
+                            <dd class="col-sm-9">@Model.Title</dd>
+
+                            <dt class="col-sm-3 fw-semibold text-info">Nội dung</dt>
+                            <dd class="col-sm-9">@Html.Raw(Model.Content)</dd>
+
+                            <dt class="col-sm-3 fw-semibold text-info">Khóa học</dt>
+                            <dd class="col-sm-9">@(Model.Course?.Title ?? "Không có khóa học")</dd>
+
+                            <dt class="col-sm-3 fw-semibold text-info">Thứ tự</dt>
+                            <dd class="col-sm-9">@Model.OrderInCourse</dd>
+
+                            <dt class="col-sm-3 fw-semibold text-info">Ngày tạo</dt>
+                            <dd class="col-sm-9">@Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")</dd>
+                        </dl>
+                    </div>
+
+                    <!-- Danh sách Kanji -->
+                    <div class="mb-4">
+                        <h5 class="text-info mb-3"><i class="fas fa-language me-2"></i>Kanji</h5>
+                        @if (Model.Kanjis != null && Model.Kanjis.Any())
+                        {
+                            <div class="table-responsive">
+                                <table class="table table-striped table-bordered align-middle">
+                                    <thead class="table-light">
+                                        <tr>
+                                            <th>Kanji</th>
+                                            <th>Âm On</th>
+                                            <th>Âm Kun</th>
+                                            <th>Nghĩa</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var kanji in Model.Kanjis)
+                                        {
+                                            <tr>
+                                                <td><span class="fw-bold text-info">@kanji.Character</span></td>
+                                                <td>@(string.IsNullOrEmpty(kanji.OnYomi) ? "—" : kanji.OnYomi)</td>
+                                                <td>@(string.IsNullOrEmpty(kanji.KunYomi) ? "—" : kanji.KunYomi)</td>
+                                                <td>@kanji.Meaning</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        }
+                        else
+                        {
+                            <p class="text-muted fst-italic">Không có Kanji nào.</p>
+                        }
+                    </div>
+
+                    <!-- Danh sách Từ vựng -->
+                    <div class="mb-4">
+                        <h5 class="text-info mb-3"><i class="fas fa-book-open me-2"></i>Từ vựng</h5>
+                        @if (Model.Vocabularies != null && Model.Vocabularies.Any())
+                        {
+                            <div class="table-responsive">
+                                <table class="table table-striped table-bordered align-middle">
+                                    <thead class="table-light">
+                                        <tr>
+                                            <th>Kanji</th>
+                                            <th>Hiragana</th>
+                                            <th>Romaji</th>
+                                            <th>Nghĩa</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var vocab in Model.Vocabularies)
+                                        {
+                                            <tr>
+                                                <td class="text-info">@vocab.Kanji</td>
+                                                <td>@vocab.Hiragana</td>
+                                                <td>@vocab.Romaji</td>
+                                                <td>@vocab.Meaning</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        }
+                        else
+                        {
+                            <p class="text-muted fst-italic">Không có từ vựng nào.</p>
+                        }
+                    </div>
+
+                    <!-- Danh sách Ngữ pháp -->
+                    <div>
+                        <h5 class="text-info mb-3"><i class="fas fa-book-reader me-2"></i>Ngữ pháp</h5>
+                        @if (Model.Grammars != null && Model.Grammars.Any())
+                        {
+                            <div class="table-responsive">
+                                <table class="table table-striped table-bordered align-middle">
+                                    <thead class="table-light">
+                                        <tr>
+                                            <th>Quy tắc</th>
+                                            <th>Ví dụ</th>
+                                            <th>Cấp độ</th>
+                                            <th>Ghi chú</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var grammar in Model.Grammars)
+                                        {
+                                            <tr>
+                                                <td>@grammar.Rule</td>
+                                                <td>@(string.IsNullOrEmpty(grammar.Example) ? "—" : grammar.Example)</td>
+                                                <td>@(string.IsNullOrEmpty(grammar.Level) ? "—" : grammar.Level)</td>
+                                                <td>@(string.IsNullOrEmpty(grammar.Notes) ? "—" : grammar.Notes)</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        }
+                        else
+                        {
+                            <p class="text-muted fst-italic">Không có ngữ pháp nào.</p>
+                        }
+                    </div>
+                </div>
+
+                <div class="card-footer bg-light d-flex justify-content-end">
+                    <a asp-action="Index" class="btn" style="background-color: #40E0D0; border-color: #40E0D0; color: white; font-weight: 600; border-radius: 30px; padding-left: 30px; padding-right: 30px;">
+                        <i class="fas fa-arrow-left me-1"></i>Quay lại danh sách
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+
+<style>
+    /* Hiệu ứng hover cho card */
+    .card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border-radius: 16px !important;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(64, 224, 208, 0.25); /* Turquoise shadow */
+        }
+
+    dt.text-info {
+        font-weight: 600;
+        color: #40E0D0 !important;
+    }
+
+    .btn {
+        background-color: #40E0D0;
+        border-color: #40E0D0;
+        font-weight: 600;
+        box-shadow: 0 4px 12px rgba(64, 224, 208, 0.4);
+        transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .btn:hover, .btn:focus {
+            background-color: #1C8B87;
+            border-color: #1C8B87;
+            box-shadow: 0 6px 20px rgba(28, 139, 135, 0.6);
+        }
+</style>

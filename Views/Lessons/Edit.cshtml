@@ -1,0 +1,132 @@
+﻿@model JapaneseLearningWeb.Models.Lesson
+
+@{
+    ViewData["Title"] = "Chỉnh sửa Bài Học";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow-sm border-0 rounded-4">
+                <div class="card-header" style="background-color: #40E0D0; color: white;" class="d-flex align-items-center gap-2">
+                    <i class="fas fa-edit fa-lg"></i>
+                    <h3 class="card-title mb-0">Chỉnh sửa Bài Học</h3>
+                </div>
+                <div class="card-body">
+                    @if (TempData["Error"] != null)
+                    {
+                        <div class="alert alert-danger">
+                            @TempData["Error"]
+                        </div>
+                    }
+
+                    <form asp-action="Edit" method="post" novalidate>
+                        <input type="hidden" asp-for="LessonId" />
+
+                        <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="LessonId" class="form-label fw-semibold" style="color: #40E0D0;">Lesson ID</label>
+                            <input asp-for="LessonId" class="form-control" readonly />
+                            <span asp-validation-for="LessonId" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Title" class="form-label fw-semibold" style="color: #40E0D0;">Tiêu đề</label>
+                            <input asp-for="Title" class="form-control" placeholder="Nhập tiêu đề bài học" />
+                            <span asp-validation-for="Title" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Content" class="form-label fw-semibold" style="color: #40E0D0;">Nội dung</label>
+                            <textarea asp-for="Content" class="form-control" rows="8" placeholder="Nhập nội dung chi tiết cho bài học"></textarea>
+                            <span asp-validation-for="Content" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="CourseId" class="form-label fw-semibold" style="color: #40E0D0;">Khóa học</label>
+                            <select asp-for="CourseId" class="form-select"
+                                    asp-items="@(ViewBag.Courses != null
+                                        ? new SelectList(ViewBag.Courses, "CourseId", "Title")
+                                        : new SelectList(new List<JapaneseLearningWeb.Models.Course>(), "CourseId", "Title"))">
+                                <option value="">-- Chọn Khóa học --</option>
+                            </select>
+                            <span asp-validation-for="CourseId" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="OrderInCourse" class="form-label fw-semibold" style="color: #40E0D0;">Thứ tự trong Khóa học</label>
+                            <input asp-for="OrderInCourse" type="number" min="1" class="form-control" placeholder="Nhập số thứ tự (ví dụ: 1)" />
+                            <span asp-validation-for="OrderInCourse" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="CreatedAt" class="form-label fw-semibold" style="color: #40E0D0;">Ngày tạo</label>
+                            <input asp-for="CreatedAt" class="form-control" readonly />
+                            <span asp-validation-for="CreatedAt" class="text-danger"></span>
+                        </div>
+
+                        <div class="d-flex justify-content-end gap-2">
+                            <button type="submit" class="btn" style="background-color: #40E0D0; border-color: #40E0D0; color: white; font-weight: 600; border-radius: 30px; padding-left: 30px; padding-right: 30px;">
+                                <i class="fas fa-save me-1"></i> Lưu
+                            </button>
+                            <a asp-action="Index" class="btn" style="border-color: #40E0D0; color: white; font-weight: 600; border-radius: 30px; padding-left: 30px; padding-right: 30px;">
+                                <i class="fas fa-arrow-left me-1"></i> Quay lại
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+
+<style>
+    /* Card hover effect */
+    .card {
+        border-radius: 16px !important;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(64, 224, 208, 0.25); /* Turquoise shadow */
+        }
+
+    .form-label {
+        color: #40E0D0;
+        font-weight: 600;
+    }
+
+    /* Nút màu xanh ngọc */
+    .btn {
+        background-color: #40E0D0;
+        border-color: #40E0D0;
+        transition: background-color 0.3s ease, border-color 0.3s ease;
+    }
+
+        .btn:hover,
+        .btn:focus {
+            background-color: #1C8B87;
+            border-color: #1C8B87;
+            color: white;
+        }
+
+    /* Nút outline xanh ngọc */
+    .btn-outline-danger {
+        color: #40E0D0;
+        border-color: #40E0D0;
+        transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+        .btn-outline-danger:hover,
+        .btn-outline-danger:focus {
+            background-color: #40E0D0;
+            color: white;
+            border-color: #40E0D0;
+        }
+</style>

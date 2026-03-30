@@ -1,0 +1,182 @@
+﻿@model List<JapaneseLearningWeb.Models.Course>
+
+@{
+    ViewData["Title"] = "Danh sách khóa học";
+}
+
+<div class="container my-5">
+    <div class="card shadow-sm mb-4 course-list-card">
+        <div class="card-header d-flex justify-content-between align-items-center course-header">
+            <h5 class="mb-0">
+                <i class="fas fa-book-open me-2"></i>@ViewData["Title"]
+            </h5>
+            @if (User.IsInRole("Admin") || User.IsInRole("Employee"))
+            {
+                <a asp-action="Create" class="btn btn-light btn-sm shadow-sm">
+                    <i class="fas fa-plus-circle me-1"></i> Tạo khóa học mới
+                </a>
+            }
+        </div>
+    </div>
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    <div class="table-responsive">
+        <table class="table align-middle shadow-sm course-table">
+            <thead>
+                <tr>
+                    <th>Tiêu đề</th>
+                    <th>Mô tả</th>
+                    <th>Loại</th>
+                    <th>Giá</th>
+                    <th>Danh mục</th>
+                    <th>Ngày tạo</th>
+                    <th class="text-center">Hành động</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.Title</td>
+                        <td>@item.Description</td>
+                        <td>@(item.IsFree ? "Miễn phí" : "Trả phí")</td>
+                        <td>@(item.IsFree ? "N/A" : item.Price.ToString("C0", System.Globalization.CultureInfo.GetCultureInfo("vi-VN")))</td>
+                        <td>@item.Category?.Name</td>
+                        <td>@item.CreatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                        <td class="text-center">
+                            <a asp-action="Details" asp-route-id="@item.CourseId" class="btn btn-outline-info btn-sm me-1">
+                                <i class="fas fa-info-circle me-1"></i>Chi tiết
+                            </a>
+
+                            @if (User.Identity.IsAuthenticated)
+                            {
+                                <a asp-controller="Account" asp-action="AccessCourse" asp-route-courseId="@item.CourseId" class="btn btn-outline-success btn-sm me-1">
+                                    <i class="fas fa-sign-in-alt me-1"></i>Truy cập
+                                </a>
+                            }
+
+                            @if (User.IsInRole("Admin") || User.IsInRole("Employee"))
+                            {
+                                <a asp-action="Edit" asp-route-id="@item.CourseId" class="btn btn-outline-warning btn-sm me-1">
+                                    <i class="fas fa-edit me-1"></i>Sửa
+                                </a>
+                                <a asp-action="Delete" asp-route-id="@item.CourseId" class="btn btn-outline-danger btn-sm">
+                                    <i class="fas fa-trash-alt me-1"></i>Xóa
+                                </a>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<style>
+    body {
+        background: #f7fcfd !important;
+    }
+
+    .course-list-card {
+        background: #fff;
+        border-radius: 16px;
+    }
+
+    .course-header {
+        background: #17b6b7 !important;
+        color: #fff !important;
+        border-radius: 16px 16px 0 0;
+        font-weight: 700;
+        font-size: 1.15rem;
+        letter-spacing: 0.5px;
+    }
+
+    .course-table {
+        background: #fcfdff;
+        border-radius: 12px;
+        overflow: hidden;
+        border-collapse: separate !important;
+        margin-bottom: 0;
+        box-shadow: 0 3px 10px rgba(23,182,183,0.07);
+    }
+
+        .course-table thead {
+            background: #eafafc !important;
+            color: #17b6b7 !important;
+            font-weight: 700;
+        }
+
+        .course-table tbody tr:hover {
+            background-color: #e3f7fb !important;
+            cursor: pointer;
+            transition: background-color 0.25s ease;
+        }
+
+    .btn-outline-info, .btn-outline-warning, .btn-outline-danger, .btn-outline-success {
+        border-width: 2px;
+        min-width: 82px;
+        font-weight: 600;
+    }
+
+    .btn-outline-info {
+        border-color: #17b6b7 !important;
+        color: #17b6b7;
+        background: #fff;
+    }
+
+    .btn-outline-warning {
+        border-color: #e0a800 !important;
+        color: #b89c0a;
+        background: #fff;
+    }
+
+    .btn-outline-danger {
+        border-color: #dc3545 !important;
+        color: #dc3545;
+        background: #fff;
+    }
+
+    .btn-outline-success {
+        border-color: #28a745 !important;
+        color: #28a745;
+        background: #fff;
+    }
+
+    .btn-outline-info:hover, .btn-outline-info:focus {
+        background: #17b6b7;
+        color: #fff;
+        border-color: #17b6b7 !important;
+    }
+
+    .btn-outline-warning:hover, .btn-outline-warning:focus {
+        background: #e0a800;
+        color: #fff;
+        border-color: #e0a800 !important;
+    }
+
+    .btn-outline-danger:hover, .btn-outline-danger:focus {
+        background: #dc3545;
+        color: #fff;
+        border-color: #dc3545 !important;
+    }
+
+    .btn-outline-success:hover, .btn-outline-success:focus {
+        background: #28a745;
+        color: #fff;
+        border-color: #28a745 !important;
+    }
+
+    @@media (max-width: 768px) {
+        .course-header, .course-list-card {
+            border-radius: 10px !important;
+        }
+
+        .table th, .table td {
+            font-size: 0.9rem;
+        }
+    }
+</style>

@@ -1,0 +1,94 @@
+﻿@model JapaneseLearningWeb.Models.KanjiRadical
+
+@{
+    ViewData["Title"] = "Xoá Bộ thủ";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-sm border-0">
+                <div class="card-header" style="background-color: #17b6b7; color: white;">
+                    <h3 class="card-title mb-0"><i class="fas fa-trash-alt me-2"></i>Xoá Bộ thủ</h3>
+                </div>
+                <div class="card-body">
+                    <h2 class="mb-4">Bạn có chắc chắn muốn xoá?</h2>
+
+                    <div>
+                        <h4>@Model.RadicalKanji - @Model.RadicalHanjaMeaning</h4>
+                        <form asp-action="DeleteConfirmed" method="post">
+                            <input type="hidden" asp-for="Id" />
+                            <button type="submit" class="btn" style="background-color: #17b6b7; color: white; border: none;">
+                                <i class="fas fa-trash-alt me-1"></i>Xoá
+                            </button>
+                            <a asp-action="Index" class="btn" style="background-color: #ffffff; color: #17b6b7; border: 2px solid #17b6b7; margin-left: 10px;">
+                                <i class="fas fa-arrow-left me-1"></i>Hủy
+                            </a>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Styles {
+    <style>
+        /* Khi hover vào card sẽ có hiệu ứng bóng nhẹ */
+        .card {
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+            .card:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+            }
+
+        /* Tùy chỉnh nút Xóa khi hover */
+        .btn[style*="background-color: #17b6b7"] {
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 12px rgba(23, 182, 183, 0.4);
+            padding: 8px 16px;
+            border-radius: 6px;
+        }
+
+            .btn[style*="background-color: #17b6b7"]:hover,
+            .btn[style*="background-color: #17b6b7"]:focus {
+                background-color: #0ba0a1; /* Màu teal đậm hơn khi hover */
+                box-shadow: 0 6px 18px rgba(13, 202, 210, 0.7);
+                outline: none;
+                color: white;
+            }
+
+            .btn[style*="background-color: #17b6b7"]:active {
+                transform: translateY(1px);
+                box-shadow: 0 2px 6px rgba(23, 182, 183, 0.3);
+            }
+
+        /* Tùy chỉnh nút Hủy khi hover */
+        .btn[style*="background-color: #ffffff"] {
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 12px rgba(23, 182, 183, 0.2);
+            padding: 8px 16px;
+            border-radius: 6px;
+        }
+
+            .btn[style*="background-color: #ffffff"]:hover,
+            .btn[style*="background-color: #ffffff"]:focus {
+                background-color: #f0f9f9; /* Nền nhạt khi hover */
+                color: #0ba0a1; /* Chữ teal đậm hơn */
+                box-shadow: 0 6px 18px rgba(13, 202, 210, 0.7);
+                outline: none;
+            }
+
+            .btn[style*="background-color: #ffffff"]:active {
+                transform: translateY(1px);
+                box-shadow: 0 2px 6px rgba(23, 182, 183, 0.2);
+            }
+    </style>
+}
+
+@section Scripts {
+    <!-- Đảm bảo Font Awesome được tải nếu chưa có -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+}

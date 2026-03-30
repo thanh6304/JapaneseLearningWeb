@@ -1,0 +1,128 @@
+﻿@* 
+
+@using JapaneseLearningWeb.Models
+@{
+    ViewData["Title"] = "Xác nhận thanh toán";
+    var selectedCourses = ViewBag.SelectedCourses as List<Course>;
+    var total = (decimal)ViewBag.Total;
+}
+
+<h2>Xác nhận thanh toán</h2>
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Tên khóa học</th>
+            <th>Giá</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var course in selectedCourses)
+        {
+            <tr>
+                <td>@course.Title</td>
+                <td>@course.Price.ToString("N0") đ</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<h4>Tổng tiền: <span class="text-danger">@total.ToString("N0") đ</span></h4>
+
+<form asp-controller="Payment" asp-action="CreatePaymentMomo" method="post">
+    <input type="hidden" name="Amount" value="@total" />
+    <input type="hidden" name="OrderId" value="@Guid.NewGuid().ToString()" />
+    <input type="hidden" name="OrderInfo" value="Thanh toán MoMo cho khóa học" />
+    <input type="hidden" name="FullName" value="Name" />
+    <button class="btn btn-danger" name="PayUrl" type="submit">Thanh toán với MoMo</button>
+</form>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const courseIds = [];
+
+        @foreach (var course in ViewBag.SelectedCourses)
+        {
+            <text>courseIds.push(@course.CourseId);</text>
+        }
+
+            localStorage.setItem("selectedCourseIds", JSON.stringify(courseIds));
+            console.log("Đã lưu courseIds vào localStorage:", courseIds);
+        });
+    </script>
+}
+ *@
+ @using JapaneseLearningWeb.Models
+@{
+    ViewData["Title"] = "Xác nhận thanh toán";
+    var selectedCourses = ViewBag.SelectedCourses as List<Course>;
+    var total = (decimal)ViewBag.Total;
+}
+
+<div class="container mt-5">
+    <!-- Page Title -->
+    <h2 class="text-center text-danger mb-4">@ViewData["Title"]</h2>
+
+    <!-- Error Message -->
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger text-center">@TempData["Error"]</div>
+    }
+
+    <!-- Course Table -->
+    <div class="table-responsive mb-4">
+        <table class="table table-bordered table-striped text-center">
+            <thead class="table-danger">
+                <tr>
+                    <th>Tên khóa học</th>
+                    <th>Giá</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var course in selectedCourses)
+                {
+                    <tr>
+                        <td>@course.Title</td>
+                        <td>@course.Price.ToString("N0") đ</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Total Price -->
+    <h4 class="text-center text-danger mb-4">Tổng tiền: <span>@total.ToString("N0") đ</span></h4>
+
+    <!-- Payment Form -->
+    <div class="text-center">
+        <form asp-controller="Payment" asp-action="CreatePaymentMomo" method="post">
+            <input type="hidden" name="Amount" value="@total" />
+            <input type="hidden" name="OrderId" value="@Guid.NewGuid().ToString()" />
+            <input type="hidden" name="OrderInfo" value="Thanh toán MoMo cho khóa học" />
+            <input type="hidden" name="FullName" value="Name" />
+            <button class="btn btn-danger btn-lg" name="PayUrl" type="submit" aria-label="Thanh toán với MoMo">Thanh toán với MoMo</button>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const courseIds = [];
+
+        @foreach (var course in ViewBag.SelectedCourses)
+        {
+            <text>courseIds.push(@course.CourseId);</text>
+        }
+
+            localStorage.setItem("selectedCourseIds", JSON.stringify(courseIds));
+            console.log("Đã lưu courseIds vào localStorage:", courseIds);
+        });
+    </script>
+}

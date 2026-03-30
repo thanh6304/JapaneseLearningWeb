@@ -1,0 +1,238 @@
+﻿
+ 
+ @model JapaneseLearningWeb.Models.PagedListViewModel<JapaneseLearningWeb.Models.Grammar>
+
+@{
+    ViewData["Title"] = "Danh sách ngữ pháp";
+    int totalPages = (int)Math.Ceiling((double)Model.TotalItems / Model.PageSize);
+}
+
+@{
+    var courses = ViewBag.Courses as List<JapaneseLearningWeb.Models.Course>;
+    int? selectedCourseId = ViewBag.SelectedCourseId as int?;
+}
+
+
+<style>
+    body {
+        background: #f5f7fa;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .card {
+        border: none;
+        border-radius: 12px;
+        box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+    }
+
+    .card-header {
+        background-color: #17b6b7; /* Màu xanh dương sáng */
+        color: white;
+        border-radius: 12px 12px 0 0;
+    }
+
+    .form-control:focus {
+        box-shadow: none;
+        border-color: #17b6b7;
+    }
+
+    .btn-primary {
+        background-color: #17b6b7; /* Màu xanh dương sáng */
+        border: none;
+        font-size: 1rem;
+        font-weight: 600;
+        padding: 6px 15px;
+        border-radius: 8px;
+    }
+
+        .btn-primary:hover {
+            background-color: #148f8f;
+        }
+
+    .table thead th {
+        background-color: #f8d7da;
+        color: #721c24;
+        font-weight: 600;
+    }
+
+    .pagination .page-link {
+        color: #17b6b7;
+        border: 1px solid #dee2e6;
+    }
+
+    .pagination .page-item.active .page-link {
+        background-color: #17b6b7;
+        border-color: #17b6b7;
+        color: white;
+    }
+
+    .btn-sm {
+        font-size: 0.9rem;
+        padding: 5px 10px;
+        border-radius: 5px;
+    }
+
+    /* Các nút Chi tiết, Sửa, Xóa */
+    .btn-info {
+        background-color: #17b6b7; /* Màu xanh dương sáng */
+        border: none;
+        color: white;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-warning {
+        background-color: #e0a800; /* Màu vàng */
+        border: none;
+        color: #3c2f00;
+    }
+
+    .btn-danger {
+        background-color: #a71d2a; /* Màu đỏ */
+        border: none;
+        color: white;
+    }
+
+        /* Hover effects */
+        .btn-info:hover, .btn-warning:hover, .btn-danger:hover {
+            opacity: 0.8;
+        }
+</style>
+
+<div class="container my-5">
+    <div class="card">
+        <div class="card-header d-flex justify-content-between align-items-center">
+            <h4 class="mb-0"><i class="fas fa-language me-2"></i>Danh sách ngữ pháp</h4>
+            @if (User.IsInRole("Admin"))
+            {
+                <a asp-action="Create" class="btn btn-light btn-sm">
+                    <i class="fas fa-plus-circle"></i> Tạo mới
+                </a>
+            }
+        </div>
+
+        <div class="card-body">
+            <!-- Form tìm kiếm + chọn khóa học -->
+            <form asp-action="Index" method="get" class="row g-3 mb-4">
+                <div class="col-md-4">
+                    <select name="courseId" class="form-control" onchange="this.form.submit()">
+                        <option value="">-- Chọn khóa học --</option>
+                        @foreach (var course in courses)
+                        {
+                            <option value="@course.CourseId" selected="@(selectedCourseId == course.CourseId ? "selected" : null)">
+                                @course.Title @(course.IsFree ? "(Miễn phí)" : "")
+                            </option>
+                        }
+                    </select>
+
+                </div>
+                <div class="col-md-6">
+                    <input type="text" name="keyword" value="@Model.Keyword" class="form-control" placeholder="Nhập từ khóa (quy tắc, ví dụ, ghi chú...)" />
+                </div>
+                <div class="col-md-2">
+                    <button type="submit" class="btn btn-primary w-100">
+                        <i class="fas fa-search"></i> Tìm
+                    </button>
+                </div>
+            </form>
+
+            <!-- Bảng ngữ pháp -->
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead>
+                        <tr>
+                            <th>Tiêu đề bài học</th>
+                            <th>Quy tắc</th>
+                            <th>Ví dụ</th>
+                            <th>Cấp độ</th>
+                            <th>Ghi chú</th>
+                            <th class="text-end">Hành động</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model.Items.Any())
+                        {
+                            @foreach (var grammar in Model.Items)
+                            {
+                                <tr>
+                                    <td>@(grammar.Lesson?.Title ?? "Không có bài học")</td>
+                                    <td>@grammar.Rule</td>
+                                    <td>@grammar.Example</td>
+                                    <td>@grammar.Level</td>
+                                    <td>@grammar.Notes</td>
+                                    <td class="text-end">
+                                        <a asp-action="Details" asp-route-id="@grammar.GrammarId" class="btn btn-info btn-sm">
+                                            <i class="fas fa-eye"></i> Chi tiết
+                                        </a>
+                                        @if (User.IsInRole("Admin"))
+                                        {
+                                            <a asp-action="Edit" asp-route-id="@grammar.GrammarId" class="btn btn-warning btn-sm">
+                                                <i class="fas fa-edit"></i> Sửa
+                                            </a>
+                                            <a asp-action="Delete" asp-route-id="@grammar.GrammarId" class="btn btn-danger btn-sm">
+                                                <i class="fas fa-trash-alt"></i> Xóa
+                                            </a>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="6" class="text-center text-muted">Không có ngữ pháp nào để hiển thị.</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Phân trang -->
+            @if (totalPages > 1)
+            {
+                <nav aria-label="Page navigation">
+                    <ul class="pagination justify-content-center mt-4">
+                        @if (Model.PageNumber > 1)
+                        {
+                            <li class="page-item">
+                                <a class="page-link"
+                                   asp-action="Index"
+                                   asp-route-pageNumber="@(Model.PageNumber - 1)"
+                                   asp-route-pageSize="@Model.PageSize"
+                                   asp-route-keyword="@Model.Keyword"
+                                   asp-route-courseId="@selectedCourseId">
+                                    &laquo; Trước
+                                </a>
+                            </li>
+                        }
+
+                        @for (int i = 1; i <= totalPages; i++)
+                        {
+                            <li class="page-item @(i == Model.PageNumber ? "active" : "")">
+                                <a class="page-link"
+                                   asp-action="Index"
+                                   asp-route-pageNumber="@i"
+                                   asp-route-pageSize="@Model.PageSize"
+                                   asp-route-keyword="@Model.Keyword"
+                                   asp-route-courseId="@selectedCourseId">@i</a>
+                            </li>
+                        }
+
+                        @if (Model.PageNumber < totalPages)
+                        {
+                            <li class="page-item">
+                                <a class="page-link"
+                                   asp-action="Index"
+                                   asp-route-pageNumber="@(Model.PageNumber + 1)"
+                                   asp-route-pageSize="@Model.PageSize"
+                                   asp-route-keyword="@Model.Keyword"
+                                   asp-route-courseId="@selectedCourseId">
+                                    Sau &raquo;
+                                </a>
+                            </li>
+                        }
+                    </ul>
+                </nav>
+            }
+        </div>
+    </div>
+</div>

@@ -1,0 +1,182 @@
+﻿@model JapaneseLearningWeb.Models.Category
+
+@{
+    ViewData["Title"] = "Chỉnh sửa danh mục";
+}
+
+<style>
+    /* Card chính giữa với bo góc */
+    .edit-card {
+        max-width: 600px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        margin: 2rem auto 3rem;
+        background-color: #fff;
+    }
+
+    /* Header card */
+    .edit-card-header {
+        background-color: #40E0D0; /* Turquoise */
+        color: white; /* White text for contrast */
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 1rem 1.5rem;
+        border-top-left-radius: 12px;
+        border-top-right-radius: 12px;
+        font-size: 1.5rem;
+    }
+
+        .edit-card-header i {
+            font-size: 1.8rem;
+        }
+
+    /* Body card */
+    .edit-card-body {
+        padding: 1.8rem 2rem;
+    }
+
+    /* Label form */
+    label.form-label {
+        font-weight: 600;
+        font-size: 1.2rem;
+        color: #40E0D0; /* Turquoise */
+    }
+
+    /* Input & textarea lớn, bo góc, viền chuyển màu khi focus */
+    input.form-control,
+    textarea.form-control {
+        font-size: 1.15rem;
+        padding: 12px 14px;
+        border-radius: 10px;
+        border: 1.8px solid #40E0D0; /* Turquoise border */
+        transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        background-color: #e0f7f7;
+        color: #5a1e1e;
+    }
+
+        input.form-control:focus,
+        textarea.form-control:focus {
+            border-color: #1C8B87; /* Darker turquoise */
+            box-shadow: 0 0 10px rgba(28, 139, 135, 0.5);
+            outline: none;
+            background-color: #fff;
+        }
+
+    /* Nút bấm to, bo tròn, bóng nhẹ, hiệu ứng hover */
+    .btn {
+        border-radius: 30px;
+        font-weight: 700;
+        font-size: 1.25rem;
+        padding: 12px 28px;
+        box-shadow: 0 5px 15px rgba(64, 224, 208, 0.4);
+        transition: background-color 0.3s ease, box-shadow 0.3s ease;
+        cursor: pointer;
+        user-select: none;
+        border: none;
+        color: white;
+    }
+
+    .btn-primary {
+        background-color: #40E0D0; /* Turquoise */
+    }
+
+        .btn-primary:hover,
+        .btn-primary:focus {
+            background-color: #1C8B87; /* Darker turquoise */
+            box-shadow: 0 7px 20px rgba(28, 139, 135, 0.7);
+            outline: none;
+        }
+
+    .btn-secondary {
+        background-color: #6c757d;
+        color: white;
+        border: none;
+        box-shadow: 0 5px 15px rgba(108, 117, 125, 0.4);
+    }
+
+        .btn-secondary:hover,
+        .btn-secondary:focus {
+            background-color: #565e64;
+            box-shadow: 0 7px 20px rgba(86, 94, 100, 0.7);
+            outline: none;
+        }
+
+    /* Khoảng cách giữa 2 nút */
+    .d-flex.gap-2 > * {
+        flex: 1;
+    }
+
+    /* Responsive cho điện thoại */
+    @@media (max-width: 576px) {
+        .edit-card
+
+    {
+        margin: 1rem 1rem 2rem;
+    }
+
+    .edit-card-header {
+        font-size: 1.3rem;
+        gap: 8px;
+    }
+
+        .edit-card-header i {
+            font-size: 1.4rem;
+        }
+
+    label.form-label {
+        font-size: 1.1rem;
+    }
+
+    input.form-control,
+    textarea.form-control {
+        font-size: 1rem;
+        padding: 10px 12px;
+    }
+
+    .btn {
+        font-size: 1.1rem;
+        padding: 10px 20px;
+    }
+
+    }
+</style>
+
+<div class="card edit-card" role="main" aria-labelledby="editCategoryTitle">
+    <div class="edit-card-header" id="editCategoryTitle">
+        <i class="bi bi-pencil-square" aria-hidden="true"></i>
+        <span>Chỉnh sửa danh mục</span>
+    </div>
+    <div class="edit-card-body">
+        <form asp-action="Edit" method="post" novalidate aria-label="Form chỉnh sửa danh mục">
+            <input type="hidden" asp-for="CategoryId" />
+            <input type="hidden" asp-for="CreatedAt" />
+
+            <div class="mb-3">
+                <label asp-for="Name" class="form-label" aria-required="true">Tên danh mục</label>
+                <input asp-for="Name" class="form-control" placeholder="Nhập tên danh mục" aria-describedby="nameHelp" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+
+            <div class="mb-4">
+                <label asp-for="Description" class="form-label" aria-required="false">Mô tả</label>
+                <textarea asp-for="Description" class="form-control" rows="4" placeholder="Nhập mô tả chi tiết" aria-describedby="descHelp"></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+
+            <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-primary" aria-label="Lưu chỉnh sửa danh mục">
+                    <i class="bi bi-save" aria-hidden="true"></i> Lưu
+                </button>
+                <a asp-action="Index" class="btn btn-secondary" role="button" aria-label="Quay lại danh sách danh mục">
+                    <i class="bi bi-arrow-left" aria-hidden="true"></i> Quay lại danh sách
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

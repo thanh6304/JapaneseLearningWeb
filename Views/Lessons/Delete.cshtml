@@ -1,0 +1,109 @@
+﻿@model JapaneseLearningWeb.Models.Lesson
+
+@{
+    ViewData["Title"] = "Xóa Bài Học";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow-sm border-0 rounded-4">
+                <div class="card-header" style="background-color: #40E0D0; color: white;" class="d-flex align-items-center gap-2">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3 class="card-title mb-0">Xóa Bài Học</h3>
+                </div>
+                <div class="card-body">
+                    <div class="alert alert-warning d-flex align-items-center">
+                        <i class="fas fa-info-circle me-3 fa-2x text-danger"></i>
+                        <div>
+                            <h5 class="alert-heading mb-1">Bạn có chắc chắn muốn xóa?</h5>
+                            <p class="mb-0">
+                                Bài học "<strong>@Model.Title</strong>" (ID: @Model.LessonId) sẽ bị xóa vĩnh viễn.
+                                Thao tác này không thể hoàn tác.
+                            </p>
+                        </div>
+                    </div>
+
+                    <dl class="row mt-4">
+                        <dt class="col-sm-4 fw-semibold text-info">Lesson ID</dt>
+                        <dd class="col-sm-8">@Model.LessonId</dd>
+
+                        <dt class="col-sm-4 fw-semibold text-info">Tiêu đề</dt>
+                        <dd class="col-sm-8">@Model.Title</dd>
+
+                        <dt class="col-sm-4 fw-semibold text-info">Nội dung</dt>
+                        <dd class="col-sm-8">@Model.Content</dd>
+
+                        <dt class="col-sm-4 fw-semibold text-info">Khóa học</dt>
+                        <dd class="col-sm-8">@(Model.Course?.Title ?? "Không có khóa học")</dd>
+
+                        <dt class="col-sm-4 fw-semibold text-info">Thứ tự</dt>
+                        <dd class="col-sm-8">@Model.OrderInCourse</dd>
+
+                        <dt class="col-sm-4 fw-semibold text-info">Ngày tạo</dt>
+                        <dd class="col-sm-8">@Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")</dd>
+                    </dl>
+                </div>
+                <div class="card-footer bg-light d-flex justify-content-end gap-2">
+                    <form asp-action="Delete" method="post" class="d-inline">
+                        <input type="hidden" asp-for="LessonId" />
+                        <button type="submit" class="btn" style="background-color: #40E0D0; border-color: #40E0D0; color: white; font-weight: 600; border-radius: 30px; padding-left: 30px; padding-right: 30px;">
+                            <i class="fas fa-trash-alt me-1"></i> Xóa
+                        </button>
+                    </form>
+                    <a asp-action="Index" class="btn" style="border-color: #40E0D0; color: white; font-weight: 600; border-radius: 30px; padding-left: 30px; padding-right: 30px;">
+                        <i class="fas fa-arrow-left me-1"></i> Hủy
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+
+<style>
+    /* Card hover effect */
+    .card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border-radius: 16px !important;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(64, 224, 208, 0.25);
+        }
+
+    dt.text-info {
+        font-weight: 600;
+        color: #40E0D0 !important;
+    }
+
+    .btn {
+        background-color: #40E0D0;
+        border-color: #40E0D0;
+        font-weight: 600;
+        box-shadow: 0 4px 12px rgba(64, 224, 208, 0.4);
+        transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .btn:hover, .btn:focus {
+            background-color: #1C8B87;
+            border-color: #1C8B87;
+            box-shadow: 0 6px 20px rgba(28, 139, 135, 0.6);
+        }
+
+    .btn-outline-danger {
+        color: white;
+        border-color: #40E0D0;
+        font-weight: 600;
+        transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+        .btn-outline-danger:hover, .btn-outline-danger:focus {
+            background-color: #40E0D0;
+            color: white;
+        }
+</style>

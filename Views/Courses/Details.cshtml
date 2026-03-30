@@ -1,0 +1,152 @@
+﻿@model JapaneseLearningWeb.Models.Course
+
+@{
+    ViewData["Title"] = "Chi tiết khóa học - " + Model.Title;
+}
+
+<div class="container mt-4 course-details-container">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow-sm border-0 rounded-4">
+                <!-- Card Header -->
+                <div class="card-header" style="background-color: #40E0D0; color: white; border-radius: 12px 12px 0 0;">
+                    <h2 class="mb-0">@Model.Title</h2>
+                </div>
+                <div class="card-body" style="background-color: #f0f8f8;">
+                    <p style="color: black; font-size: 1.15rem; line-height: 1.6; margin-bottom: 20px;">@Model.Description</p>
+
+                    <!-- Course Lessons -->
+                    <h3 class="text-info" style="color: #40E0D0; font-size: 1.8rem; font-weight: 600; margin-top: 30px;">Danh sách bài học</h3>
+                    <ul class="list-group">
+                        @foreach (var lesson in Model.Lessons.OrderBy(l => l.OrderInCourse))
+                        {
+                            <li class="list-group-item" style="background-color: #eaf7f7; border: 1px solid #40E0D0; border-radius: 8px; margin-bottom: 12px; padding: 15px;">
+                                <a asp-controller="Lessons" asp-action="Details" asp-route-id="@lesson.LessonId" style="color: #40E0D0; font-weight: 600; text-decoration: none; font-size: 1.1rem;">
+                                    Bài @lesson.OrderInCourse - @lesson.Title
+                                </a>
+                            </li>
+                        }
+                    </ul>
+
+                    <!-- Back Button -->
+                    <div class="mt-4 text-center">
+                        <a asp-action="Index" class="btn btn-turquoise text-white" style="font-weight: 700; font-size: 1.25rem; border-radius: 30px; padding: 12px 28px; box-shadow: 0 4px 12px rgba(64, 224, 208, 0.4);">
+                            <i class="bi bi-arrow-left"></i> Quay lại
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Styles {
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #5a1e1e;
+            background-color: #f5f8f8;
+            margin: 0;
+            padding: 0; /* ✅ Xoá padding để không bị hở phía trên */
+        }
+
+        .course-details-container {
+            margin-top: 30px; /* ✅ Tạo khoảng cách phía dưới header */
+        }
+
+        h2 {
+            color: #fff;
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #40E0D0;
+        }
+
+        p {
+            color: black;
+            font-size: 1.15rem;
+            margin-bottom: 20px;
+        }
+
+        strong {
+            color: #40E0D0;
+        }
+
+        ul.list-group {
+            padding-left: 0;
+            list-style: none;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+            ul.list-group li.list-group-item {
+                background-color: #eaf7f7;
+                border: 1px solid #40E0D0;
+                border-radius: 8px;
+                margin-bottom: 12px;
+                padding: 15px;
+                transition: background-color 0.3s ease;
+            }
+
+                ul.list-group li.list-group-item a {
+                    color: #40E0D0;
+                    font-weight: 600;
+                    text-decoration: none;
+                    font-size: 1.1rem;
+                    display: block;
+                }
+
+                    ul.list-group li.list-group-item a:hover,
+                    ul.list-group li.list-group-item a:focus {
+                        text-decoration: underline;
+                        color: #1C8B87;
+                        outline: none;
+                    }
+
+        .btn-turquoise {
+            background-color: #40E0D0;
+            color: white;
+            font-weight: 700;
+            font-size: 1.25rem;
+            padding: 12px 28px;
+            border-radius: 30px;
+            box-shadow: 0 4px 12px rgba(64, 224, 208, 0.4);
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+            .btn-turquoise:hover,
+            .btn-turquoise:focus {
+                background-color: #1C8B87;
+                box-shadow: 0 6px 18px rgba(28, 139, 135, 0.7);
+                outline: none;
+                color: white;
+            }
+
+        /* Responsive Design */
+        @@media (max-width: 576px) {
+            h2
+
+        {
+            font-size: 2rem;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+        }
+
+        p,
+        ul.list-group li.list-group-item a {
+            font-size: 1rem;
+        }
+
+        }
+    </style>
+}
